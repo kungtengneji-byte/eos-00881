@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "days": 30,
  "off_session_fields": [
   "vix"
@@ -61,44 +61,16 @@
  },
  "stats": {
   "days": 30,
-  "usable": 24,
-  "agree": 15,
-  "agree_ratio": 0.625,
-  "taiex_avg_after_sox_up": 0.009585648151095296,
+  "usable": 23,
+  "agree": 14,
+  "agree_ratio": 0.6086956521739131,
+  "taiex_avg_after_sox_up": 0.010518472127610179,
   "taiex_avg_after_sox_down": -0.016981261068268968,
-  "sox_up_days": 10,
+  "sox_up_days": 9,
   "sox_down_days": 14,
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-10-27",
-   "us_date": "2026-10-26",
-   "us": {
-    "sox_ret": 0.028202689812538706,
-    "ndx_ret": 0.008246511774205878,
-    "tsm_ret": 0.014002019580951597,
-    "nvda_ret": 0.023890752397295545,
-    "vix": 18.389999389648438,
-    "us10y": 4.986000061035156
-   },
-   "tw": {
-    "taiex_change_pct": 0.0011902323624613743,
-    "market_foreign_net_100m": -80.39
-   },
-   "us_as_of": {
-    "sox_ret": "2026-10-26",
-    "ndx_ret": "2026-10-26",
-    "tsm_ret": "2026-10-26",
-    "nvda_ret": "2026-10-26",
-    "vix": "2026-10-26",
-    "us10y": "2026-10-26"
-   },
-   "off_session": [],
-   "sox_dir": "up",
-   "taiex_dir": "up",
-   "agree": true
-  },
   {
    "tw_date": "2026-10-28",
    "us_date": "2026-10-27",
@@ -913,6 +885,34 @@
    "off_session": [
     "vix"
    ],
+   "sox_dir": "up",
+   "taiex_dir": null,
+   "agree": null
+  },
+  {
+   "tw_date": "2026-12-01",
+   "us_date": "2026-11-30",
+   "us": {
+    "sox_ret": 0.027430930231989503,
+    "ndx_ret": 0.014493086781740105,
+    "tsm_ret": 0.03404652432212307,
+    "nvda_ret": 0.013688600461160272,
+    "vix": 21.959999084472656,
+    "us10y": 4.922999858856201
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-11-30",
+    "ndx_ret": "2026-11-30",
+    "tsm_ret": "2026-11-30",
+    "nvda_ret": "2026-11-30",
+    "vix": "2026-11-30",
+    "us10y": "2026-11-30"
+   },
+   "off_session": [],
    "sox_dir": "up",
    "taiex_dir": null,
    "agree": null
