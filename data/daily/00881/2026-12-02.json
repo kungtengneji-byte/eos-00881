@@ -2,17 +2,18 @@
  "instrument": "00881",
  "trade_date": "2026-12-02",
  "first_collected_at": "2026-12-02T12:32:53",
- "updated_at": "2026-12-02T19:56:09",
+ "updated_at": "2026-12-03T06:35:57",
  "windows": [
   "w1",
-  "w2"
+  "w2",
+  "w4"
  ],
  "eos": {
   "rubric_version": "1.1-draft",
   "eos": null,
-  "raw_eos": 86.66666666666667,
-  "earned": 13.0,
-  "available": 15.0,
+  "raw_eos": 76.8,
+  "earned": 38.4,
+  "available": 50.0,
   "coverage_status": "insufficient",
   "published": false,
   "rating": null,
@@ -23,15 +24,7 @@
    "B4",
    "C1",
    "C2",
-   "D1",
-   "D2",
-   "D3",
-   "D4",
-   "E1",
-   "E2",
-   "E3",
-   "F1",
-   "F2"
+   "F1"
   ],
   "dimensions": {
    "A": {
@@ -130,91 +123,91 @@
    "D": {
     "key": "D",
     "name": "海外科技領先因子",
-    "earned": null,
-    "available": 0.0,
+    "earned": 14.4,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "D1",
       "name": "SOX",
-      "earned": null,
-      "available": 0.0,
+      "earned": 5.0,
+      "available": 5.0,
       "max": 5.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.04709 -> 100% x 5"
      },
      {
       "id": "D2",
       "name": "TSM ADR",
-      "earned": null,
-      "available": 0.0,
+      "earned": 4.0,
+      "available": 4.0,
       "max": 4.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.03544 -> 100% x 4"
      },
      {
       "id": "D3",
       "name": "Nasdaq",
-      "earned": null,
-      "available": 0.0,
+      "earned": 2.4000000000000004,
+      "available": 3.0,
       "max": 3.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.01311 -> 80% x 3"
      },
      {
       "id": "D4",
       "name": "NVDA",
-      "earned": null,
-      "available": 0.0,
+      "earned": 3.0,
+      "available": 3.0,
       "max": 3.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.02701 -> 100% x 3"
      }
     ]
    },
    "E": {
     "key": "E",
     "name": "波動與總經風險",
-    "earned": null,
-    "available": 0.0,
+    "earned": 8.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "E1",
       "name": "VIX 水準",
-      "earned": null,
-      "available": 0.0,
+      "earned": 3.0,
+      "available": 6.0,
       "max": 6.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "19.26 -> 3"
      },
      {
       "id": "E2",
       "name": "US10Y 殖利率",
-      "earned": null,
-      "available": 0.0,
+      "earned": 1.0,
+      "available": 5.0,
       "max": 5.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "5.054 -> 1"
      },
      {
       "id": "E3",
       "name": "USD/TWD 日變動",
-      "earned": null,
-      "available": 0.0,
+      "earned": 4.0,
+      "available": 4.0,
       "max": 4.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.003462 -> 4"
      }
     ]
    },
    "F": {
     "key": "F",
     "name": "成交量與法人資金流",
-    "earned": null,
-    "available": 0.0,
+    "earned": 3.0,
+    "available": 5.0,
     "max": 10.0,
     "complete": false,
     "items": [
@@ -230,25 +223,25 @@
      {
       "id": "F2",
       "name": "三大法人買賣超（億元）",
-      "earned": null,
-      "available": 0.0,
+      "earned": 3.0,
+      "available": 5.0,
       "max": 5.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-10.48 -> 3"
      }
     ]
    }
   },
   "summary": {
-   "headline": "當日可計分項目僅 15/100，依規則不計算 EOS；已取得的項目仍列於下方",
+   "headline": "當日可計分項目僅 50/100，依規則不計算 EOS；已取得的項目仍列於下方",
    "drivers": [],
    "drags": [],
    "evidence": [],
    "quality": [
-    "15 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 15 標準化"
+    "7 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 50 標準化"
    ],
    "watch": [],
-   "text": "當日可計分項目僅 15/100，依規則不計算 EOS；已取得的項目仍列於下方　15 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 15 標準化"
+   "text": "當日可計分項目僅 50/100，依規則不計算 EOS；已取得的項目仍列於下方　7 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 50 標準化"
   }
  },
  "fields": {
@@ -349,60 +342,60 @@
    "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
   },
   "foreign_net_100m": {
-   "value": null,
+   "value": -2.67,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261202&type=day&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日尚未發布或查無資料"
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   },
   "trust_net_100m": {
-   "value": null,
+   "value": 49.14,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261202&type=day&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日尚未發布或查無資料"
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   },
   "dealer_net_100m": {
-   "value": null,
+   "value": -56.95,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261202&type=day&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日尚未發布或查無資料"
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   },
   "institutional_net_100m": {
-   "value": null,
+   "value": -10.48,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261202&type=day&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日尚未發布或查無資料"
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   },
   "institutional_net": {
-   "value": null,
+   "value": -10.48,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261202&type=day&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日尚未發布或查無資料"
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   },
   "stock_foreign_net_lots": {
-   "value": null,
+   "value": 992.916,
    "source": "TWSE T86",
    "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "00881 當日無法人交易紀錄"
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   },
   "stock_institutional_net_lots": {
-   "value": null,
+   "value": 1555.027,
    "source": "TWSE T86",
    "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "00881 當日無法人交易紀錄"
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   },
   "wcr": {
    "value": null,
@@ -433,6 +426,70 @@
    "source": "國泰投信 cwapi",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR",
    "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
+  },
+  "sox_ret": {
+   "value": 0.04709123074970001,
+   "source": "Yahoo Finance ^SOX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
+   "status": "ok",
+   "note": ""
+  },
+  "ndx_ret": {
+   "value": 0.01310662523269901,
+   "source": "Yahoo Finance ^IXIC",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
+   "status": "ok",
+   "note": ""
+  },
+  "tsm_ret": {
+   "value": 0.03544355688779999,
+   "source": "Yahoo Finance TSM",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
+   "status": "ok",
+   "note": ""
+  },
+  "nvda_ret": {
+   "value": 0.027007505963730694,
+   "source": "Yahoo Finance NVDA",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
+   "status": "ok",
+   "note": ""
+  },
+  "vix": {
+   "value": 19.260000228881836,
+   "source": "Yahoo Finance ^VIX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
+   "status": "ok",
+   "note": ""
+  },
+  "us10y": {
+   "value": 5.053999900817871,
+   "source": "Yahoo Finance ^TNX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
+   "status": "ok",
+   "note": ""
+  },
+  "usdtwd": {
+   "value": 32.87289810180664,
+   "source": "Yahoo Finance TWD=X",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
+   "status": "ok",
+   "note": ""
+  },
+  "twd_change": {
+   "value": -0.0034619774567296036,
+   "source": "Yahoo Finance TWD=X",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?interval=1d&range=3mo",
+   "as_of": "2026-12-01",
    "status": "ok",
    "note": ""
   }

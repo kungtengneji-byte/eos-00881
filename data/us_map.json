@@ -2,6 +2,7 @@
  "as_of": "2026-12-03",
  "days": 30,
  "off_session_fields": [
+  "us10y",
   "vix"
  ],
  "rule": "台股 T 日對應美股 T−1 時段（避免前視偏誤）",
@@ -64,41 +65,13 @@
   "usable": 24,
   "agree": 15,
   "agree_ratio": 0.625,
-  "taiex_avg_after_sox_up": 0.013059817241099472,
+  "taiex_avg_after_sox_up": 0.013785044969384371,
   "taiex_avg_after_sox_down": -0.016981261068268968,
   "sox_up_days": 10,
   "sox_down_days": 14,
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-10-29",
-   "us_date": "2026-10-28",
-   "us": {
-    "sox_ret": 0.01754844328325711,
-    "ndx_ret": 0.002720733361712968,
-    "tsm_ret": 0.006043021214421795,
-    "nvda_ret": -0.011746340873250216,
-    "vix": 16.90999984741211,
-    "us10y": 5.045000076293945
-   },
-   "tw": {
-    "taiex_change_pct": -0.014186069354305825,
-    "market_foreign_net_100m": -688.15
-   },
-   "us_as_of": {
-    "sox_ret": "2026-10-28",
-    "ndx_ret": "2026-10-28",
-    "tsm_ret": "2026-10-28",
-    "nvda_ret": "2026-10-28",
-    "vix": "2026-10-28",
-    "us10y": "2026-10-28"
-   },
-   "off_session": [],
-   "sox_dir": "up",
-   "taiex_dir": "down",
-   "agree": false
-  },
   {
    "tw_date": "2026-10-30",
    "us_date": "2026-10-29",
@@ -886,7 +859,7 @@
    "agree": true
   },
   {
-   "tw_date": "2026-12-03",
+   "tw_date": "2026-12-02",
    "us_date": "2026-12-01",
    "us": {
     "sox_ret": 0.04709123074970001,
@@ -897,8 +870,8 @@
     "us10y": 5.053999900817871
    },
    "tw": {
-    "taiex_change_pct": null,
-    "market_foreign_net_100m": null
+    "taiex_change_pct": -0.006933792071456839,
+    "market_foreign_net_100m": -2.67
    },
    "us_as_of": {
     "sox_ret": "2026-12-01",
@@ -910,6 +883,36 @@
    },
    "off_session": [],
    "sox_dir": "up",
+   "taiex_dir": "down",
+   "agree": false
+  },
+  {
+   "tw_date": "2026-12-03",
+   "us_date": "2026-12-02",
+   "us": {
+    "sox_ret": -0.025942288570585337,
+    "ndx_ret": -0.004477372384412592,
+    "tsm_ret": -0.020379630533388093,
+    "nvda_ret": -0.03159505333563839,
+    "vix": 18.3799991607666,
+    "us10y": 5.053999900817871
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-12-02",
+    "ndx_ret": "2026-12-02",
+    "tsm_ret": "2026-12-02",
+    "nvda_ret": "2026-12-02",
+    "vix": "2026-12-02",
+    "us10y": "2026-12-01"
+   },
+   "off_session": [
+    "us10y"
+   ],
+   "sox_dir": "down",
    "taiex_dir": null,
    "agree": null
   }
