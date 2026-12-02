@@ -2,21 +2,21 @@
  "instrument": "00881",
  "trade_date": "2026-12-02",
  "first_collected_at": "2026-12-02T12:32:53",
- "updated_at": "2026-12-02T12:32:53",
+ "updated_at": "2026-12-02T17:19:57",
  "windows": [
-  "w1"
+  "w1",
+  "w2"
  ],
  "eos": {
   "rubric_version": "1.1-draft",
   "eos": null,
-  "raw_eos": null,
-  "earned": 0.0,
-  "available": 0.0,
+  "raw_eos": 86.66666666666667,
+  "earned": 13.0,
+  "available": 15.0,
   "coverage_status": "insufficient",
   "published": false,
   "rating": null,
   "missing": [
-   "A1",
    "B1",
    "B2",
    "B3",
@@ -37,19 +37,19 @@
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 13.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 13.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.0049 -> 13"
      }
     ]
    },
@@ -240,15 +240,15 @@
    }
   },
   "summary": {
-   "headline": "當日可計分項目僅 0/100，依規則不計算 EOS；已取得的項目仍列於下方",
+   "headline": "當日可計分項目僅 15/100，依規則不計算 EOS；已取得的項目仍列於下方",
    "drivers": [],
    "drags": [],
    "evidence": [],
    "quality": [
-    "16 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 0 標準化"
+    "15 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 15 標準化"
    ],
    "watch": [],
-   "text": "當日可計分項目僅 0/100，依規則不計算 EOS；已取得的項目仍列於下方　16 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 0 標準化"
+   "text": "當日可計分項目僅 15/100，依規則不計算 EOS；已取得的項目仍列於下方　15 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 15 標準化"
   }
  },
  "fields": {
@@ -419,6 +419,22 @@
    "as_of": null,
    "status": "missing",
    "note": "僅 0/10 檔取得報酬：2382 無 2026-12-02 收盤；3037 無 2026-12-02 收盤；2303 無 2026-12-02 收盤"
+  },
+  "nav": {
+   "value": 43.01,
+   "source": "國泰投信 cwapi",
+   "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR",
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
+  },
+  "premium": {
+   "value": -0.0049,
+   "source": "國泰投信 cwapi",
+   "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR",
+   "as_of": "2026-12-02",
+   "status": "ok",
+   "note": ""
   }
  }
 }
