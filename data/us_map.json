@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "days": 30,
  "off_session_fields": [
   "us10y",
@@ -62,44 +62,16 @@
  },
  "stats": {
   "days": 30,
-  "usable": 25,
-  "agree": 15,
-  "agree_ratio": 0.6,
+  "usable": 24,
+  "agree": 14,
+  "agree_ratio": 0.5833333333333334,
   "taiex_avg_after_sox_up": 0.013785044969384371,
-  "taiex_avg_after_sox_down": -0.014570726161160456,
+  "taiex_avg_after_sox_down": -0.013829949981415606,
   "sox_up_days": 10,
-  "sox_down_days": 15,
+  "sox_down_days": 14,
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-10-30",
-   "us_date": "2026-10-29",
-   "us": {
-    "sox_ret": -0.01419032905576001,
-    "ndx_ret": -0.013752579077550342,
-    "tsm_ret": -0.017519537748724723,
-    "nvda_ret": -0.00798589089845625,
-    "vix": 17.200000762939453,
-    "us10y": 4.988999843597412
-   },
-   "tw": {
-    "taiex_change_pct": -0.024941592677588345,
-    "market_foreign_net_100m": -1124.67
-   },
-   "us_as_of": {
-    "sox_ret": "2026-10-29",
-    "ndx_ret": "2026-10-29",
-    "tsm_ret": "2026-10-29",
-    "nvda_ret": "2026-10-29",
-    "vix": "2026-10-29",
-    "us10y": "2026-10-29"
-   },
-   "off_session": [],
-   "sox_dir": "down",
-   "taiex_dir": "down",
-   "agree": true
-  },
   {
    "tw_date": "2026-10-31",
    "us_date": "2026-10-30",
@@ -915,6 +887,37 @@
    "sox_dir": "down",
    "taiex_dir": "up",
    "agree": false
+  },
+  {
+   "tw_date": "2026-12-04",
+   "us_date": "2026-12-03",
+   "us": {
+    "sox_ret": 0.03900508458087626,
+    "ndx_ret": 0.0034027191216865482,
+    "tsm_ret": 0.013842057919583928,
+    "nvda_ret": -0.007579711885260965,
+    "vix": 18.3799991607666,
+    "us10y": 5.076000213623047
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-12-03",
+    "ndx_ret": "2026-12-03",
+    "tsm_ret": "2026-12-03",
+    "nvda_ret": "2026-12-03",
+    "vix": "2026-12-02",
+    "us10y": "2026-12-02"
+   },
+   "off_session": [
+    "vix",
+    "us10y"
+   ],
+   "sox_dir": "up",
+   "taiex_dir": null,
+   "agree": null
   }
  ]
 }
