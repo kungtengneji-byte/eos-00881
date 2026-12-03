@@ -1657,12 +1657,12 @@
  },
  {
   "date": "2026-12-03",
-  "eos": 61,
+  "eos": 62,
   "rating": "中性等待",
-  "coverage": 85.0,
-  "status": "provisional",
-  "A": null,
-  "A_avail": 0.0,
+  "coverage": 100.0,
+  "status": "confirmed",
+  "A": 10.0,
+  "A_avail": 15.0,
   "B": 15.0,
   "B_avail": 25.0,
   "C": 20.0,
@@ -1674,7 +1674,7 @@
   "F": 7.0,
   "F_avail": 10.0,
   "close": 44.1,
-  "premium": null,
+  "premium": -0.0005,
   "rsi14": 52.07566199005231,
   "volume_ratio": 0.578521813096416
  }

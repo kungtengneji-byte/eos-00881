@@ -2,41 +2,40 @@
  "instrument": "00881",
  "trade_date": "2026-12-03",
  "first_collected_at": "2026-12-03T00:59:07",
- "updated_at": "2026-12-03T17:05:53",
+ "updated_at": "2026-12-03T21:45:12",
  "windows": [
   "w1",
+  "w2",
   "w3",
   "w4"
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": 61,
-  "raw_eos": 60.588235294117645,
-  "earned": 51.5,
-  "available": 85.0,
-  "coverage_status": "provisional",
+  "eos": 62,
+  "raw_eos": 61.5,
+  "earned": 61.5,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
   "rating": "中性等待",
-  "missing": [
-   "A1"
-  ],
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 10.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 10.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.0005 -> 10"
      }
     ]
    },
@@ -101,7 +100,7 @@
       "available": 12.0,
       "max": 12.0,
       "scored": true,
-      "detail": "0.01668 -> 12"
+      "detail": "0.0174 -> 12"
      },
      {
       "id": "C2",
@@ -227,31 +226,28 @@
    }
   },
   "summary": {
-   "headline": "EOS 61/100，屬「中性等待」，較 12-01 下降 16 分",
+   "headline": "EOS 62/100，屬「中性等待」，較 12-01 下降 15 分",
    "drivers": [
     "E 波動/風險 +1.0"
    ],
    "drags": [
     "F 量價/法人 -1.0",
+    "A 價格/折溢價 -3.0",
     "D 海外科技 -12.3"
    ],
    "evidence": [
     "D 海外科技：SOX -2.59%、Nasdaq -0.45%、TSM ADR -2.04%、NVDA -3.16%",
-    "E 波動/風險：VIX 18.38、US10Y 5.05、台幣日變動 -0.35%",
-    "Top10 最大貢獻 台達電 +9.78%（+0.399%）"
+    "A 價格/折溢價：折溢價 -0.05%",
+    "Top10 最大貢獻 台達電 +9.78%（+0.427%）"
    ],
    "quality": [
-    "1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化",
-    "Top10上漲家數、台幣日變動、US10Y、Top10加權貢獻 為較舊時點資料",
-    "成分股權重基準日為 2026-12-02，非當日權重，加權貢獻為估計值",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "台幣日變動、US10Y 為較舊時點資料"
    ],
    "watch": [
-    "距「偏有利」（65 分）尚差 4 分",
-    "距完整填息 55.15 元尚需 25.06%",
-    "當日正式 NAV 尚未發布，折溢價待回補"
+    "距「偏有利」（65 分）尚差 3 分",
+    "距完整填息 55.15 元尚需 25.06%"
    ],
-   "text": "EOS 61/100，屬「中性等待」，較 12-01 下降 16 分　改善：E 波動/風險 +1.0　拖累：F 量價/法人 -1.0、D 海外科技 -12.3　D 海外科技：SOX -2.59%、Nasdaq -0.45%、TSM ADR -2.04%、NVDA -3.16%　E 波動/風險：VIX 18.38、US10Y 5.05、台幣日變動 -0.35%　Top10 最大貢獻 台達電 +9.78%（+0.399%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、台幣日變動、US10Y、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-02，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏有利」（65 分）尚差 4 分；距完整填息 55.15 元尚需 25.06%；當日正式 NAV 尚未發布，折溢價待回補"
+   "text": "EOS 62/100，屬「中性等待」，較 12-01 下降 15 分　改善：E 波動/風險 +1.0　拖累：F 量價/法人 -1.0、A 價格/折溢價 -3.0、D 海外科技 -12.3　D 海外科技：SOX -2.59%、Nasdaq -0.45%、TSM ADR -2.04%、NVDA -3.16%　A 價格/折溢價：折溢價 -0.05%　Top10 最大貢獻 台達電 +9.78%（+0.427%）　資料品質：台幣日變動、US10Y 為較舊時點資料　待觀察：距「偏有利」（65 分）尚差 3 分；距完整填息 55.15 元尚需 25.06%"
   }
  },
  "fields": {
@@ -472,36 +468,36 @@
    "note": ""
   },
   "wcr": {
-   "value": 0.016676296499592316,
+   "value": 0.01739606132988341,
    "source": "國泰投信權重 + TWSE 個股收盤",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
-   "as_of": "2026-12-02",
-   "status": "stale",
-   "note": "權重基準日 2026-12-02，非 2026-12-03 當日權重；歷史日的加權貢獻為估計值"
+   "as_of": "2026-12-03",
+   "status": "ok",
+   "note": "權重基準日 2026-12-03"
   },
   "breadth_count": {
    "value": 10,
    "source": "國泰投信權重 + TWSE 個股收盤",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
-   "as_of": "2026-12-02",
-   "status": "stale",
-   "note": "權重基準日 2026-12-02，非 2026-12-03 當日權重；歷史日的加權貢獻為估計值"
+   "as_of": "2026-12-03",
+   "status": "ok",
+   "note": "權重基準日 2026-12-03"
   },
   "nav": {
-   "value": null,
+   "value": 44.12,
    "source": "國泰投信 cwapi",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價"
+   "as_of": "2026-12-03",
+   "status": "ok",
+   "note": ""
   },
   "premium": {
-   "value": null,
+   "value": -0.0005,
    "source": "國泰投信 cwapi",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價"
+   "as_of": "2026-12-03",
+   "status": "ok",
+   "note": ""
   },
   "open": {
    "value": 42.94,
@@ -604,99 +600,99 @@
     {
      "code": "2330",
      "name": "台積電",
-     "weight": 0.4569,
+     "weight": 0.4464,
      "close": 2315.0,
      "prev_close": 2310.0,
      "ret": 0.0021645021645022577,
-     "contrib": 0.0009889610389610815
+     "contrib": 0.0009662337662338079
     },
     {
      "code": "2454",
      "name": "聯發科",
-     "weight": 0.10339999999999999,
+     "weight": 0.1026,
      "close": 3995.0,
      "prev_close": 3925.0,
      "ret": 0.017834394904458595,
-     "contrib": 0.0018440764331210185
+     "contrib": 0.0018298089171974517
     },
     {
      "code": "2317",
      "name": "鴻海",
-     "weight": 0.0479,
+     "weight": 0.047599999999999996,
      "close": 228.0,
      "prev_close": 224.0,
      "ret": 0.017857142857142794,
-     "contrib": 0.0008553571428571398
+     "contrib": 0.0008499999999999969
     },
     {
      "code": "2308",
      "name": "台達電",
-     "weight": 0.0408,
+     "weight": 0.0437,
      "close": 1235.0,
      "prev_close": 1125.0,
      "ret": 0.09777777777777774,
-     "contrib": 0.003989333333333332
+     "contrib": 0.004272888888888888
     },
     {
      "code": "2383",
      "name": "台光電",
-     "weight": 0.0264,
+     "weight": 0.028300000000000002,
      "close": 4595.0,
      "prev_close": 4180.0,
      "ret": 0.09928229665071764,
-     "contrib": 0.002621052631578946
+     "contrib": 0.0028096889952153093
     },
     {
      "code": "3017",
      "name": "奇鋐",
-     "weight": 0.0256,
+     "weight": 0.0269,
      "close": 3045.0,
      "prev_close": 2830.0,
      "ret": 0.07597173144876335,
-     "contrib": 0.0019448763250883418
+     "contrib": 0.002043639575971734
     },
     {
      "code": "2345",
      "name": "智邦",
-     "weight": 0.0241,
+     "weight": 0.0253,
      "close": 1720.0,
      "prev_close": 1595.0,
      "ret": 0.07836990595611293,
-     "contrib": 0.0018887147335423216
+     "contrib": 0.001982758620689657
     },
     {
      "code": "2382",
      "name": "廣達",
-     "weight": 0.0241,
+     "weight": 0.023799999999999998,
      "close": 278.0,
      "prev_close": 273.5,
      "ret": 0.01645338208409508,
-     "contrib": 0.00039652650822669144
+     "contrib": 0.0003915904936014629
     },
     {
      "code": "3037",
      "name": "欣興",
-     "weight": 0.0202,
+     "weight": 0.021400000000000002,
      "close": 826.0,
      "prev_close": 759.0,
      "ret": 0.08827404479578393,
-     "contrib": 0.0017831357048748355
+     "contrib": 0.0018890645586297763
     },
     {
      "code": "2303",
      "name": "聯電",
-     "weight": 0.018799999999999997,
+     "weight": 0.018600000000000002,
      "close": 94.7,
      "prev_close": 92.9,
      "ret": 0.019375672766415386,
-     "contrib": 0.0003642626480086092
+     "contrib": 0.0003603875134553262
     }
    ],
    "source": "國泰投信權重 + TWSE 個股收盤",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
-   "as_of": "2026-12-02",
-   "status": "stale",
-   "note": "權重基準日 2026-12-02，非 2026-12-03 當日權重；歷史日的加權貢獻為估計值"
+   "as_of": "2026-12-03",
+   "status": "ok",
+   "note": "權重基準日 2026-12-03"
   }
  }
 }
