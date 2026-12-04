@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-04",
  "first_collected_at": "2026-12-04T05:07:54",
- "updated_at": "2026-12-04T09:55:24",
+ "updated_at": "2026-12-04T18:46:26",
  "windows": [
   "w3",
   "w4"
@@ -78,7 +78,7 @@
       "available": 15.0,
       "max": 15.0,
       "scored": true,
-      "detail": "0.0390051 -> 1.0000 x 15"
+      "detail": "0.0390047 -> 1.0000 x 15"
      },
      {
       "id": "F7",
@@ -104,11 +104,9 @@
     "F6 前一美股費半：費半（前一時段） +3.90%",
     "F7 美 10 年期公債殖利率：US10Y 5.08"
    ],
-   "quality": [
-    "US10Y 為較舊時點資料"
-   ],
+   "quality": [],
    "watch": [],
-   "text": "燈號 68/100，屬「續買動能明確」，較 12-03 上升 14 分　改善：F6 前一美股費半 +14.0　拖累：F7 美 10 年期公債殖利率 -0.2　F6 前一美股費半：費半（前一時段） +3.90%　F7 美 10 年期公債殖利率：US10Y 5.08　資料品質：US10Y 為較舊時點資料"
+   "text": "燈號 68/100，屬「續買動能明確」，較 12-03 上升 14 分　改善：F6 前一美股費半 +14.0　拖累：F7 美 10 年期公債殖利率 -0.2　F6 前一美股費半：費半（前一時段） +3.90%　F7 美 10 年期公債殖利率：US10Y 5.08"
   },
   "outlook": {
    "rubric_version": "market-1.0-draft",
@@ -181,7 +179,7 @@
        "available": 15.0,
        "max": 15.0,
        "scored": true,
-       "detail": "0.0390051 -> 1.0000 x 15"
+       "detail": "0.0390047 -> 1.0000 x 15"
       },
       {
        "id": "F7",
@@ -485,11 +483,10 @@
     "drags": [],
     "evidence": [],
     "quality": [
-     "11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化",
-     "US10Y 為較舊時點資料"
+     "11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
     ],
     "watch": [],
-    "text": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方　11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化　US10Y 為較舊時點資料"
+    "text": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方　11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
    },
    "inputs": {
     "taiex_ma5": 41052.554000000004,
@@ -501,7 +498,7 @@
  },
  "fields": {
   "sox_prev_session_ret": {
-   "value": 0.03900508458087626,
+   "value": 0.03900467881259617,
    "source": "Yahoo Finance ^SOX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
    "as_of": "2026-12-03",
@@ -512,12 +509,12 @@
    "value": 5.076000213623047,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-02",
-   "status": "stale",
-   "note": "美股資料為 2026-12-02，較預期的 2026-12-03 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-03",
+   "status": "ok",
+   "note": ""
   },
   "sox_latest_session_ret": {
-   "value": 0.03900508458087626,
+   "value": 0.03900467881259617,
    "source": "Yahoo Finance ^SOX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
    "as_of": "2026-12-03",
@@ -528,7 +525,7 @@
    "value": 5.076000213623047,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "status": "stale",
    "note": "最新已收完的美股時段"
   },

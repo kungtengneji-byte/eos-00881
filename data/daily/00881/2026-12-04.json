@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-04",
  "first_collected_at": "2026-12-04T05:07:53",
- "updated_at": "2026-12-04T09:54:52",
+ "updated_at": "2026-12-04T18:46:25",
  "windows": [
   "w3",
   "w4"
@@ -136,7 +136,7 @@
       "available": 5.0,
       "max": 5.0,
       "scored": true,
-      "detail": "0.03901 -> 100% x 5"
+      "detail": "0.039 -> 100% x 5"
      },
      {
       "id": "D2",
@@ -145,7 +145,7 @@
       "available": 4.0,
       "max": 4.0,
       "scored": true,
-      "detail": "0.01384 -> 80% x 4"
+      "detail": "0.01468 -> 80% x 4"
      },
      {
       "id": "D3",
@@ -239,18 +239,17 @@
    "drags": [],
    "evidence": [],
    "quality": [
-    "9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化",
-    "US10Y 為較舊時點資料"
+    "9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化"
    ],
    "watch": [
     "當日正式 NAV 尚未發布，折溢價待回補"
    ],
-   "text": "當日可計分項目僅 30/100，依規則不計算 EOS；已取得的項目仍列於下方　9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化　US10Y 為較舊時點資料"
+   "text": "當日可計分項目僅 30/100，依規則不計算 EOS；已取得的項目仍列於下方　9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化"
   }
  },
  "fields": {
   "sox_ret": {
-   "value": 0.03900508458087626,
+   "value": 0.03900467881259617,
    "source": "Yahoo Finance ^SOX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
    "as_of": "2026-12-03",
@@ -266,7 +265,7 @@
    "note": ""
   },
   "tsm_ret": {
-   "value": 0.013842057919583928,
+   "value": 0.01467851017625943,
    "source": "Yahoo Finance TSM",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=3mo",
    "as_of": "2026-12-03",
@@ -293,9 +292,9 @@
    "value": 5.076000213623047,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-02",
-   "status": "stale",
-   "note": "美股資料為 2026-12-02，較預期的 2026-12-03 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-03",
+   "status": "ok",
+   "note": ""
   },
   "usdtwd": {
    "value": 32.96269989013672,
