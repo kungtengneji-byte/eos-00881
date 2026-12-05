@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-04",
  "first_collected_at": "2026-12-04T05:07:53",
- "updated_at": "2026-12-04T23:59:45",
+ "updated_at": "2026-12-05T16:54:45",
  "windows": [
   "w1",
   "w3",
@@ -10,33 +10,31 @@
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": 42,
-  "raw_eos": 41.70588235294118,
-  "earned": 35.45,
-  "available": 85.0,
-  "coverage_status": "provisional",
+  "eos": 45,
+  "raw_eos": 45.45,
+  "earned": 45.45,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
   "rating": "偏不利",
-  "missing": [
-   "A1"
-  ],
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 10.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 10.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.0007 -> 10"
      }
     ]
    },
@@ -227,7 +225,7 @@
    }
   },
   "summary": {
-   "headline": "EOS 42/100，屬「偏不利」，較 12-03 下降 20 分",
+   "headline": "EOS 45/100，屬「偏不利」，較 12-03 下降 17 分",
    "drivers": [
     "D 海外科技 +8.9"
    ],
@@ -241,16 +239,12 @@
     "D 海外科技：SOX +3.90%、Nasdaq +0.34%、TSM ADR +1.47%、NVDA -0.76%",
     "Top10 最大拖累 台積電 -2.38%（-1.070%）"
    ],
-   "quality": [
-    "1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
-   ],
+   "quality": [],
    "watch": [
-    "距「中性等待」（50 分）尚差 8 分",
-    "距完整填息 55.15 元尚需 29.28%",
-    "當日正式 NAV 尚未發布，折溢價待回補"
+    "距「中性等待」（50 分）尚差 5 分",
+    "距完整填息 55.15 元尚需 29.28%"
    ],
-   "text": "EOS 42/100，屬「偏不利」，較 12-03 下降 20 分　改善：D 海外科技 +8.9　拖累：E 波動/風險 -2.0、F 量價/法人 -3.0、C 成分股廣度 -20.0　C 成分股廣度：Top10加權貢獻 -2.35%、Top10上漲家數 0/10 檔　D 海外科技：SOX +3.90%、Nasdaq +0.34%、TSM ADR +1.47%、NVDA -0.76%　Top10 最大拖累 台積電 -2.38%（-1.070%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「中性等待」（50 分）尚差 8 分；距完整填息 55.15 元尚需 29.28%；當日正式 NAV 尚未發布，折溢價待回補"
+   "text": "EOS 45/100，屬「偏不利」，較 12-03 下降 17 分　改善：D 海外科技 +8.9　拖累：E 波動/風險 -2.0、F 量價/法人 -3.0、C 成分股廣度 -20.0　C 成分股廣度：Top10加權貢獻 -2.35%、Top10上漲家數 0/10 檔　D 海外科技：SOX +3.90%、Nasdaq +0.34%、TSM ADR +1.47%、NVDA -0.76%　Top10 最大拖累 台積電 -2.38%（-1.070%）　待觀察：距「中性等待」（50 分）尚差 5 分；距完整填息 55.15 元尚需 29.28%"
   }
  },
  "fields": {
@@ -487,20 +481,20 @@
    "note": "權重基準日 2026-12-04"
   },
   "nav": {
-   "value": null,
+   "value": 42.69,
    "source": "國泰投信 cwapi",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價"
+   "as_of": "2026-12-04",
+   "status": "ok",
+   "note": ""
   },
   "premium": {
-   "value": null,
+   "value": -0.0007000000000000001,
    "source": "國泰投信 cwapi",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價"
+   "as_of": "2026-12-04",
+   "status": "ok",
+   "note": ""
   },
   "open": {
    "value": 44.5,

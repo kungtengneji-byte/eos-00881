@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-11-28",
  "first_collected_at": "2026-11-28T01:29:35",
- "updated_at": "2026-12-04T09:55:02",
+ "updated_at": "2026-12-05T16:54:52",
  "windows": [
   "w1",
   "w2",
@@ -407,7 +407,7 @@
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
    "as_of": null,
    "status": "missing",
-   "note": "僅 0/10 檔取得報酬：2382 無 2026-11-28 收盤；3037 無 2026-11-28 收盤；2303 無 2026-11-28 收盤"
+   "note": "僅 0/10 檔取得報酬：2345 無 2026-11-28 收盤；3037 無 2026-11-28 收盤；2303 無 2026-11-28 收盤"
   },
   "breadth_count": {
    "value": null,
@@ -415,7 +415,7 @@
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
    "as_of": null,
    "status": "missing",
-   "note": "僅 0/10 檔取得報酬：2382 無 2026-11-28 收盤；3037 無 2026-11-28 收盤；2303 無 2026-11-28 收盤"
+   "note": "僅 0/10 檔取得報酬：2345 無 2026-11-28 收盤；3037 無 2026-11-28 收盤；2303 無 2026-11-28 收盤"
   },
   "nav": {
    "value": null,
