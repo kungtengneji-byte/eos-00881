@@ -2,39 +2,38 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-07",
  "first_collected_at": "2026-12-07T10:50:00",
- "updated_at": "2026-12-07T10:50:00",
+ "updated_at": "2026-12-08T19:47:54",
  "windows": [
-  "w3"
+  "w3",
+  "w4"
  ],
  "eos": {
   "rubric_version": "market-1.0-draft",
-  "eos": 58,
-  "raw_eos": 58.2365485797119,
-  "earned": 46.5892,
-  "available": 80.0,
-  "coverage_status": "provisional",
+  "eos": 69,
+  "raw_eos": 69.45029764031983,
+  "earned": 69.4503,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
-  "rating": "可續買但進入賣壓測試區",
-  "missing": [
-   "F3"
-  ],
+  "rating": "續買動能明確",
+  "missing": [],
   "dimensions": {
    "LIGHT": {
     "key": "LIGHT",
     "name": "外資續買燈號",
-    "earned": 46.589238863769516,
-    "available": 80.0,
+    "earned": 69.45029764031983,
+    "available": 100.0,
     "max": 100.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "F1",
       "name": "本波連買天數餘裕",
-      "earned": 11.25,
+      "earned": 7.5,
       "available": 15.0,
       "max": 15.0,
       "scored": true,
-      "detail": "1 -> 0.7500 x 15"
+      "detail": "2 -> 0.5000 x 15"
      },
      {
       "id": "F2",
@@ -43,16 +42,16 @@
       "available": 15.0,
       "max": 15.0,
       "scored": true,
-      "detail": "-412.18 -> 1.0000 x 15"
+      "detail": "-519.25 -> 1.0000 x 15"
      },
      {
       "id": "F3",
       "name": "外資期貨 5 日回補",
-      "earned": null,
-      "available": 0.0,
+      "earned": 20.0,
+      "available": 20.0,
       "max": 20.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "13606 -> 1.0000 x 20"
      },
      {
       "id": "F4",
@@ -61,16 +60,16 @@
       "available": 15.0,
       "max": 15.0,
       "scored": true,
-      "detail": "0.219841 -> 1.0000 x 15"
+      "detail": "0.285001 -> 1.0000 x 15"
      },
      {
       "id": "F5",
       "name": "融資熱度（反向）",
-      "earned": 3.5992409999999837,
+      "earned": 9.670296000000008,
       "available": 10.0,
       "max": 10.0,
       "scored": true,
-      "detail": "28.0152 -> 0.3599 x 10"
+      "detail": "-93.4059 -> 0.9670 x 10"
      },
      {
       "id": "F6",
@@ -84,59 +83,61 @@
      {
       "id": "F7",
       "name": "美 10 年期公債殖利率",
-      "earned": 1.7399978637695312,
+      "earned": 2.280001640319824,
       "available": 10.0,
       "max": 10.0,
       "scored": true,
-      "detail": "5.076 -> 0.1740 x 10"
+      "detail": "5.022 -> 0.2280 x 10"
      }
     ]
    }
   },
   "summary": {
-   "headline": "燈號 58/100，屬「可續買但進入賣壓測試區」，較 12-05 持平",
-   "drivers": [],
-   "drags": [],
-   "evidence": [],
+   "headline": "燈號 69/100，屬「續買動能明確」，較 12-05 上升 11 分",
+   "drivers": [
+    "F5 融資熱度（反向） +6.1",
+    "F7 美 10 年期公債殖利率 +0.5"
+   ],
+   "drags": [
+    "F1 本波連買天數餘裕 -3.8"
+   ],
+   "evidence": [
+    "F5 融資熱度（反向）：融資2日變化 -93.4 億元",
+    "F1 本波連買天數餘裕：本波連買天數 2 天"
+   ],
    "quality": [
-    "1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化",
-    "費半（前一時段）、US10Y 為較舊時點資料",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "費半（前一時段）、US10Y 為較舊時點資料"
    ],
-   "watch": [
-    "距「續買動能明確」（65 分）尚差 7 分"
-   ],
-   "text": "燈號 58/100，屬「可續買但進入賣壓測試區」，較 12-05 持平　資料品質：1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化；費半（前一時段）、US10Y 為較舊時點資料；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「續買動能明確」（65 分）尚差 7 分"
+   "watch": [],
+   "text": "燈號 69/100，屬「續買動能明確」，較 12-05 上升 11 分　改善：F5 融資熱度（反向） +6.1、F7 美 10 年期公債殖利率 +0.5　拖累：F1 本波連買天數餘裕 -3.8　F5 融資熱度（反向）：融資2日變化 -93.4 億元　F1 本波連買天數餘裕：本波連買天數 2 天　資料品質：費半（前一時段）、US10Y 為較舊時點資料"
   },
   "outlook": {
    "rubric_version": "market-1.0-draft",
-   "eos": 58,
-   "raw_eos": 58.2365485797119,
-   "earned": 46.5892,
-   "available": 80.0,
-   "coverage_status": "provisional",
+   "eos": 70,
+   "raw_eos": 69.63029413079835,
+   "earned": 69.6303,
+   "available": 100.0,
+   "coverage_status": "confirmed",
    "published": true,
-   "rating": "可續買但進入賣壓測試區",
-   "missing": [
-    "F3"
-   ],
+   "rating": "續買動能明確",
+   "missing": [],
    "dimensions": {
     "LIGHT": {
      "key": "LIGHT",
      "name": "外資續買燈號",
-     "earned": 46.589238863769516,
-     "available": 80.0,
+     "earned": 69.63029413079835,
+     "available": 100.0,
      "max": 100.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "F1",
        "name": "本波連買天數餘裕",
-       "earned": 11.25,
+       "earned": 7.5,
        "available": 15.0,
        "max": 15.0,
        "scored": true,
-       "detail": "1 -> 0.7500 x 15"
+       "detail": "2 -> 0.5000 x 15"
       },
       {
        "id": "F2",
@@ -145,16 +146,16 @@
        "available": 15.0,
        "max": 15.0,
        "scored": true,
-       "detail": "-412.18 -> 1.0000 x 15"
+       "detail": "-519.25 -> 1.0000 x 15"
       },
       {
        "id": "F3",
        "name": "外資期貨 5 日回補",
-       "earned": null,
-       "available": 0.0,
+       "earned": 20.0,
+       "available": 20.0,
        "max": 20.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "13606 -> 1.0000 x 20"
       },
       {
        "id": "F4",
@@ -163,16 +164,16 @@
        "available": 15.0,
        "max": 15.0,
        "scored": true,
-       "detail": "0.219841 -> 1.0000 x 15"
+       "detail": "0.285001 -> 1.0000 x 15"
       },
       {
        "id": "F5",
        "name": "融資熱度（反向）",
-       "earned": 3.5992409999999837,
+       "earned": 9.670296000000008,
        "available": 10.0,
        "max": 10.0,
        "scored": true,
-       "detail": "28.0152 -> 0.3599 x 10"
+       "detail": "-93.4059 -> 0.9670 x 10"
       },
       {
        "id": "F6",
@@ -181,26 +182,26 @@
        "available": 15.0,
        "max": 15.0,
        "scored": true,
-       "detail": "-0.0639663 -> 0.0000 x 15"
+       "detail": "-0.0395868 -> 0.0000 x 15"
       },
       {
        "id": "F7",
        "name": "美 10 年期公債殖利率",
-       "earned": 1.7399978637695312,
+       "earned": 2.45999813079834,
        "available": 10.0,
        "max": 10.0,
        "scored": true,
-       "detail": "5.076 -> 0.1740 x 10"
+       "detail": "5.004 -> 0.2460 x 10"
       }
      ]
     }
    },
-   "us_session": "2026-12-04",
-   "same_as_today": true
+   "us_session": "2026-12-07",
+   "same_as_today": false
   },
   "levels": {
    "as_of": "2026-12-07",
-   "latest_close": 40963.46,
+   "latest_close": 38886.28,
    "window_days": 60,
    "rows": [
     {
@@ -210,7 +211,7 @@
      "kind": "區間",
      "date": "2026-10-06",
      "basis": "視窗內最高盤中價，也是 F4 的分母",
-     "gap_pct": 0.219841292703302
+     "gap_pct": 0.2850012909437467
     },
     {
      "key": "resistance_1",
@@ -219,7 +220,7 @@
      "kind": "區間",
      "date": "2026-10-07",
      "basis": "與壓力2 構成前高壓力帶",
-     "gap_pct": 0.2197917363425843
+     "gap_pct": 0.2849490874416376
     },
     {
      "key": "band_low",
@@ -228,7 +229,7 @@
      "kind": "區間",
      "date": "2026-10-06",
      "basis": "期間最高收盤與前波外資成本取高者",
-     "gap_pct": 0.21626810821156228
+     "gap_pct": 0.28123723842959536
     },
     {
      "key": "res_swing_1",
@@ -237,7 +238,7 @@
      "kind": "K線",
      "date": "2026-12-02",
      "basis": "前後各 2 日皆不高於它的轉折高",
-     "gap_pct": 0.041302663398062656
+     "gap_pct": 0.09692570232997344
     },
     {
      "key": "foreign_cost",
@@ -246,7 +247,7 @@
      "kind": "資金",
      "date": null,
      "basis": "2026-12-03~2026-12-03 買超金額加權的指數平均",
-     "gap_pct": 0.026355927941633883
+     "gap_pct": 0.08118056034159093
     },
     {
      "key": "support_1",
@@ -255,7 +256,7 @@
      "kind": "K線",
      "date": "2026-11-23",
      "basis": "最近被收盤站上的前一日盤中高",
-     "gap_pct": -0.09411460848277953
+     "gap_pct": -0.04572512464550482
     },
     {
      "key": "range_low",
@@ -264,16 +265,16 @@
      "kind": "區間",
      "date": "2026-11-20",
      "basis": "視窗內最低收盤",
-     "gap_pct": -0.12035531178274483
+     "gap_pct": -0.07336752191261287
     }
    ]
   },
   "washout": {
    "rubric_version": "washout-0.2",
    "eos": null,
-   "raw_eos": 0.0,
-   "earned": 0.0,
-   "available": 8.0,
+   "raw_eos": 27.11864406779661,
+   "earned": 16.0,
+   "available": 59.0,
    "coverage_status": "insufficient",
    "published": false,
    "rating": null,
@@ -281,14 +282,7 @@
     "W1a",
     "W1b",
     "W2a",
-    "W2b",
-    "W3a",
-    "W3b",
-    "W4a",
-    "W5a",
-    "W5b",
-    "W6a",
-    "W7b"
+    "W5a"
    ],
    "dimensions": {
     "W1": {
@@ -322,8 +316,8 @@
     "W2": {
      "key": "W2",
      "name": "回檔量與市場廣度",
-     "earned": null,
-     "available": 0.0,
+     "earned": 0.0,
+     "available": 6.0,
      "max": 20.0,
      "complete": false,
      "items": [
@@ -339,66 +333,66 @@
       {
        "id": "W2b",
        "name": "市場廣度（上漲佔比）",
-       "earned": null,
-       "available": 0.0,
+       "earned": 0.0,
+       "available": 6.0,
        "max": 6.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "8.09 -> 0"
       }
      ]
     },
     "W3": {
      "key": "W3",
      "name": "K線與支撐結構",
-     "earned": null,
-     "available": 0.0,
+     "earned": 0.0,
+     "available": 15.0,
      "max": 15.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W3a",
        "name": "均線結構",
-       "earned": null,
-       "available": 0.0,
+       "earned": 0.0,
+       "available": 5.0,
        "max": 5.0,
-       "scored": false,
-       "detail": "四項條件全缺"
+       "scored": true,
+       "detail": "0/5 成立(無)"
       },
       {
        "id": "W3b",
        "name": "收盤在當日區間的位置",
-       "earned": null,
-       "available": 0.0,
+       "earned": 0.0,
+       "available": 10.0,
        "max": 10.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "0 -> 0"
       }
      ]
     },
     "W4": {
      "key": "W4",
      "name": "融資籌碼清洗",
-     "earned": null,
-     "available": 0.0,
+     "earned": 15.0,
+     "available": 15.0,
      "max": 15.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W4a",
        "name": "融資餘額日變化",
-       "earned": null,
-       "available": 0.0,
+       "earned": 15.0,
+       "available": 15.0,
        "max": 15.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "-93.41 -> 15"
       }
      ]
     },
     "W5": {
      "key": "W5",
      "name": "期貨與選擇權",
-     "earned": null,
-     "available": 0.0,
+     "earned": 1.0,
+     "available": 3.0,
      "max": 10.0,
      "complete": false,
      "items": [
@@ -414,30 +408,30 @@
       {
        "id": "W5b",
        "name": "臺指選擇權未平倉 P/C 比",
-       "earned": null,
-       "available": 0.0,
+       "earned": 1.0,
+       "available": 3.0,
        "max": 3.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "54.86 -> 1"
       }
      ]
     },
     "W6": {
      "key": "W6",
      "name": "法人別一致性",
-     "earned": null,
-     "available": 0.0,
+     "earned": 0.0,
+     "available": 10.0,
      "max": 10.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W6a",
        "name": "三大法人當日同向家數",
-       "earned": null,
-       "available": 0.0,
+       "earned": 0.0,
+       "available": 10.0,
        "max": 10.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "0 -> 0"
       }
      ]
     },
@@ -445,9 +439,9 @@
      "key": "W7",
      "name": "近一至三日重新站回",
      "earned": 0.0,
-     "available": 8.0,
+     "available": 10.0,
      "max": 10.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W7a",
@@ -461,31 +455,41 @@
       {
        "id": "W7b",
        "name": "廣度是否同步",
-       "earned": null,
-       "available": 0.0,
+       "earned": 0.0,
+       "available": 2.0,
        "max": 2.0,
-       "scored": false,
-       "detail": "四項條件全缺"
+       "scored": true,
+       "detail": "0/1 成立(無)"
       }
      ]
     }
    },
    "summary": {
-    "headline": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方",
+    "headline": "當日可計分項目僅 59/100，依規則不計算 EOS；已取得的項目仍列於下方",
     "drivers": [],
     "drags": [],
     "evidence": [],
     "quality": [
-     "11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化",
+     "4 個子項缺值不計分（W1a, W1b, W2a, W5a），EOS 以可得滿分 59 標準化",
      "費半（前一時段）、US10Y 為較舊時點資料"
     ],
     "watch": [],
-    "text": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方　11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化　費半（前一時段）、US10Y 為較舊時點資料"
+    "text": "當日可計分項目僅 59/100，依規則不計算 EOS；已取得的項目仍列於下方　4 個子項缺值不計分（W1a, W1b, W2a, W5a），EOS 以可得滿分 59 標準化　費半（前一時段）、US10Y 為較舊時點資料"
    },
    "inputs": {
-    "taiex_ma5": 41383.63,
-    "taiex_ma10": 40050.771,
-    "taiex_ma20": 40584.6375,
+    "margin_change_100m": -93.4141,
+    "advance_ratio_pct": 8.09,
+    "txo_pc_oi_pct": 54.86,
+    "close_position": 0.0,
+    "taiex_direction": "down",
+    "breadth_positive": false,
+    "taiex_gt_ma5": false,
+    "taiex_ma5": 40936.976,
+    "taiex_gt_ma10": false,
+    "taiex_ma10": 40258.21,
+    "taiex_gt_ma20": false,
+    "taiex_ma20": 40445.8665,
+    "institutions_buying": 0,
     "recovered_days_3": 0
    }
   }
@@ -500,27 +504,27 @@
    "note": "前一完整美股時段（T-1）的費半漲跌，對應當日燈號"
   },
   "us10y": {
-   "value": 5.076000213623047,
+   "value": 5.021999835968018,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-03",
-   "status": "stale",
-   "note": "美股資料為 2026-12-03，較預期的 2026-12-06 舊 3 天（休市或缺值）"
-  },
-  "sox_latest_session_ret": {
-   "value": -0.0639663084967359,
-   "source": "Yahoo Finance ^SOX",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
    "as_of": "2026-12-04",
    "status": "stale",
+   "note": "美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）"
+  },
+  "sox_latest_session_ret": {
+   "value": -0.039586823236864244,
+   "source": "Yahoo Finance ^SOX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
+   "as_of": "2026-12-07",
+   "status": "ok",
    "note": "最新已收完的美股時段，對應明日展望燈號"
   },
   "us10y_latest": {
-   "value": 5.076000213623047,
+   "value": 5.004000186920166,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-03",
-   "status": "stale",
+   "as_of": "2026-12-07",
+   "status": "ok",
    "note": "最新已收完的美股時段"
   },
   "completed_buy_waves": {
@@ -596,7 +600,7 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "wave_days": {
-   "value": 1,
+   "value": 2,
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-07",
@@ -604,7 +608,7 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "wave_cumulative_100m": {
-   "value": -412.18,
+   "value": -519.25,
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-07",
@@ -652,7 +656,7 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "latest_close": {
-   "value": 40963.46,
+   "value": 38886.28,
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-07",
@@ -660,7 +664,7 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "gap_to_resistance_pct": {
-   "value": 0.2198412927033019,
+   "value": 0.2850012909437467,
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-07",
@@ -668,15 +672,15 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "foreign_futures_oi_change_5d": {
-   "value": null,
+   "value": 13606.0,
    "source": "marketflow",
    "url": "",
-   "as_of": null,
-   "status": "missing",
-   "note": "歷史序列不足"
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": "由最近 60 個交易日的序列推導"
   },
   "margin_change_2d_100m": {
-   "value": 28.015180000000328,
+   "value": -93.40592000000015,
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-07",
@@ -690,6 +694,238 @@
    "as_of": "2026-12-07",
    "status": "ok",
    "note": "由最近 60 個交易日的序列推導"
+  },
+  "stock_flow_count": {
+   "value": 1322,
+   "source": "TWSE T86",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": "當日有法人交易紀錄的檔數，明細存於 data/stocks/"
+  },
+  "taiex": {
+   "value": 38886.28,
+   "source": "TWSE FMTQIK",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "taiex_change": {
+   "value": -2077.18,
+   "source": "TWSE FMTQIK",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "taiex_change_pct": {
+   "value": -0.05070811889425356,
+   "source": "TWSE FMTQIK",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "market_turnover_100m": {
+   "value": 6914.08209105,
+   "source": "TWSE FMTQIK",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "taiex_open": {
+   "value": 40456.67,
+   "source": "TWSE MI_5MINS_HIST",
+   "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261201&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "taiex_high": {
+   "value": 40456.67,
+   "source": "TWSE MI_5MINS_HIST",
+   "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261201&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "taiex_low": {
+   "value": 38886.28,
+   "source": "TWSE MI_5MINS_HIST",
+   "url": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261201&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "foreign_net_100m": {
+   "value": -107.07,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261207&type=day&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "trust_net_100m": {
+   "value": -67.25,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261207&type=day&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "dealer_net_100m": {
+   "value": -32.46,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261207&type=day&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "institutional_net_100m": {
+   "value": -206.77,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261207&type=day&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "market_foreign_net_100m": {
+   "value": -107.07,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261207&type=day&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": "上市外資及陸資（不含外資自營商）現貨買賣超"
+  },
+  "margin_balance_100m": {
+   "value": 4276.40528,
+   "source": "TWSE MI_MARGN",
+   "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261207&selectType=MS&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": "融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號"
+  },
+  "margin_prev_100m": {
+   "value": 4369.81938,
+   "source": "TWSE MI_MARGN",
+   "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261207&selectType=MS&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "margin_change_100m": {
+   "value": -93.4141,
+   "source": "TWSE MI_MARGN",
+   "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261207&selectType=MS&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "foreign_futures_net_oi": {
+   "value": -96978.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": "負值為淨空單；淨空擴大代表外資對後市偏空避險"
+  },
+  "foreign_futures_long_oi": {
+   "value": 9745.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "foreign_futures_short_oi": {
+   "value": 106723.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "dealer_futures_net_oi": {
+   "value": -1920.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "trust_futures_net_oi": {
+   "value": 97036.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "advancing": {
+   "value": 85.0,
+   "source": "TWSE MI_INDEX 漲跌證券數合計",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "declining": {
+   "value": 966.0,
+   "source": "TWSE MI_INDEX 漲跌證券數合計",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "unchanged": {
+   "value": 26.0,
+   "source": "TWSE MI_INDEX 漲跌證券數合計",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "limit_up": {
+   "value": 3.0,
+   "source": "TWSE MI_INDEX 漲跌證券數合計",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "limit_down": {
+   "value": 54.0,
+   "source": "TWSE MI_INDEX 漲跌證券數合計",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "advance_ratio_pct": {
+   "value": 8.09,
+   "source": "TWSE MI_INDEX 漲跌證券數合計",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "txo_pc_volume_pct": {
+   "value": 79.43,
+   "source": "TAIFEX 選擇權買賣權比",
+   "url": "https://www.taifex.com.tw/cht/3/pcRatioDown",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
+  },
+  "txo_pc_oi_pct": {
+   "value": 54.86,
+   "source": "TAIFEX 選擇權買賣權比",
+   "url": "https://www.taifex.com.tw/cht/3/pcRatioDown",
+   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": ""
   }
  }
 }

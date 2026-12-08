@@ -1132,5 +1132,33 @@
   "market_foreign_net_100m": -412.18,
   "foreign_futures_net_oi": -103586.0,
   "margin_balance_100m": 4369.8112
+ },
+ {
+  "date": "2026-12-07",
+  "eos": 69,
+  "rating": "續買動能明確",
+  "coverage": 100.0,
+  "status": "confirmed",
+  "LIGHT": 69.45029764031983,
+  "LIGHT_avail": 100.0,
+  "taiex": 38886.28,
+  "taiex_change_pct": -0.05070811889425356,
+  "market_foreign_net_100m": -107.07,
+  "foreign_futures_net_oi": -96978.0,
+  "margin_balance_100m": 4276.40528
+ },
+ {
+  "date": "2026-12-08",
+  "eos": 64,
+  "rating": "可續買但進入賣壓測試區",
+  "coverage": 100.0,
+  "status": "confirmed",
+  "LIGHT": 63.559239130798325,
+  "LIGHT_avail": 100.0,
+  "taiex": 38976.81,
+  "taiex_change_pct": 0.002328070465984404,
+  "market_foreign_net_100m": -249.46,
+  "foreign_futures_net_oi": -97085.0,
+  "margin_balance_100m": null
  }
 ]

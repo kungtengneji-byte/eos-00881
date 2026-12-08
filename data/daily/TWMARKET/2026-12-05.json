@@ -2,16 +2,16 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-05",
  "first_collected_at": "2026-12-05T03:51:18",
- "updated_at": "2026-12-05T16:55:15",
+ "updated_at": "2026-12-08T19:48:12",
  "windows": [
   "w2",
   "w4"
  ],
  "eos": {
   "rubric_version": "market-1.0-draft",
-  "eos": 58,
-  "raw_eos": 58.2365485797119,
-  "earned": 46.5892,
+  "eos": 59,
+  "raw_eos": 58.91155330039977,
+  "earned": 47.1292,
   "available": 80.0,
   "coverage_status": "provisional",
   "published": true,
@@ -23,7 +23,7 @@
    "LIGHT": {
     "key": "LIGHT",
     "name": "外資續買燈號",
-    "earned": 46.589238863769516,
+    "earned": 47.12924264031981,
     "available": 80.0,
     "max": 100.0,
     "complete": false,
@@ -85,39 +85,41 @@
      {
       "id": "F7",
       "name": "美 10 年期公債殖利率",
-      "earned": 1.7399978637695312,
+      "earned": 2.280001640319824,
       "available": 10.0,
       "max": 10.0,
       "scored": true,
-      "detail": "5.076 -> 0.1740 x 10"
+      "detail": "5.022 -> 0.2280 x 10"
      }
     ]
    }
   },
   "summary": {
-   "headline": "燈號 58/100，屬「可續買但進入賣壓測試區」，較 12-04 下降 14 分",
-   "drivers": [],
+   "headline": "燈號 59/100，屬「可續買但進入賣壓測試區」，較 12-04 下降 13 分",
+   "drivers": [
+    "F7 美 10 年期公債殖利率 +0.5"
+   ],
    "drags": [
     "F6 前一美股費半 -15.0"
    ],
    "evidence": [
-    "F6 前一美股費半：費半（前一時段） -6.40%"
+    "F6 前一美股費半：費半（前一時段） -6.40%",
+    "F7 美 10 年期公債殖利率：US10Y 5.02"
    ],
    "quality": [
     "1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化",
-    "US10Y 為較舊時點資料",
     "覆蓋率未達 90，分數為暫定值，回補後會更新"
    ],
    "watch": [
-    "距「續買動能明確」（65 分）尚差 7 分"
+    "距「續買動能明確」（65 分）尚差 6 分"
    ],
-   "text": "燈號 58/100，屬「可續買但進入賣壓測試區」，較 12-04 下降 14 分　拖累：F6 前一美股費半 -15.0　F6 前一美股費半：費半（前一時段） -6.40%　資料品質：1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化；US10Y 為較舊時點資料；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「續買動能明確」（65 分）尚差 7 分"
+   "text": "燈號 59/100，屬「可續買但進入賣壓測試區」，較 12-04 下降 13 分　改善：F7 美 10 年期公債殖利率 +0.5　拖累：F6 前一美股費半 -15.0　F6 前一美股費半：費半（前一時段） -6.40%　F7 美 10 年期公債殖利率：US10Y 5.02　資料品質：1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「續買動能明確」（65 分）尚差 6 分"
   },
   "outlook": {
    "rubric_version": "market-1.0-draft",
-   "eos": 58,
-   "raw_eos": 58.2365485797119,
-   "earned": 46.5892,
+   "eos": 59,
+   "raw_eos": 58.91155330039977,
+   "earned": 47.1292,
    "available": 80.0,
    "coverage_status": "provisional",
    "published": true,
@@ -129,7 +131,7 @@
     "LIGHT": {
      "key": "LIGHT",
      "name": "外資續買燈號",
-     "earned": 46.589238863769516,
+     "earned": 47.12924264031981,
      "available": 80.0,
      "max": 100.0,
      "complete": false,
@@ -191,11 +193,11 @@
       {
        "id": "F7",
        "name": "美 10 年期公債殖利率",
-       "earned": 1.7399978637695312,
+       "earned": 2.280001640319824,
        "available": 10.0,
        "max": 10.0,
        "scored": true,
-       "detail": "5.076 -> 0.1740 x 10"
+       "detail": "5.022 -> 0.2280 x 10"
       }
      ]
     }
@@ -481,11 +483,10 @@
     "drags": [],
     "evidence": [],
     "quality": [
-     "11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化",
-     "US10Y 為較舊時點資料"
+     "11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
     ],
     "watch": [],
-    "text": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方　11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化　US10Y 為較舊時點資料"
+    "text": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方　11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
    },
    "inputs": {
     "taiex_ma5": 41383.63,
@@ -865,12 +866,12 @@
    "note": "前一完整美股時段（T-1）的費半漲跌，對應當日燈號"
   },
   "us10y": {
-   "value": 5.076000213623047,
+   "value": 5.021999835968018,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-03",
-   "status": "stale",
-   "note": "美股資料為 2026-12-03，較預期的 2026-12-04 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-04",
+   "status": "ok",
+   "note": ""
   },
   "sox_latest_session_ret": {
    "value": -0.0639663084967359,
@@ -881,10 +882,10 @@
    "note": "最新已收完的美股時段，對應明日展望燈號"
   },
   "us10y_latest": {
-   "value": 5.076000213623047,
+   "value": 5.021999835968018,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "status": "stale",
    "note": "最新已收完的美股時段"
   }
