@@ -2,32 +2,30 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-09",
  "first_collected_at": "2026-12-09T03:34:28",
- "updated_at": "2026-12-09T08:14:22",
+ "updated_at": "2026-12-09T14:03:50",
  "windows": [
   "w1",
-  "w2"
+  "w2",
+  "w3"
  ],
  "eos": {
   "rubric_version": "market-1.0-draft",
-  "eos": 85,
-  "raw_eos": 84.56039466666667,
-  "earned": 63.4203,
-  "available": 75.0,
-  "coverage_status": "provisional",
+  "eos": 72,
+  "raw_eos": 71.76690813692848,
+  "earned": 71.7669,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
   "rating": "續買動能明確",
-  "missing": [
-   "F6",
-   "F7"
-  ],
+  "missing": [],
   "dimensions": {
    "LIGHT": {
     "key": "LIGHT",
     "name": "外資續買燈號",
-    "earned": 63.42029600000001,
-    "available": 75.0,
+    "earned": 71.76690813692848,
+    "available": 100.0,
     "max": 100.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "F1",
@@ -77,42 +75,128 @@
      {
       "id": "F6",
       "name": "前一美股費半",
-      "earned": null,
-      "available": 0.0,
+      "earned": 5.886614006130129,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.00645354 -> 0.3924 x 15"
      },
      {
       "id": "F7",
       "name": "美 10 年期公債殖利率",
-      "earned": null,
-      "available": 0.0,
+      "earned": 2.45999813079834,
+      "available": 10.0,
       "max": 10.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "5.004 -> 0.2460 x 10"
      }
     ]
    }
   },
   "summary": {
-   "headline": "燈號 85/100，屬「續買動能明確」，較 12-08 上升 21 分",
+   "headline": "燈號 72/100，屬「續買動能明確」，較 12-08 上升 8 分",
    "drivers": [
-    "F5 融資熱度（反向） +6.1"
+    "F5 融資熱度（反向） +6.1",
+    "F6 前一美股費半 +5.9"
    ],
    "drags": [
     "F1 本波連買天數餘裕 -3.8"
    ],
    "evidence": [
     "F5 融資熱度（反向）：融資2日變化 -93.4 億元",
-    "F1 本波連買天數餘裕：本波連買天數 3 天"
+    "F6 前一美股費半：費半（前一時段） -0.65%"
    ],
-   "quality": [
-    "2 個子項缺值不計分（F6, F7），EOS 以可得滿分 75 標準化",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
-   ],
+   "quality": [],
    "watch": [],
-   "text": "燈號 85/100，屬「續買動能明確」，較 12-08 上升 21 分　改善：F5 融資熱度（反向） +6.1　拖累：F1 本波連買天數餘裕 -3.8　F5 融資熱度（反向）：融資2日變化 -93.4 億元　F1 本波連買天數餘裕：本波連買天數 3 天　資料品質：2 個子項缺值不計分（F6, F7），EOS 以可得滿分 75 標準化；覆蓋率未達 90，分數為暫定值，回補後會更新"
+   "text": "燈號 72/100，屬「續買動能明確」，較 12-08 上升 8 分　改善：F5 融資熱度（反向） +6.1、F6 前一美股費半 +5.9　拖累：F1 本波連買天數餘裕 -3.8　F5 融資熱度（反向）：融資2日變化 -93.4 億元　F6 前一美股費半：費半（前一時段） -0.65%"
+  },
+  "outlook": {
+   "rubric_version": "market-1.0-draft",
+   "eos": 72,
+   "raw_eos": 71.76690813692848,
+   "earned": 71.7669,
+   "available": 100.0,
+   "coverage_status": "confirmed",
+   "published": true,
+   "rating": "續買動能明確",
+   "missing": [],
+   "dimensions": {
+    "LIGHT": {
+     "key": "LIGHT",
+     "name": "外資續買燈號",
+     "earned": 71.76690813692848,
+     "available": 100.0,
+     "max": 100.0,
+     "complete": true,
+     "items": [
+      {
+       "id": "F1",
+       "name": "本波連買天數餘裕",
+       "earned": 3.75,
+       "available": 15.0,
+       "max": 15.0,
+       "scored": true,
+       "detail": "3 -> 0.2500 x 15"
+      },
+      {
+       "id": "F2",
+       "name": "本波累計規模餘裕",
+       "earned": 15.0,
+       "available": 15.0,
+       "max": 15.0,
+       "scored": true,
+       "detail": "-768.71 -> 1.0000 x 15"
+      },
+      {
+       "id": "F3",
+       "name": "外資期貨 5 日回補",
+       "earned": 20.0,
+       "available": 20.0,
+       "max": 20.0,
+       "scored": true,
+       "detail": "10990 -> 1.0000 x 20"
+      },
+      {
+       "id": "F4",
+       "name": "距前高壓力空間",
+       "earned": 15.0,
+       "available": 15.0,
+       "max": 15.0,
+       "scored": true,
+       "detail": "0.282017 -> 1.0000 x 15"
+      },
+      {
+       "id": "F5",
+       "name": "融資熱度（反向）",
+       "earned": 9.670296000000008,
+       "available": 10.0,
+       "max": 10.0,
+       "scored": true,
+       "detail": "-93.4059 -> 0.9670 x 10"
+      },
+      {
+       "id": "F6",
+       "name": "前一美股費半",
+       "earned": 5.886614006130129,
+       "available": 15.0,
+       "max": 15.0,
+       "scored": true,
+       "detail": "-0.00645354 -> 0.3924 x 15"
+      },
+      {
+       "id": "F7",
+       "name": "美 10 年期公債殖利率",
+       "earned": 2.45999813079834,
+       "available": 10.0,
+       "max": 10.0,
+       "scored": true,
+       "detail": "5.004 -> 0.2460 x 10"
+      }
+     ]
+    }
+   },
+   "us_session": "2026-12-08",
+   "same_as_today": true
   },
   "levels": {
    "as_of": "2026-12-09",
@@ -765,6 +849,38 @@
    "as_of": "2026-12-09",
    "status": "ok",
    "note": "由最近 60 個交易日的序列推導"
+  },
+  "sox_prev_session_ret": {
+   "value": -0.006453543975479481,
+   "source": "Yahoo Finance ^SOX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
+   "as_of": "2026-12-08",
+   "status": "ok",
+   "note": "前一完整美股時段（T-1）的費半漲跌，對應當日燈號"
+  },
+  "us10y": {
+   "value": 5.004000186920166,
+   "source": "Yahoo Finance ^TNX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
+   "as_of": "2026-12-08",
+   "status": "ok",
+   "note": ""
+  },
+  "sox_latest_session_ret": {
+   "value": -0.006453543975479481,
+   "source": "Yahoo Finance ^SOX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
+   "as_of": "2026-12-08",
+   "status": "stale",
+   "note": "最新已收完的美股時段，對應明日展望燈號"
+  },
+  "us10y_latest": {
+   "value": 5.004000186920166,
+   "source": "Yahoo Finance ^TNX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
+   "as_of": "2026-12-08",
+   "status": "stale",
+   "note": "最新已收完的美股時段"
   }
  }
 }
