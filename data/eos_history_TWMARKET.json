@@ -1149,16 +1149,30 @@
  },
  {
   "date": "2026-12-08",
-  "eos": 64,
+  "eos": 60,
   "rating": "可續買但進入賣壓測試區",
   "coverage": 100.0,
   "status": "confirmed",
-  "LIGHT": 63.559239130798325,
+  "LIGHT": 59.809239130798325,
   "LIGHT_avail": 100.0,
   "taiex": 38976.81,
   "taiex_change_pct": 0.002328070465984404,
   "market_foreign_net_100m": -249.46,
   "foreign_futures_net_oi": -97085.0,
+  "margin_balance_100m": 4290.94813
+ },
+ {
+  "date": "2026-12-09",
+  "eos": 67,
+  "rating": "續買動能明確",
+  "coverage": 100.0,
+  "status": "confirmed",
+  "LIGHT": 67.24190813692847,
+  "LIGHT_avail": 100.0,
+  "taiex": 38633.29,
+  "taiex_change_pct": -0.008813445738632792,
+  "market_foreign_net_100m": -357.31,
+  "foreign_futures_net_oi": -97463.0,
   "margin_balance_100m": null
  }
 ]
