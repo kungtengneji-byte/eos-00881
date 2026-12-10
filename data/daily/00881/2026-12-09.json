@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-09",
  "first_collected_at": "2026-12-09T03:34:12",
- "updated_at": "2026-12-09T20:33:20",
+ "updated_at": "2026-12-10T23:13:34",
  "windows": [
   "w1",
   "w2",
@@ -11,22 +11,14 @@
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": null,
-  "raw_eos": 46.8,
-  "earned": 23.4,
-  "available": 50.0,
-  "coverage_status": "insufficient",
-  "published": false,
-  "rating": null,
-  "missing": [
-   "B1",
-   "B2",
-   "B3",
-   "B4",
-   "C1",
-   "C2",
-   "F1"
-  ],
+  "eos": 35,
+  "raw_eos": 35.4,
+  "earned": 35.4,
+  "available": 100.0,
+  "coverage_status": "confirmed",
+  "published": true,
+  "rating": "偏不利",
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
@@ -50,74 +42,74 @@
    "B": {
     "key": "B",
     "name": "含息趨勢與健康回檔",
-    "earned": null,
-    "available": 0.0,
+    "earned": 9.0,
+    "available": 25.0,
     "max": 25.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "B1",
       "name": "趨勢",
-      "earned": null,
-      "available": 0.0,
+      "earned": 0.0,
+      "available": 10.0,
       "max": 10.0,
-      "scored": false,
-      "detail": "四項條件全缺"
+      "scored": true,
+      "detail": "0/10 成立(無)"
      },
      {
       "id": "B2",
       "name": "距 20 日高點回檔",
-      "earned": null,
-      "available": 0.0,
+      "earned": 4.0,
+      "available": 7.0,
       "max": 7.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.1255 -> 4"
      },
      {
       "id": "B3",
       "name": "RSI14 (Wilder, 含息序列)",
-      "earned": null,
-      "available": 0.0,
+      "earned": 4.0,
+      "available": 4.0,
       "max": 4.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "42.49 -> 4"
      },
      {
       "id": "B4",
       "name": "RV20 實現波動率",
-      "earned": null,
-      "available": 0.0,
+      "earned": 1.0,
+      "available": 4.0,
       "max": 4.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.7789 -> 1"
      }
     ]
    },
    "C": {
     "key": "C",
     "name": "成分股廣度與加權貢獻",
-    "earned": null,
-    "available": 0.0,
+    "earned": 0.0,
+    "available": 20.0,
     "max": 20.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "C1",
       "name": "Top10 加權報酬貢獻 WCR",
-      "earned": null,
-      "available": 0.0,
+      "earned": 0.0,
+      "available": 12.0,
       "max": 12.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.00751 -> 0"
      },
      {
       "id": "C2",
       "name": "Top10 上漲家數",
-      "earned": null,
-      "available": 0.0,
+      "earned": 0.0,
+      "available": 8.0,
       "max": 8.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "2 -> 0"
      }
     ]
    },
@@ -207,19 +199,19 @@
    "F": {
     "key": "F",
     "name": "成交量與法人資金流",
-    "earned": 1.0,
-    "available": 5.0,
+    "earned": 4.0,
+    "available": 10.0,
     "max": 10.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "F1",
       "name": "量比（全日量 / 20日均量）",
-      "earned": null,
-      "available": 0.0,
+      "earned": 3.0,
+      "available": 5.0,
       "max": 5.0,
-      "scored": false,
-      "detail": "缺值（量比或漲跌方向）"
+      "scored": true,
+      "detail": "down 日 量比 0.577 -> 3"
      },
      {
       "id": "F2",
@@ -234,113 +226,127 @@
    }
   },
   "summary": {
-   "headline": "當日可計分項目僅 50/100，依規則不計算 EOS；已取得的項目仍列於下方",
-   "drivers": [],
-   "drags": [],
-   "evidence": [],
-   "quality": [
-    "7 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 50 標準化"
+   "headline": "EOS 35/100，屬「偏不利」，較 12-08 下降 5 分",
+   "drivers": [
+    "D 海外科技 +4.7",
+    "E 波動/風險 +3.0",
+    "F 量價/法人 +1.0"
    ],
-   "watch": [],
-   "text": "當日可計分項目僅 50/100，依規則不計算 EOS；已取得的項目仍列於下方　7 個子項缺值不計分（B1, B2, B3, B4），EOS 以可得滿分 50 標準化"
+   "drags": [
+    "C 成分股廣度 -13.0"
+   ],
+   "evidence": [
+    "C 成分股廣度：Top10加權貢獻 -0.75%、Top10上漲家數 2/10 檔",
+    "D 海外科技：SOX -0.65%、Nasdaq +0.84%、TSM ADR -0.93%、NVDA -0.77%",
+    "Top10 最大貢獻 智邦 +9.93%（+0.271%）；最大拖累 聯發科 -4.50%（-0.483%）"
+   ],
+   "quality": [
+    "Top10上漲家數、Top10加權貢獻 為較舊時點資料",
+    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值"
+   ],
+   "watch": [
+    "距「中性等待」（50 分）尚差 15 分",
+    "距完整填息 55.15 元尚需 38.60%"
+   ],
+   "text": "EOS 35/100，屬「偏不利」，較 12-08 下降 5 分　改善：D 海外科技 +4.7、E 波動/風險 +3.0、F 量價/法人 +1.0　拖累：C 成分股廣度 -13.0　C 成分股廣度：Top10加權貢獻 -0.75%、Top10上漲家數 2/10 檔　D 海外科技：SOX -0.65%、Nasdaq +0.84%、TSM ADR -0.93%、NVDA -0.77%　Top10 最大貢獻 智邦 +9.93%（+0.271%）；最大拖累 聯發科 -4.50%（-0.483%）　資料品質：Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值　待觀察：距「中性等待」（50 分）尚差 15 分；距完整填息 55.15 元尚需 38.60%"
   }
  },
  "fields": {
   "close": {
-   "value": null,
+   "value": 39.79,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "volume_lots": {
-   "value": null,
+   "value": 11263,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "turnover_100m": {
-   "value": null,
+   "value": 4.4915,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "rsi14": {
-   "value": null,
+   "value": 42.48962490777526,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "rv20": {
-   "value": null,
+   "value": 0.7788848339089762,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "drawdown20": {
-   "value": null,
+   "value": -0.12549450549450591,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "volume_ratio": {
-   "value": null,
+   "value": 0.5774344246860896,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "day_direction": {
-   "value": null,
+   "value": "down",
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "close_adj_gt_ma20": {
-   "value": null,
+   "value": false,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "ma20_gt_ma60": {
-   "value": null,
+   "value": false,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "close_adj_gt_ma120": {
-   "value": null,
+   "value": false,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "ret60_positive": {
-   "value": null,
+   "value": false,
    "source": "TWSE STOCK_DAY",
    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
   },
   "foreign_net_100m": {
    "value": -357.31,
@@ -399,20 +405,20 @@
    "note": ""
   },
   "wcr": {
-   "value": null,
+   "value": -0.007510306698397879,
    "source": "國泰投信權重 + TWSE 個股收盤",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "僅 0/10 檔取得報酬：3017 無 2026-12-09 收盤；3037 無 2026-12-09 收盤；2303 無 2026-12-09 收盤"
+   "as_of": "2026-12-10",
+   "status": "stale",
+   "note": "權重基準日 2026-12-10，非 2026-12-09 當日權重；歷史日的加權貢獻為估計值"
   },
   "breadth_count": {
-   "value": null,
+   "value": 2,
    "source": "國泰投信權重 + TWSE 個股收盤",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "僅 0/10 檔取得報酬：3017 無 2026-12-09 收盤；3037 無 2026-12-09 收盤；2303 無 2026-12-09 收盤"
+   "as_of": "2026-12-10",
+   "status": "stale",
+   "note": "權重基準日 2026-12-10，非 2026-12-09 當日權重；歷史日的加權貢獻為估計值"
   },
   "nav": {
    "value": 39.82,
@@ -493,6 +499,201 @@
    "as_of": "2026-12-08",
    "status": "ok",
    "note": ""
+  },
+  "open": {
+   "value": 39.77,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "high": {
+   "value": 40.31,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "low": {
+   "value": 39.58,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "close_adj": {
+   "value": 61.269650353262584,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "ma20": {
+   "value": 63.59324679415412,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "ma60": {
+   "value": 72.19291469097692,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "ma120": {
+   "value": 73.66864746048718,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "ret5": {
+   "value": -0.07032710280373833,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "ret20": {
+   "value": -0.09547624460104587,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "ret60": {
+   "value": -0.2167322834645662,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "drawdown60": {
+   "value": -0.26990825688073417,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "avg_vol20": {
+   "value": 19505.8807,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": "2026-12-09",
+   "status": "ok",
+   "note": ""
+  },
+  "top_holdings": {
+   "value": [
+    {
+     "code": "2330",
+     "name": "台積電",
+     "weight": 0.44799999999999995,
+     "close": 2120.0,
+     "prev_close": 2130.0,
+     "ret": -0.0046948356807511304,
+     "contrib": -0.002103286384976506
+    },
+    {
+     "code": "2454",
+     "name": "聯發科",
+     "weight": 0.1073,
+     "close": 3605.0,
+     "prev_close": 3775.0,
+     "ret": -0.04503311258278142,
+     "contrib": -0.004832052980132446
+    },
+    {
+     "code": "2317",
+     "name": "鴻海",
+     "weight": 0.0489,
+     "close": 215.5,
+     "prev_close": 217.0,
+     "ret": -0.00691244239631339,
+     "contrib": -0.00033801843317972477
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "weight": 0.0407,
+     "close": 1040.0,
+     "prev_close": 1075.0,
+     "ret": -0.032558139534883734,
+     "contrib": -0.001325116279069768
+    },
+    {
+     "code": "2345",
+     "name": "智邦",
+     "weight": 0.0273,
+     "close": 1660.0,
+     "prev_close": 1510.0,
+     "ret": 0.09933774834437092,
+     "contrib": 0.0027119205298013266
+    },
+    {
+     "code": "2383",
+     "name": "台光電",
+     "weight": 0.027000000000000003,
+     "close": 3915.0,
+     "prev_close": 3980.0,
+     "ret": -0.01633165829145733,
+     "contrib": -0.00044095477386934796
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "weight": 0.0253,
+     "close": 268.5,
+     "prev_close": 266.5,
+     "ret": 0.007504690431519689,
+     "contrib": 0.00018986866791744815
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "weight": 0.0246,
+     "close": 2545.0,
+     "prev_close": 2615.0,
+     "ret": -0.026768642447418722,
+     "contrib": -0.0006585086042065006
+    },
+    {
+     "code": "3037",
+     "name": "欣興",
+     "weight": 0.0192,
+     "close": 670.0,
+     "prev_close": 677.0,
+     "ret": -0.010339734121122546,
+     "contrib": -0.00019852289512555286
+    },
+    {
+     "code": "2303",
+     "name": "聯電",
+     "weight": 0.0191,
+     "close": 86.5,
+     "prev_close": 88.9,
+     "ret": -0.02699662542182235,
+     "contrib": -0.0005156355455568068
+    }
+   ],
+   "source": "國泰投信權重 + TWSE 個股收盤",
+   "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
+   "as_of": "2026-12-10",
+   "status": "stale",
+   "note": "權重基準日 2026-12-10，非 2026-12-09 當日權重；歷史日的加權貢獻為估計值"
   }
  }
 }
