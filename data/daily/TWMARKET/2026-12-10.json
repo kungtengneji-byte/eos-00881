@@ -2,9 +2,10 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-10",
  "first_collected_at": "2026-12-10T06:30:27",
- "updated_at": "2026-12-10T06:30:27",
+ "updated_at": "2026-12-10T09:41:22",
  "windows": [
-  "w1"
+  "w1",
+  "w2"
  ],
  "eos": {
   "rubric_version": "market-1.0-draft",
