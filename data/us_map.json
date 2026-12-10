@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "days": 30,
  "off_session_fields": [
   "us10y",
@@ -62,44 +62,16 @@
  },
  "stats": {
   "days": 30,
-  "usable": 25,
-  "agree": 14,
-  "agree_ratio": 0.56,
+  "usable": 24,
+  "agree": 13,
+  "agree_ratio": 0.5416666666666666,
   "taiex_avg_after_sox_up": 0.012045232510124106,
-  "taiex_avg_after_sox_down": -0.013897459939711646,
+  "taiex_avg_after_sox_down": -0.01260471260702411,
   "sox_up_days": 10,
-  "sox_down_days": 15,
+  "sox_down_days": 14,
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-11-05",
-   "us_date": "2026-11-04",
-   "us": {
-    "sox_ret": -0.0312959876773522,
-    "ndx_ret": 0.014366224960776997,
-    "tsm_ret": -0.02235668988606121,
-    "nvda_ret": -0.031738339934721416,
-    "vix": 16.610000610351562,
-    "us10y": 4.894000053405762
-   },
-   "tw": {
-    "taiex_change_pct": -0.03199592259733716,
-    "market_foreign_net_100m": -1024.61
-   },
-   "us_as_of": {
-    "sox_ret": "2026-11-04",
-    "ndx_ret": "2026-11-04",
-    "tsm_ret": "2026-11-04",
-    "nvda_ret": "2026-11-04",
-    "vix": "2026-11-04",
-    "us10y": "2026-11-04"
-   },
-   "off_session": [],
-   "sox_dir": "down",
-   "taiex_dir": "down",
-   "agree": true
-  },
   {
    "tw_date": "2026-11-06",
    "us_date": "2026-11-05",
@@ -915,6 +887,34 @@
    "sox_dir": "down",
    "taiex_dir": "down",
    "agree": true
+  },
+  {
+   "tw_date": "2026-12-10",
+   "us_date": "2026-12-09",
+   "us": {
+    "sox_ret": 0.032944398436768996,
+    "ndx_ret": 0.0015512908808190673,
+    "tsm_ret": 0.011224907780228666,
+    "nvda_ret": 0.022793829508354735,
+    "vix": 20.729999542236328,
+    "us10y": 4.936999797821045
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-12-09",
+    "ndx_ret": "2026-12-09",
+    "tsm_ret": "2026-12-09",
+    "nvda_ret": "2026-12-09",
+    "vix": "2026-12-09",
+    "us10y": "2026-12-09"
+   },
+   "off_session": [],
+   "sox_dir": "up",
+   "taiex_dir": null,
+   "agree": null
   }
  ]
 }
