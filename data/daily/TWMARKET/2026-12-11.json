@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-11",
  "first_collected_at": "2026-12-11T08:15:48",
- "updated_at": "2026-12-11T12:38:40",
+ "updated_at": "2026-12-11T14:44:02",
  "windows": [
   "w1",
   "w2"
@@ -182,9 +182,9 @@
   "washout": {
    "rubric_version": "washout-0.2",
    "eos": null,
-   "raw_eos": 37.5,
-   "earned": 3.0,
-   "available": 8.0,
+   "raw_eos": 61.111111111111114,
+   "earned": 11.0,
+   "available": 18.0,
    "coverage_status": "insufficient",
    "published": false,
    "rating": null,
@@ -196,8 +196,6 @@
     "W3a",
     "W3b",
     "W4a",
-    "W5a",
-    "W5b",
     "W6a",
     "W7b"
    ],
@@ -308,28 +306,28 @@
     "W5": {
      "key": "W5",
      "name": "期貨與選擇權",
-     "earned": null,
-     "available": 0.0,
+     "earned": 8.0,
+     "available": 10.0,
      "max": 10.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W5a",
        "name": "外資台指期淨未平倉日變化",
-       "earned": null,
-       "available": 0.0,
+       "earned": 7.0,
+       "available": 7.0,
        "max": 7.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "1e+05 -> 7"
       },
       {
        "id": "W5b",
        "name": "臺指選擇權未平倉 P/C 比",
-       "earned": null,
-       "available": 0.0,
+       "earned": 1.0,
+       "available": 3.0,
        "max": 3.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "55.75 -> 1"
       }
      ]
     },
@@ -382,20 +380,22 @@
     }
    },
    "summary": {
-    "headline": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方",
+    "headline": "當日可計分項目僅 18/100，依規則不計算 EOS；已取得的項目仍列於下方",
     "drivers": [],
     "drags": [],
     "evidence": [],
     "quality": [
-     "11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
+     "9 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 18 標準化"
     ],
     "watch": [],
-    "text": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方　11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
+    "text": "當日可計分項目僅 18/100，依規則不計算 EOS；已取得的項目仍列於下方　9 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 18 標準化"
    },
    "inputs": {
+    "txo_pc_oi_pct": 55.75,
     "taiex_ma5": 39267.992,
     "taiex_ma10": 40160.273,
     "taiex_ma20": 39767.3305,
+    "foreign_futures_oi_change_1d": 100001.0,
     "recovered_days_3": 1
    }
   }
@@ -578,20 +578,20 @@
    "note": "當日無此列或尚未發布"
   },
   "txo_pc_volume_pct": {
-   "value": null,
+   "value": 83.91,
    "source": "TAIFEX 選擇權買賣權比",
    "url": "https://www.taifex.com.tw/cht/3/pcRatioDown",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日尚未發布或查無該日"
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": ""
   },
   "txo_pc_oi_pct": {
-   "value": null,
+   "value": 55.75,
    "source": "TAIFEX 選擇權買賣權比",
    "url": "https://www.taifex.com.tw/cht/3/pcRatioDown",
-   "as_of": null,
-   "status": "missing",
-   "note": "當日尚未發布或查無該日"
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": ""
   },
   "completed_buy_waves": {
    "value": 6,
@@ -760,6 +760,46 @@
    "as_of": "2026-12-11",
    "status": "ok",
    "note": "由最近 60 個交易日的序列推導"
+  },
+  "foreign_futures_net_oi": {
+   "value": 0.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": "負值為淨空單；淨空擴大代表外資對後市偏空避險"
+  },
+  "foreign_futures_long_oi": {
+   "value": 0.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": ""
+  },
+  "foreign_futures_short_oi": {
+   "value": 0.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": ""
+  },
+  "dealer_futures_net_oi": {
+   "value": 0.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": ""
+  },
+  "trust_futures_net_oi": {
+   "value": 0.0,
+   "source": "期交所 三大法人-區分各期貨契約",
+   "url": "https://www.taifex.com.tw/cht/3/futContractsDateDown",
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": ""
   }
  }
 }
