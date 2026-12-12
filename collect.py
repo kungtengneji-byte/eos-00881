@@ -119,12 +119,46 @@ def _throttle_twse() -> None:
     _last_twse_call = time.monotonic()
 
 
+def _month_covers(path: Path, day: date) -> bool:
+    """快取的月檔已經涵蓋到這一天了嗎？
+
+    判斷的是「最後一筆日期有沒有到 day」，不是「day 在不在裡面」。
+    非交易日永遠不會出現在月檔裡 —— 用「在不在」判斷的話，
+    每個週末的每一次收集都會為 00881 加十檔成分股白白重抓十一次。
+    """
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    dates = [str(row[0]).strip() for row in (payload.get("data") or []) if row]
+    if not dates:
+        return False
+    # 民國年格式排序即日期排序（同一個月內，零填補的 MM/DD）
+    return max(dates) >= f"{day.year - 1911}/{day.month:02d}/{day.day:02d}"
+
+
 def ensure_month(stock_no: str, day: date, *, force: bool) -> None:
-    """抓取並快取該月日線。當月檔會持續增長，所以預設重抓當月。"""
+    """抓取並快取該月日線。當月檔會持續增長，所以缺當天就重抓。
+
+    **不可以只用 `path.exists()` 判斷。** 月檔一旦建立就不再更新的話，
+    回補窗（W4，force=False）永遠讀到 W1 當天 15:15 抓下來的那一份 ——
+    而 TWSE 當天的日線那時候常常還沒進去。結果是每天的收盤都要等到
+    T+2 早上才補得回來，遇到週五就拖到下週二（W4 的 cron 是週二到週六）。
+    2026-12-11（週五）的 00881 收盤就是這樣在網頁上缺了整個週末。
+
+    改成「快取還沒涵蓋到這一天就重抓」：涵蓋到之後不再打 API，
+    真的缺那一天才去要，正好是回補窗需要的行為。
+
+    週末直接跳過。月檔永遠不會有週六日，不排除的話每個週末的每一次
+    收集都會為 00881 加十檔成分股白白重抓十一次 —— 而 TWSE 被打太快時
+    是回傳空資料而不是錯誤，多餘的請求是有代價的。
+    （國定假日仍會多抓一輪，一年幾次，不值得為它維護一份行事曆。）
+    """
     yyyymm = f"{day:%Y%m}"
     path = month_cache_path(stock_no, yyyymm)
     if path.exists() and not force:
-        return
+        if _month_covers(path, day) or day.weekday() >= 5:
+            return
     _throttle_twse()
     payload = fetch_json(twse.stock_day_url(stock_no, yyyymm))
     path.parent.mkdir(parents=True, exist_ok=True)

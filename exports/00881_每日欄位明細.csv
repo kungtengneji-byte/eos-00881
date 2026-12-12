@@ -2131,7 +2131,7 @@
 2026-10-22,volume_lots,18917,ok,TWSE STOCK_DAY,2026-10-22,
 2026-10-22,volume_ratio,1.1157590824904142,ok,TWSE STOCK_DAY,2026-10-22,
 2026-10-22,wcr,-0.014001335211845087,ok,國泰投信權重 + TWSE 個股收盤,2026-10-22,權重基準日 2026-10-22
-2026-10-23,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2382 無 2026-10-23 收盤；2345 無 2026-10-23 收盤；2303 無 2026-10-23 收盤
+2026-10-23,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3037 無 2026-10-23 收盤；2345 無 2026-10-23 收盤；2303 無 2026-10-23 收盤
 2026-10-23,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
 2026-10-23,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
 2026-10-23,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
@@ -2149,16 +2149,1741 @@
 2026-10-23,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
 2026-10-23,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
 2026-10-23,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
-2026-10-23,sox_ret,-0.06723549832778697,ok,Yahoo Finance ^SOX,2026-10-22,
+2026-10-23,sox_ret,-0.06723524369545197,ok,Yahoo Finance ^SOX,2026-10-22,
 2026-10-23,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
 2026-10-23,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
 2026-10-23,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
 2026-10-23,tsm_ret,-0.04524301994068469,ok,Yahoo Finance TSM,2026-10-22,
 2026-10-23,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
-2026-10-23,twd_change,-0.006498343915273264,ok,Yahoo Finance TWD=X,2026-10-22,
-2026-10-23,us10y,5.145999908447266,stale,Yahoo Finance ^TNX,2026-10-21,美股資料為 2026-10-21，較預期的 2026-10-22 舊 1 天（休市或缺值）
-2026-10-23,usdtwd,32.36589813232422,ok,Yahoo Finance TWD=X,2026-10-22,
+2026-10-23,twd_change,0.007140292810700277,ok,Yahoo Finance TWD=X,2026-10-22,
+2026-10-23,us10y,4.953000068664551,ok,Yahoo Finance ^TNX,2026-10-22,
+2026-10-23,usdtwd,32.59700012207031,ok,Yahoo Finance TWD=X,2026-10-22,
 2026-10-23,vix,19.030000686645508,ok,Yahoo Finance ^VIX,2026-10-22,
 2026-10-23,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
 2026-10-23,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
-2026-10-23,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2382 無 2026-10-23 收盤；2345 無 2026-10-23 收盤；2303 無 2026-10-23 收盤
+2026-10-23,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3037 無 2026-10-23 收盤；2345 無 2026-10-23 收盤；2303 無 2026-10-23 收盤
+2026-10-26,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3037 無 2026-10-26 收盤；2345 無 2026-10-26 收盤；2303 無 2026-10-26 收盤
+2026-10-26,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-10-26,ndx_ret,-0.002057742343804736,stale,Yahoo Finance ^IXIC,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-25 舊 2 天（休市或缺值）
+2026-10-26,nvda_ret,-0.005890391406873863,stale,Yahoo Finance NVDA,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-25 舊 2 天（休市或缺值）
+2026-10-26,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-10-26,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,sox_ret,0.004424112802455582,stale,Yahoo Finance ^SOX,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-25 舊 2 天（休市或缺值）
+2026-10-26,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-10-26,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-10-26,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,tsm_ret,0.01493877427168755,stale,Yahoo Finance TSM,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-25 舊 2 天（休市或缺值）
+2026-10-26,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,twd_change,-0.001380555985951215,ok,Yahoo Finance TWD=X,2026-10-25,
+2026-10-26,us10y,4.98799991607666,stale,Yahoo Finance ^TNX,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-25 舊 2 天（休市或缺值）
+2026-10-26,usdtwd,32.551998138427734,ok,Yahoo Finance TWD=X,2026-10-25,
+2026-10-26,vix,19.450000762939453,stale,Yahoo Finance ^VIX,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-25 舊 2 天（休市或缺值）
+2026-10-26,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-26,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3037 無 2026-10-26 收盤；2345 無 2026-10-26 收盤；2303 無 2026-10-26 收盤
+2026-10-27,avg_vol20,17280.0069,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,breadth_count,3,ok,國泰投信權重 + TWSE 個股收盤,2026-10-27,權重基準日 2026-10-27
+2026-10-27,close,48.24,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,close_adj,74.28117449211832,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,day_direction,down,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,dealer_net_100m,-123.99,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,drawdown20,-0.11486238532110082,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,drawdown60,-0.11486238532110082,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,foreign_net_100m,-80.39,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,high,49.2,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,institutional_net,31.67,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,institutional_net_100m,31.67,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,low,47.97,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,ma120,75.57974354148332,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,ma20,79.57355419214755,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,ma20_gt_ma60,True,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,ma60,76.95211904660275,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,nav,48.16,ok,國泰投信 cwapi,2026-10-27,
+2026-10-27,ndx_ret,0.008246511774205878,ok,Yahoo Finance ^IXIC,2026-10-26,
+2026-10-27,nvda_ret,0.023890752397295545,ok,Yahoo Finance NVDA,2026-10-26,
+2026-10-27,open,49.02,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,premium,0.0017000000000000001,ok,國泰投信 cwapi,2026-10-27,
+2026-10-27,ret20,-0.07586206896551706,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,ret5,-0.03520000000000001,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,ret60,0.09523724759938035,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,ret60_positive,True,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,rsi14,33.438433256425654,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,rv20,0.2385866747129624,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,sox_ret,0.028202689812538706,ok,Yahoo Finance ^SOX,2026-10-26,
+2026-10-27,stock_foreign_net_lots,-4340.003,ok,TWSE T86,2026-10-27,
+2026-10-27,stock_institutional_net_lots,-9137.648,ok,TWSE T86,2026-10-27,
+2026-10-27,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.42579999999999996, ""close"": 2400.0, ""prev_close"": 2385.0, ""ret"": 0.0062893081761006275, ""contrib"": 0.002677987421383647}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0932, ""close"": 3960.0, ""prev_close"": 4010.0, ""ret"": -0.012468827930174564, ""contrib"": -0.0011620947630922695}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0493, ""close"": 1510.0, ""prev_close"": 1560.0, ""ret"": -0.03205128205128205, ""contrib"": -0.0015801282051282049}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.047599999999999996, ""close"": 247.5, ""prev_close"": 245.0, ""ret"": 0.010204081632652962, ""contrib"": 0.00048571428571428095}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.027000000000000003, ""close"": 4750.0, ""prev_close"": 5070.0, ""ret"": -0.06311637080867849, ""contrib"": -0.0017041420118343194}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0259, ""close"": 327.5, ""prev_close"": 322.0, ""ret"": 0.017080745341614856, ""contrib"": 0.00044239130434782476}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0256, ""close"": 3130.0, ""prev_close"": 3145.0, ""ret"": -0.004769475357710662, ""contrib"": -0.00012209856915739294}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0253, ""close"": 1060.0, ""prev_close"": 1085.0, ""ret"": -0.02304147465437789, ""contrib"": -0.0005829493087557607}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0239, ""close"": 1760.0, ""prev_close"": 1775.0, ""ret"": -0.008450704225352101, ""contrib"": -0.00020197183098591523}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0222, ""close"": 122.5, ""prev_close"": 125.5, ""ret"": -0.0239043824701195, ""contrib"": -0.000530677290836653}]",ok,國泰投信權重 + TWSE 個股收盤,2026-10-27,權重基準日 2026-10-27
+2026-10-27,trust_net_100m,236.05,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,tsm_ret,0.014002019580951597,ok,Yahoo Finance TSM,2026-10-26,
+2026-10-27,turnover_100m,12.0027,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,twd_change,-0.000803734721667615,ok,Yahoo Finance TWD=X,2026-10-26,
+2026-10-27,us10y,4.986000061035156,ok,Yahoo Finance ^TNX,2026-10-26,
+2026-10-27,usdtwd,32.57080078125,ok,Yahoo Finance TWD=X,2026-10-26,
+2026-10-27,vix,18.389999389648438,ok,Yahoo Finance ^VIX,2026-10-26,
+2026-10-27,volume_lots,24758,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,volume_ratio,1.432733802901433,ok,TWSE STOCK_DAY,2026-10-27,
+2026-10-27,wcr,-0.002277968968344763,ok,國泰投信權重 + TWSE 個股收盤,2026-10-27,權重基準日 2026-10-27
+2026-10-28,avg_vol20,17308.96575,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,breadth_count,10,ok,國泰投信權重 + TWSE 個股收盤,2026-10-28,權重基準日 2026-10-28
+2026-10-28,close,49.41,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,close_adj,76.08277014211373,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,close_adj_gt_ma120,True,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,day_direction,up,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,dealer_net_100m,21.65,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,drawdown20,-0.09339449541284395,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,drawdown60,-0.09339449541284395,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,foreign_net_100m,159.57,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,high,49.41,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,institutional_net,324.42,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,institutional_net_100m,324.42,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,low,49.0,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,ma120,75.63766475886885,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,ma20,79.32795205011827,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,ma20_gt_ma60,True,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,ma60,77.13840393506838,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,nav,49.47,ok,國泰投信 cwapi,2026-10-28,
+2026-10-28,ndx_ret,0.011785899298015101,ok,Yahoo Finance ^IXIC,2026-10-27,
+2026-10-28,nvda_ret,0.00898149278428817,ok,Yahoo Finance NVDA,2026-10-27,
+2026-10-28,open,49.3,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,premium,-0.0012,ok,國泰投信 cwapi,2026-10-28,
+2026-10-28,ret20,-0.06064638783269938,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,ret5,-0.004633360193392333,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,ret60,0.17220517300042104,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,ret60_positive,True,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,rsi14,42.23306608698858,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,rv20,0.2558306674974967,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,sox_ret,0.03600228838819208,ok,Yahoo Finance ^SOX,2026-10-27,
+2026-10-28,stock_foreign_net_lots,-1040.58,ok,TWSE T86,2026-10-28,
+2026-10-28,stock_institutional_net_lots,144.179,ok,TWSE T86,2026-10-28,
+2026-10-28,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4183, ""close"": 2425.0, ""prev_close"": 2400.0, ""ret"": 0.01041666666666674, ""contrib"": 0.004357291666666698}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0969, ""close"": 4235.0, ""prev_close"": 3960.0, ""ret"": 0.06944444444444442, ""contrib"": 0.0067291666666666645}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0492, ""close"": 1550.0, ""prev_close"": 1510.0, ""ret"": 0.026490066225165476, ""contrib"": 0.0013033112582781414}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.047, ""close"": 251.5, ""prev_close"": 247.5, ""ret"": 0.016161616161616266, ""contrib"": 0.0007595959595959645}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0278, ""close"": 5025.0, ""prev_close"": 4750.0, ""ret"": 0.05789473684210522, ""contrib"": 0.001609473684210525}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0256, ""close"": 1100.0, ""prev_close"": 1060.0, ""ret"": 0.037735849056603765, ""contrib"": 0.0009660377358490565}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0255, ""close"": 3215.0, ""prev_close"": 3130.0, ""ret"": 0.02715654952076685, ""contrib"": 0.0006924920127795546}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0254, ""close"": 330.0, ""prev_close"": 327.5, ""ret"": 0.007633587786259444, ""contrib"": 0.00019389312977098987}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.024, ""close"": 1815.0, ""prev_close"": 1760.0, ""ret"": 0.03125, ""contrib"": 0.00075}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0226, ""close"": 128.0, ""prev_close"": 122.5, ""ret"": 0.044897959183673564, ""contrib"": 0.0010146938775510224}]",ok,國泰投信權重 + TWSE 個股收盤,2026-10-28,權重基準日 2026-10-28
+2026-10-28,trust_net_100m,143.2,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,tsm_ret,0.029455428385195326,ok,Yahoo Finance TSM,2026-10-27,
+2026-10-28,turnover_100m,4.925,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,twd_change,-0.0011052629113259549,ok,Yahoo Finance TWD=X,2026-10-27,
+2026-10-28,us10y,4.993000030517578,ok,Yahoo Finance ^TNX,2026-10-27,
+2026-10-28,usdtwd,32.5348014831543,ok,Yahoo Finance TWD=X,2026-10-27,
+2026-10-28,vix,17.520000457763672,ok,Yahoo Finance ^VIX,2026-10-27,
+2026-10-28,volume_lots,10004,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,volume_ratio,0.5779713325736981,ok,TWSE STOCK_DAY,2026-10-28,
+2026-10-28,wcr,0.018375955991368615,ok,國泰投信權重 + TWSE 個股收盤,2026-10-28,權重基準日 2026-10-28
+2026-10-29,avg_vol20,17686.97785,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-10-29,權重基準日 2026-10-29
+2026-10-29,close,48.38,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,close_adj,74.49675003998104,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,day_direction,down,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,dealer_net_100m,-215.0,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,drawdown20,-0.11229357798165107,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,drawdown60,-0.11229357798165107,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,foreign_net_100m,-688.15,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,high,49.35,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,institutional_net,-832.71,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,institutional_net_100m,-832.71,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,low,48.08,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,ma120,75.68037327254861,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,ma20,79.01074802969173,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,ma20_gt_ma60,True,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,ma60,77.2989595797021,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,nav,48.33,ok,國泰投信 cwapi,2026-10-29,
+2026-10-29,ndx_ret,0.002720733361712968,ok,Yahoo Finance ^IXIC,2026-10-28,
+2026-10-29,nvda_ret,-0.011746340873250216,ok,Yahoo Finance NVDA,2026-10-28,
+2026-10-29,open,49.29,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,premium,0.001,ok,國泰投信 cwapi,2026-10-29,
+2026-10-29,ret20,-0.07847619047619026,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,ret5,-0.014864589696599317,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,ret60,0.14851729928704338,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,ret60_positive,True,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,rsi14,37.531657775760436,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,rv20,0.26347607415857244,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,sox_ret,0.01754844328325711,ok,Yahoo Finance ^SOX,2026-10-28,
+2026-10-29,stock_foreign_net_lots,-3035.618,ok,TWSE T86,2026-10-29,
+2026-10-29,stock_institutional_net_lots,-9956.444,ok,TWSE T86,2026-10-29,
+2026-10-29,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.426, ""close"": 2415.0, ""prev_close"": 2425.0, ""ret"": -0.004123711340206171, ""contrib"": -0.0017567010309278287}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.09480000000000001, ""close"": 4045.0, ""prev_close"": 4235.0, ""ret"": -0.044864226682408526, ""contrib"": -0.004253128689492329}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0481, ""close"": 1480.0, ""prev_close"": 1550.0, ""ret"": -0.04516129032258065, ""contrib"": -0.0021722580645161292}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0475, ""close"": 248.0, ""prev_close"": 251.5, ""ret"": -0.013916500994035741, ""contrib"": -0.0006610337972166977}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.028300000000000002, ""close"": 5010.0, ""prev_close"": 5025.0, ""ret"": -0.0029850746268657025, ""contrib"": -8.447761194029939e-05}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0252, ""close"": 3105.0, ""prev_close"": 3215.0, ""ret"": -0.034214618973561484, ""contrib"": -0.0008622083981337494}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.025, ""close"": 318.0, ""prev_close"": 330.0, ""ret"": -0.036363636363636376, ""contrib"": -0.0009090909090909094}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.024700000000000003, ""close"": 1040.0, ""prev_close"": 1100.0, ""ret"": -0.054545454545454564, ""contrib"": -0.001347272727272728}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.023799999999999998, ""close"": 1755.0, ""prev_close"": 1815.0, ""ret"": -0.03305785123966942, ""contrib"": -0.0007867768595041322}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0209, ""close"": 115.5, ""prev_close"": 128.0, ""ret"": -0.09765625, ""contrib"": -0.002041015625}]",ok,國泰投信權重 + TWSE 個股收盤,2026-10-29,權重基準日 2026-10-29
+2026-10-29,trust_net_100m,70.44,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,tsm_ret,0.006043021214421795,ok,Yahoo Finance TSM,2026-10-28,
+2026-10-29,turnover_100m,8.7251,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,twd_change,-0.0033595570210731562,ok,Yahoo Finance TWD=X,2026-10-28,
+2026-10-29,us10y,5.045000076293945,ok,Yahoo Finance ^TNX,2026-10-28,
+2026-10-29,usdtwd,32.425498962402344,ok,Yahoo Finance TWD=X,2026-10-28,
+2026-10-29,vix,16.90999984741211,ok,Yahoo Finance ^VIX,2026-10-28,
+2026-10-29,volume_lots,18002,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,volume_ratio,1.0178165061703859,ok,TWSE STOCK_DAY,2026-10-29,
+2026-10-29,wcr,-0.014873963713094802,ok,國泰投信權重 + TWSE 個股收盤,2026-10-29,權重基準日 2026-10-29
+2026-10-30,avg_vol20,18438.35155,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-10-30,權重基準日 2026-10-30
+2026-10-30,close,46.9,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,close_adj,72.21780853400394,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,day_direction,down,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,dealer_net_100m,-513.69,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,drawdown20,-0.13944954128440346,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,drawdown60,-0.13944954128440346,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,foreign_net_100m,-1124.67,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,high,47.2,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,institutional_net,-1402.18,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,institutional_net_100m,-1402.18,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,low,46.36,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,ma120,75.69716376573191,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,ma20,78.62579169422263,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,ma20_gt_ma60,True,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,ma60,77.31446033628711,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,nav,46.74,ok,國泰投信 cwapi,2026-10-30,
+2026-10-30,ndx_ret,-0.013752579077550342,ok,Yahoo Finance ^IXIC,2026-10-29,
+2026-10-30,nvda_ret,-0.00798589089845625,ok,Yahoo Finance NVDA,2026-10-29,
+2026-10-30,open,46.94,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,premium,0.0034000000000000002,ok,國泰投信 cwapi,2026-10-30,
+2026-10-30,ret20,-0.09633911368015402,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,ret5,-0.053481331987890735,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,ret60,0.013046354018552586,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,ret60_positive,True,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,rsi14,32.01649517503172,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,rv20,0.279015370526805,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,sox_ret,-0.01419032905576001,ok,Yahoo Finance ^SOX,2026-10-29,
+2026-10-30,stock_foreign_net_lots,-4508.022,ok,TWSE T86,2026-10-30,
+2026-10-30,stock_institutional_net_lots,-17559.706,ok,TWSE T86,2026-10-30,
+2026-10-30,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4324, ""close"": 2370.0, ""prev_close"": 2415.0, ""ret"": -0.018633540372670843, ""contrib"": -0.008057142857142872}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0949, ""close"": 3915.0, ""prev_close"": 4045.0, ""ret"": -0.03213844252163167, ""contrib"": -0.0030499381953028454}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.048600000000000004, ""close"": 245.5, ""prev_close"": 248.0, ""ret"": -0.01008064516129037, ""contrib"": -0.000489919354838712}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0449, ""close"": 1335.0, ""prev_close"": 1480.0, ""ret"": -0.09797297297297303, ""contrib"": -0.004398986486486489}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0274, ""close"": 4675.0, ""prev_close"": 5010.0, ""ret"": -0.06686626746506985, ""contrib"": -0.0018321357285429139}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.026000000000000002, ""close"": 3095.0, ""prev_close"": 3105.0, ""ret"": -0.0032206119162641045, ""contrib"": -8.373590982286673e-05}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0259, ""close"": 318.0, ""prev_close"": 318.0, ""ret"": 0.0, ""contrib"": 0.0}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.024300000000000002, ""close"": 989.0, ""prev_close"": 1040.0, ""ret"": -0.049038461538461586, ""contrib"": -0.0011916346153846168}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0226, ""close"": 1615.0, ""prev_close"": 1755.0, ""ret"": -0.07977207977207978, ""contrib"": -0.001802849002849003}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0208, ""close"": 111.5, ""prev_close"": 115.5, ""ret"": -0.03463203463203468, ""contrib"": -0.0007203463203463214}]",ok,國泰投信權重 + TWSE 個股收盤,2026-10-30,權重基準日 2026-10-30
+2026-10-30,trust_net_100m,236.19,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,tsm_ret,-0.017519537748724723,ok,Yahoo Finance TSM,2026-10-29,
+2026-10-30,turnover_100m,12.8554,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,twd_change,-0.0013168002917595123,ok,Yahoo Finance TWD=X,2026-10-29,
+2026-10-30,us10y,4.988999843597412,ok,Yahoo Finance ^TNX,2026-10-29,
+2026-10-30,usdtwd,32.3828010559082,ok,Yahoo Finance TWD=X,2026-10-29,
+2026-10-30,vix,17.200000762939453,ok,Yahoo Finance ^VIX,2026-10-29,
+2026-10-30,volume_lots,27516,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,volume_ratio,1.4923222895161687,ok,TWSE STOCK_DAY,2026-10-30,
+2026-10-30,wcr,-0.02162668847071664,ok,國泰投信權重 + TWSE 個股收盤,2026-10-30,權重基準日 2026-10-30
+2026-10-31,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-10-31 收盤；3037 無 2026-10-31 收盤；2303 無 2026-10-31 收盤
+2026-10-31,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-10-31,ndx_ret,-0.028555611175022477,ok,Yahoo Finance ^IXIC,2026-10-30,
+2026-10-31,nvda_ret,-0.04221662509528712,ok,Yahoo Finance NVDA,2026-10-30,
+2026-10-31,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-10-31,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,sox_ret,-0.07200781168593828,ok,Yahoo Finance ^SOX,2026-10-30,
+2026-10-31,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-10-31,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-10-31,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,tsm_ret,-0.05947058387015847,ok,Yahoo Finance TSM,2026-10-30,
+2026-10-31,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,twd_change,0.005685032919827471,ok,Yahoo Finance TWD=X,2026-10-30,
+2026-10-31,us10y,4.928999900817871,ok,Yahoo Finance ^TNX,2026-10-30,
+2026-10-31,usdtwd,32.566898345947266,ok,Yahoo Finance TWD=X,2026-10-30,
+2026-10-31,vix,19.420000076293945,ok,Yahoo Finance ^VIX,2026-10-30,
+2026-10-31,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-10-31,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-10-31 收盤；3037 無 2026-10-31 收盤；2303 無 2026-10-31 收盤
+2026-11-02,avg_vol20,19068.67165,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,breadth_count,5,ok,國泰投信權重 + TWSE 個股收盤,2026-11-02,權重基準日 2026-11-02
+2026-11-02,close,46.55,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,close_adj,71.67886966434719,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,day_direction,down,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,dealer_net_100m,-152.88,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,drawdown20,-0.14587155963302734,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,drawdown60,-0.14587155963302734,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,foreign_net_100m,-735.21,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,high,46.9,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,institutional_net,-549.93,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,institutional_net_100m,-549.93,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,low,46.19,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,ma120,75.6963138436451,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,ma20,78.19079103514255,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,ma20_gt_ma60,True,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,ma60,77.31510857390329,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,nav,46.49,ok,國泰投信 cwapi,2026-11-02,
+2026-11-02,ndx_ret,-0.028555611175022477,stale,Yahoo Finance ^IXIC,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,nvda_ret,-0.04221662509528712,stale,Yahoo Finance NVDA,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,open,46.19,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,premium,0.0013,ok,國泰投信 cwapi,2026-11-02,
+2026-11-02,ret20,-0.10823754789272033,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,ret5,-0.04610655737704894,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,ret60,0.0005429127627425423,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,ret60_positive,True,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,rsi14,30.861529617314545,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,rv20,0.2762349988848065,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,sox_ret,-0.07200781168593828,stale,Yahoo Finance ^SOX,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,stock_foreign_net_lots,220.076,ok,TWSE T86,2026-11-02,
+2026-11-02,stock_institutional_net_lots,-5898.792,ok,TWSE T86,2026-11-02,
+2026-11-02,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4274, ""close"": 2330.0, ""prev_close"": 2370.0, ""ret"": -0.016877637130801704, ""contrib"": -0.007213502109704648}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0968, ""close"": 3970.0, ""prev_close"": 3915.0, ""ret"": 0.01404853128991057, ""contrib"": 0.0013598978288633433}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.05, ""close"": 251.0, ""prev_close"": 245.5, ""ret"": 0.022403258655804503, ""contrib"": 0.0011201629327902251}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0458, ""close"": 1355.0, ""prev_close"": 1335.0, ""ret"": 0.014981273408239737, ""contrib"": 0.00068614232209738}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0277, ""close"": 4705.0, ""prev_close"": 4675.0, ""ret"": 0.0064171122994651775, ""contrib"": 0.0001777540106951854}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.026000000000000002, ""close"": 318.0, ""prev_close"": 318.0, ""ret"": 0.0, ""contrib"": 0.0}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0259, ""close"": 3060.0, ""prev_close"": 3095.0, ""ret"": -0.011308562197092087, ""contrib"": -0.00029289176090468506}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.024700000000000003, ""close"": 997.0, ""prev_close"": 989.0, ""ret"": 0.008088978766430666, ""contrib"": 0.00019979777553083748}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0227, ""close"": 1615.0, ""prev_close"": 1615.0, ""ret"": 0.0, ""contrib"": 0.0}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0207, ""close"": 110.0, ""prev_close"": 111.5, ""ret"": -0.013452914798206317, ""contrib"": -0.00027847533632287074}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-02,權重基準日 2026-11-02
+2026-11-02,trust_net_100m,338.16,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,tsm_ret,-0.05947058387015847,stale,Yahoo Finance TSM,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,turnover_100m,10.5483,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,twd_change,0.005685032919827471,stale,Yahoo Finance TWD=X,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,us10y,4.928999900817871,stale,Yahoo Finance ^TNX,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,usdtwd,32.566898345947266,stale,Yahoo Finance TWD=X,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,vix,19.420000076293945,stale,Yahoo Finance ^VIX,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,volume_lots,22673,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,volume_ratio,1.18903956270074,ok,TWSE STOCK_DAY,2026-11-02,
+2026-11-02,wcr,-0.004241114336955233,ok,國泰投信權重 + TWSE 個股收盤,2026-11-02,權重基準日 2026-11-02
+2026-11-03,avg_vol20,20177.9296,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-11-03,權重基準日 2026-11-03
+2026-11-03,close,44.6,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,close_adj,68.67621024768819,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,day_direction,down,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,dealer_net_100m,-590.54,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,drawdown20,-0.18165137614678872,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,drawdown60,-0.18165137614678872,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,foreign_net_100m,-1073.07,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,high,46.27,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,institutional_net,-1479.01,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,institutional_net_100m,-1479.01,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,low,44.6,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,ma120,75.67631196422734,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,ma20,77.57486089839198,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,ma20_gt_ma60,True,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,ma60,77.26453844701359,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,nav,44.58,ok,國泰投信 cwapi,2026-11-03,
+2026-11-03,ndx_ret,-0.010720189217478526,ok,Yahoo Finance ^IXIC,2026-11-02,
+2026-11-03,nvda_ret,-0.012607514849246049,ok,Yahoo Finance NVDA,2026-11-02,
+2026-11-03,open,45.91,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,premium,0.0004,ok,國泰投信 cwapi,2026-11-03,
+2026-11-03,ret20,-0.15209125475285135,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,ret5,-0.07545605306799319,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,ret60,-0.04231194997720711,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,rsi14,25.370274077479337,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,rv20,0.2997588147978969,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,sox_ret,-0.03372406005811979,ok,Yahoo Finance ^SOX,2026-11-02,
+2026-11-03,stock_foreign_net_lots,-6949.993,ok,TWSE T86,2026-11-03,
+2026-11-03,stock_institutional_net_lots,-17425.131,ok,TWSE T86,2026-11-03,
+2026-11-03,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.439, ""close"": 2295.0, ""prev_close"": 2330.0, ""ret"": -0.015021459227467782, ""contrib"": -0.006594420600858356}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0934, ""close"": 3675.0, ""prev_close"": 3970.0, ""ret"": -0.0743073047858942, ""contrib"": -0.006940302267002518}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.051, ""close"": 245.5, ""prev_close"": 251.0, ""ret"": -0.021912350597609542, ""contrib"": -0.0011175298804780866}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.044800000000000006, ""close"": 1270.0, ""prev_close"": 1355.0, ""ret"": -0.0627306273062731, ""contrib"": -0.0028103321033210353}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0269, ""close"": 4395.0, ""prev_close"": 4705.0, ""ret"": -0.06588735387885225, ""contrib"": -0.0017723698193411255}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.026600000000000002, ""close"": 311.5, ""prev_close"": 318.0, ""ret"": -0.020440251572327095, ""contrib"": -0.0005437106918239008}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0259, ""close"": 2935.0, ""prev_close"": 3060.0, ""ret"": -0.040849673202614345, ""contrib"": -0.0010580065359477116}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0233, ""close"": 902.0, ""prev_close"": 997.0, ""ret"": -0.09528585757271812, ""contrib"": -0.0022201604814443324}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.022000000000000002, ""close"": 1495.0, ""prev_close"": 1615.0, ""ret"": -0.07430340557275539, ""contrib"": -0.0016346749226006188}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0202, ""close"": 103.0, ""prev_close"": 110.0, ""ret"": -0.0636363636363636, ""contrib"": -0.0012854545454545447}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-03,權重基準日 2026-11-03
+2026-11-03,trust_net_100m,184.6,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,tsm_ret,-0.01846699310523514,ok,Yahoo Finance TSM,2026-11-02,
+2026-11-03,turnover_100m,14.0969,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,twd_change,0.001212924539694793,ok,Yahoo Finance TWD=X,2026-11-02,
+2026-11-03,us10y,4.894000053405762,ok,Yahoo Finance ^TNX,2026-11-02,
+2026-11-03,usdtwd,32.60639953613281,ok,Yahoo Finance TWD=X,2026-11-02,
+2026-11-03,vix,21.149999618530273,ok,Yahoo Finance ^VIX,2026-11-02,
+2026-11-03,volume_lots,31098,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,volume_ratio,1.541206140396089,ok,TWSE STOCK_DAY,2026-11-03,
+2026-11-03,wcr,-0.02597696184827223,ok,國泰投信權重 + TWSE 個股收盤,2026-11-03,權重基準日 2026-11-03
+2026-11-04,avg_vol20,21248.567799999997,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,breadth_count,3,ok,國泰投信權重 + TWSE 個股收盤,2026-11-04,權重基準日 2026-11-04
+2026-11-04,close,44.14,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,close_adj,67.96789059042503,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,day_direction,down,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,dealer_net_100m,-375.19,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,drawdown20,-0.1900917431192658,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,drawdown60,-0.1900917431192658,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,foreign_net_100m,-1499.0,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,high,45.08,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,institutional_net,-1601.6,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,institutional_net_100m,-1601.6,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,low,42.85,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,ma120,75.64629827786688,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,ma20,76.9119660887142,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,ma60,77.161071561181,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,nav,44.02,ok,國泰投信 cwapi,2026-11-04,
+2026-11-04,ndx_ret,0.008253721808237469,ok,Yahoo Finance ^IXIC,2026-11-03,
+2026-11-04,nvda_ret,0.02291401038679064,ok,Yahoo Finance NVDA,2026-11-03,
+2026-11-04,open,45.07,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,premium,0.0027,ok,國泰投信 cwapi,2026-11-04,
+2026-11-04,ret20,-0.16322274881516574,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,ret5,-0.10665857113944532,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,ret60,-0.08369312454464672,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,rsi14,24.27307143584595,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,rv20,0.29704204334048534,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,sox_ret,0.026342139575519008,ok,Yahoo Finance ^SOX,2026-11-03,
+2026-11-04,stock_foreign_net_lots,-916.473,ok,TWSE T86,2026-11-04,
+2026-11-04,stock_institutional_net_lots,-11638.516,ok,TWSE T86,2026-11-04,
+2026-11-04,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4363, ""close"": 2260.0, ""prev_close"": 2295.0, ""ret"": -0.015250544662309351, ""contrib"": -0.00665381263616557}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0953, ""close"": 3715.0, ""prev_close"": 3675.0, ""ret"": 0.010884353741496655, ""contrib"": 0.0010372789115646313}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.050300000000000004, ""close"": 240.0, ""prev_close"": 245.5, ""ret"": -0.022403258655804503, ""contrib"": -0.0011268839103869665}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0434, ""close"": 1220.0, ""prev_close"": 1270.0, ""ret"": -0.03937007874015752, ""contrib"": -0.0017086614173228364}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0282, ""close"": 4555.0, ""prev_close"": 4395.0, ""ret"": 0.03640500568828209, ""contrib"": 0.001026621160409555}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.026000000000000002, ""close"": 302.5, ""prev_close"": 311.5, ""ret"": -0.028892455858748, ""contrib"": -0.0007512038523274481}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.025099999999999997, ""close"": 2820.0, ""prev_close"": 2935.0, ""ret"": -0.03918228279386715, ""contrib"": -0.0009834752981260654}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0231, ""close"": 888.0, ""prev_close"": 902.0, ""ret"": -0.01552106430155209, ""contrib"": -0.00035853658536585324}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0219, ""close"": 1480.0, ""prev_close"": 1495.0, ""ret"": -0.010033444816053505, ""contrib"": -0.00021973244147157175}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0209, ""close"": 105.5, ""prev_close"": 103.0, ""ret"": 0.024271844660194164, ""contrib"": 0.000507281553398058}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-04,權重基準日 2026-11-04
+2026-11-04,trust_net_100m,272.58,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,tsm_ret,0.01547796913072319,ok,Yahoo Finance TSM,2026-11-03,
+2026-11-04,turnover_100m,14.761,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,twd_change,-0.0006532849328441115,ok,Yahoo Finance TWD=X,2026-11-03,
+2026-11-04,us10y,4.952000141143799,ok,Yahoo Finance ^TNX,2026-11-03,
+2026-11-04,usdtwd,32.58509826660156,ok,Yahoo Finance TWD=X,2026-11-03,
+2026-11-04,vix,20.829999923706055,ok,Yahoo Finance ^VIX,2026-11-03,
+2026-11-04,volume_lots,33586,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,volume_ratio,1.5806105294306,ok,TWSE STOCK_DAY,2026-11-04,
+2026-11-04,wcr,-0.009231124515794067,ok,國泰投信權重 + TWSE 個股收盤,2026-11-04,權重基準日 2026-11-04
+2026-11-05,avg_vol20,21435.8971,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-11-05,權重基準日 2026-11-05
+2026-11-05,close,42.27,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,close_adj,65.08841720111613,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,day_direction,down,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,dealer_net_100m,-435.27,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,drawdown20,-0.22440366972477044,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,drawdown60,-0.22440366972477044,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,foreign_net_100m,-1024.61,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,high,43.9,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,institutional_net,-1233.94,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,institutional_net_100m,-1233.94,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,low,42.25,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,ma120,75.59052791858647,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,ma20,75.97421245551145,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,ma60,77.00726537040345,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,nav,42.19,ok,國泰投信 cwapi,2026-11-05,
+2026-11-05,ndx_ret,0.014366224960776997,ok,Yahoo Finance ^IXIC,2026-11-04,
+2026-11-05,nvda_ret,-0.031738339934721416,ok,Yahoo Finance NVDA,2026-11-04,
+2026-11-05,open,43.9,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,premium,0.0019,ok,國泰投信 cwapi,2026-11-05,
+2026-11-05,ret20,-0.22369146005509621,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,ret5,-0.12629185613890026,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,ret60,-0.12417613320715482,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,rsi14,20.408949706870203,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,rv20,0.27812516552768846,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,sox_ret,-0.0312959876773522,ok,Yahoo Finance ^SOX,2026-11-04,
+2026-11-05,stock_foreign_net_lots,-3577.944,ok,TWSE T86,2026-11-05,
+2026-11-05,stock_institutional_net_lots,-13230.449,ok,TWSE T86,2026-11-05,
+2026-11-05,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4511, ""close"": 2240.0, ""prev_close"": 2260.0, ""ret"": -0.008849557522123908, ""contrib"": -0.003992035398230094}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0929, ""close"": 3460.0, ""prev_close"": 3715.0, ""ret"": -0.06864064602960973, ""contrib"": -0.006376716016150744}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0513, ""close"": 235.0, ""prev_close"": 240.0, ""ret"": -0.02083333333333337, ""contrib"": -0.0010687500000000018}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.04190000000000001, ""close"": 1130.0, ""prev_close"": 1220.0, ""ret"": -0.07377049180327866, ""contrib"": -0.003090983606557376}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0269, ""close"": 300.0, ""prev_close"": 302.5, ""ret"": -0.008264462809917328, ""contrib"": -0.00022231404958677613}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0265, ""close"": 4100.0, ""prev_close"": 4555.0, ""ret"": -0.09989023051591661, ""contrib"": -0.00264709110867179}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.023799999999999998, ""close"": 2565.0, ""prev_close"": 2820.0, ""ret"": -0.09042553191489366, ""contrib"": -0.002152127659574469}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0217, ""close"": 800.0, ""prev_close"": 888.0, ""ret"": -0.09909909909909909, ""contrib"": -0.0021504504504504503}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0213, ""close"": 1380.0, ""prev_close"": 1480.0, ""ret"": -0.06756756756756754, ""contrib"": -0.0014391891891891886}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0203, ""close"": 98.4, ""prev_close"": 105.5, ""ret"": -0.06729857819905205, ""contrib"": -0.0013661611374407565}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-05,權重基準日 2026-11-05
+2026-11-05,trust_net_100m,225.94,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,tsm_ret,-0.02235668988606121,ok,Yahoo Finance TSM,2026-11-04,
+2026-11-05,turnover_100m,16.2781,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,twd_change,0.004538990221011785,ok,Yahoo Finance TWD=X,2026-11-04,
+2026-11-05,us10y,4.894000053405762,ok,Yahoo Finance ^TNX,2026-11-04,
+2026-11-05,usdtwd,32.733001708984375,ok,Yahoo Finance TWD=X,2026-11-04,
+2026-11-05,vix,16.610000610351562,ok,Yahoo Finance ^VIX,2026-11-04,
+2026-11-05,volume_lots,37881,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,volume_ratio,1.7671744654904136,ok,TWSE STOCK_DAY,2026-11-05,
+2026-11-05,wcr,-0.024505818615851646,ok,國泰投信權重 + TWSE 個股收盤,2026-11-05,權重基準日 2026-11-05
+2026-11-06,avg_vol20,22952.644500000002,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-11-06,權重基準日 2026-11-06
+2026-11-06,close,40.13,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,close_adj,61.79319096950059,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,day_direction,down,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,dealer_net_100m,-494.76,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,drawdown20,-0.25616311399443914,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,drawdown60,-0.2636697247706421,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,foreign_net_100m,-911.88,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,high,40.9,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,institutional_net,-1139.73,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,institutional_net_100m,-1139.73,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,low,38.06,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,ma120,75.51786370876344,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,ma20,74.86784794737324,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,ma60,76.8102791513814,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,nav,40.07,ok,國泰投信 cwapi,2026-11-06,
+2026-11-06,ndx_ret,-0.05523319900679158,ok,Yahoo Finance ^IXIC,2026-11-05,
+2026-11-06,nvda_ret,-0.09258980826062158,ok,Yahoo Finance NVDA,2026-11-05,
+2026-11-06,open,38.11,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,premium,0.0015,ok,國泰投信 cwapi,2026-11-06,
+2026-11-06,ret20,-0.2636697247706421,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,ret5,-0.1443496801705757,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,ret60,-0.1605596190815095,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,rsi14,17.06158978919025,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,rv20,0.3042631486532686,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,sox_ret,-0.12246115062360807,ok,Yahoo Finance ^SOX,2026-11-05,
+2026-11-06,stock_foreign_net_lots,-7329.141,ok,TWSE T86,2026-11-06,
+2026-11-06,stock_institutional_net_lots,-17453.482,ok,TWSE T86,2026-11-06,
+2026-11-06,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45289999999999997, ""close"": 2135.0, ""prev_close"": 2240.0, ""ret"": -0.046875, ""contrib"": -0.021229687499999997}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0959, ""close"": 3390.0, ""prev_close"": 3460.0, ""ret"": -0.020231213872832332, ""contrib"": -0.0019401734104046206}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0516, ""close"": 224.5, ""prev_close"": 235.0, ""ret"": -0.044680851063829796, ""contrib"": -0.0023055319148936174}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0412, ""close"": 1055.0, ""prev_close"": 1130.0, ""ret"": -0.0663716814159292, ""contrib"": -0.002734513274336283}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0274, ""close"": 290.5, ""prev_close"": 300.0, ""ret"": -0.03166666666666662, ""contrib"": -0.0008676666666666655}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0259, ""close"": 3820.0, ""prev_close"": 4100.0, ""ret"": -0.06829268292682922, ""contrib"": -0.0017687804878048767}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0225, ""close"": 2310.0, ""prev_close"": 2565.0, ""ret"": -0.09941520467836262, ""contrib"": -0.002236842105263159}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0208, ""close"": 1280.0, ""prev_close"": 1380.0, ""ret"": -0.07246376811594202, ""contrib"": -0.001507246376811594}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0208, ""close"": 727.0, ""prev_close"": 800.0, ""ret"": -0.09125000000000005, ""contrib"": -0.001898000000000001}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.02, ""close"": 92.0, ""prev_close"": 98.4, ""ret"": -0.06504065040650409, ""contrib"": -0.0013008130081300817}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-06,權重基準日 2026-11-06
+2026-11-06,trust_net_100m,266.91,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,tsm_ret,-0.10777004143141977,ok,Yahoo Finance TSM,2026-11-05,
+2026-11-06,turnover_100m,18.7227,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,twd_change,0.002694516569627936,ok,Yahoo Finance TWD=X,2026-11-05,
+2026-11-06,us10y,4.836999893188477,ok,Yahoo Finance ^TNX,2026-11-05,
+2026-11-06,usdtwd,32.82120132446289,ok,Yahoo Finance TWD=X,2026-11-05,
+2026-11-06,vix,28.18000030517578,ok,Yahoo Finance ^VIX,2026-11-05,
+2026-11-06,volume_lots,47501,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,volume_ratio,2.0695264983518564,ok,TWSE STOCK_DAY,2026-11-06,
+2026-11-06,wcr,-0.0377892547443109,ok,國泰投信權重 + TWSE 個股收盤,2026-11-06,權重基準日 2026-11-06
+2026-11-07,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-11-07 收盤；3037 無 2026-11-07 收盤；2303 無 2026-11-07 收盤
+2026-11-07,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-07,ndx_ret,0.010875167077935455,ok,Yahoo Finance ^IXIC,2026-11-06,
+2026-11-07,nvda_ret,0.027753266061345316,ok,Yahoo Finance NVDA,2026-11-06,
+2026-11-07,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-07,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,sox_ret,0.04207129912011043,ok,Yahoo Finance ^SOX,2026-11-06,
+2026-11-07,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-07,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-07,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,tsm_ret,0.06326818451354366,ok,Yahoo Finance TSM,2026-11-06,
+2026-11-07,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,twd_change,0.008777782956319369,ok,Yahoo Finance TWD=X,2026-11-06,
+2026-11-07,us10y,4.859000205993652,ok,Yahoo Finance ^TNX,2026-11-06,
+2026-11-07,usdtwd,33.10929870605469,ok,Yahoo Finance TWD=X,2026-11-06,
+2026-11-07,vix,25.639999389648438,ok,Yahoo Finance ^VIX,2026-11-06,
+2026-11-07,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-07,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-11-07 收盤；3037 無 2026-11-07 收盤；2303 無 2026-11-07 收盤
+2026-11-09,avg_vol20,23655.8246,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,breadth_count,10,ok,國泰投信權重 + TWSE 個股收盤,2026-11-09,權重基準日 2026-11-09
+2026-11-09,close,42.52,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,close_adj,65.47337353658524,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,day_direction,up,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,dealer_net_100m,-312.19,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,drawdown20,-0.20374531835205967,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,drawdown60,-0.2198165137614676,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,foreign_net_100m,-900.56,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,high,43.2,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,institutional_net,-899.63,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,institutional_net_100m,-899.63,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,low,41.23,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,ma120,75.47410662565711,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,ma20,73.98783776449088,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,ma60,76.65232253147413,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,nav,42.38,ok,國泰投信 cwapi,2026-11-09,
+2026-11-09,ndx_ret,0.010875167077935455,stale,Yahoo Finance ^IXIC,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,nvda_ret,0.027753266061345316,stale,Yahoo Finance NVDA,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,open,41.25,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,premium,0.0033,ok,國泰投信 cwapi,2026-11-09,
+2026-11-09,ret20,-0.2118628359592214,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,ret5,-0.08657357679914068,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,ret60,-0.12644829535439173,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,rsi14,30.72678686004525,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,rv20,0.40346389418129014,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,sox_ret,0.04207129912011043,stale,Yahoo Finance ^SOX,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,stock_foreign_net_lots,5017.725,ok,TWSE T86,2026-11-09,
+2026-11-09,stock_institutional_net_lots,-3729.588,ok,TWSE T86,2026-11-09,
+2026-11-09,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4487, ""close"": 2235.0, ""prev_close"": 2135.0, ""ret"": 0.04683840749414525, ""contrib"": 0.021016393442622974}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.09910000000000001, ""close"": 3725.0, ""prev_close"": 3390.0, ""ret"": 0.09882005899705004, ""contrib"": 0.00979306784660766}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.052000000000000005, ""close"": 239.0, ""prev_close"": 224.5, ""ret"": 0.06458797327394206, ""contrib"": 0.0033585746102449874}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0426, ""close"": 1160.0, ""prev_close"": 1055.0, ""ret"": 0.09952606635071093, ""contrib"": 0.004239810426540286}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0265, ""close"": 296.5, ""prev_close"": 290.5, ""ret"": 0.0206540447504302, ""contrib"": 0.0005473321858864003}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.026099999999999998, ""close"": 4070.0, ""prev_close"": 3820.0, ""ret"": 0.0654450261780104, ""contrib"": 0.0017081151832460714}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0233, ""close"": 2540.0, ""prev_close"": 2310.0, ""ret"": 0.09956709956709964, ""contrib"": 0.0023199134199134216}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0215, ""close"": 1405.0, ""prev_close"": 1280.0, ""ret"": 0.09765625, ""contrib"": 0.002099609375}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.020499999999999997, ""close"": 757.0, ""prev_close"": 727.0, ""ret"": 0.04126547455295726, ""contrib"": 0.0008459422283356238}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.019799999999999998, ""close"": 96.7, ""prev_close"": 92.0, ""ret"": 0.05108695652173911, ""contrib"": 0.0010115217391304344}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-09,權重基準日 2026-11-09
+2026-11-09,trust_net_100m,313.12,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,tsm_ret,0.06326818451354366,stale,Yahoo Finance TSM,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,turnover_100m,12.1667,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,twd_change,0.008777782956319369,stale,Yahoo Finance TWD=X,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,us10y,4.859000205993652,stale,Yahoo Finance ^TNX,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,usdtwd,33.10929870605469,stale,Yahoo Finance TWD=X,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,vix,25.639999389648438,stale,Yahoo Finance ^VIX,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,volume_lots,28713,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,volume_ratio,1.2137671159431915,ok,TWSE STOCK_DAY,2026-11-09,
+2026-11-09,wcr,0.04694028045752786,ok,國泰投信權重 + TWSE 個股收盤,2026-11-09,權重基準日 2026-11-09
+2026-11-10,avg_vol20,24156.81115,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,breadth_count,10,ok,國泰投信權重 + TWSE 個股收盤,2026-11-10,權重基準日 2026-11-10
+2026-11-10,close,43.99,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,close_adj,67.73691678914356,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,day_direction,up,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,dealer_net_100m,-175.36,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,drawdown20,-0.17621722846441934,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,drawdown60,-0.19284403669724748,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,foreign_net_100m,-341.17,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,high,44.48,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,institutional_net,-117.62,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,institutional_net_100m,-117.62,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,low,42.99,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,ma120,75.46107021602734,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,ma20,73.2710490678474,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,ma60,76.52504738707339,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,nav,43.93,ok,國泰投信 cwapi,2026-11-10,
+2026-11-10,ndx_ret,0.027409543104355283,ok,Yahoo Finance ^IXIC,2026-11-09,
+2026-11-10,nvda_ret,-0.04270253561276616,ok,Yahoo Finance NVDA,2026-11-09,
+2026-11-10,open,43.85,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,premium,0.0014000000000000002,ok,國泰投信 cwapi,2026-11-10,
+2026-11-10,ret20,-0.1746716697936207,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,ret5,-0.013677130044843056,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,ret60,-0.1013156642162596,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,rsi14,37.54303208925002,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,rv20,0.4353439432589223,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,sox_ret,0.06854766246905042,ok,Yahoo Finance ^SOX,2026-11-09,
+2026-11-10,stock_foreign_net_lots,2078.052,ok,TWSE T86,2026-11-10,
+2026-11-10,stock_institutional_net_lots,-1397.824,ok,TWSE T86,2026-11-10,
+2026-11-10,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4424, ""close"": 2285.0, ""prev_close"": 2235.0, ""ret"": 0.02237136465324374, ""contrib"": 0.009897091722595031}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.09880000000000001, ""close"": 3830.0, ""prev_close"": 3725.0, ""ret"": 0.028187919463087185, ""contrib"": 0.0027849664429530144}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0506, ""close"": 241.5, ""prev_close"": 239.0, ""ret"": 0.010460251046025215, ""contrib"": 0.0005292887029288759}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0451, ""close"": 1275.0, ""prev_close"": 1160.0, ""ret"": 0.09913793103448265, ""contrib"": 0.0044711206896551675}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.027000000000000003, ""close"": 4365.0, ""prev_close"": 4070.0, ""ret"": 0.07248157248157239, ""contrib"": 0.0019570024570024548}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.025699999999999997, ""close"": 298.5, ""prev_close"": 296.5, ""ret"": 0.006745362563237878, ""contrib"": 0.00017335581787521345}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.024700000000000003, ""close"": 2790.0, ""prev_close"": 2540.0, ""ret"": 0.09842519685039375, ""contrib"": 0.002431102362204726}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.022799999999999997, ""close"": 1545.0, ""prev_close"": 1405.0, ""ret"": 0.0996441281138789, ""contrib"": 0.002271886120996439}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0216, ""close"": 828.0, ""prev_close"": 757.0, ""ret"": 0.09379128137384418, ""contrib"": 0.0020258916776750343}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0199, ""close"": 100.5, ""prev_close"": 96.7, ""ret"": 0.03929679420889354, ""contrib"": 0.0007820062047569815}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-10,權重基準日 2026-11-10
+2026-11-10,trust_net_100m,398.91,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,tsm_ret,0.03510545650456676,ok,Yahoo Finance TSM,2026-11-09,
+2026-11-10,turnover_100m,9.2343,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,twd_change,-0.01054081593620948,ok,Yahoo Finance TWD=X,2026-11-09,
+2026-11-10,us10y,4.863999843597412,ok,Yahoo Finance ^TNX,2026-11-09,
+2026-11-10,usdtwd,32.76029968261719,ok,Yahoo Finance TWD=X,2026-11-09,
+2026-11-10,vix,19.920000076293945,ok,Yahoo Finance ^VIX,2026-11-09,
+2026-11-10,volume_lots,21086,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,volume_ratio,0.8728812701754303,ok,TWSE STOCK_DAY,2026-11-10,
+2026-11-10,wcr,0.02732371219864294,ok,國泰投信權重 + TWSE 個股收盤,2026-11-10,權重基準日 2026-11-10
+2026-11-11,avg_vol20,23857.97645,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,breadth_count,9,ok,國泰投信權重 + TWSE 個股收盤,2026-11-11,權重基準日 2026-11-11
+2026-11-11,close,45.5,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,close_adj,70.06205305537695,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,day_direction,up,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,dealer_net_100m,62.57,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,drawdown20,-0.12667946257197704,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,drawdown60,-0.16513761467889898,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,foreign_net_100m,-7.66,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,high,45.5,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,institutional_net,240.76,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,institutional_net_100m,240.76,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,low,43.98,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,ma120,75.46905359920238,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,ma20,72.66281805780622,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,ma60,76.42126198214272,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,nav,45.69,ok,國泰投信 cwapi,2026-11-11,
+2026-11-11,ndx_ret,-0.0074157700682031535,ok,Yahoo Finance ^IXIC,2026-11-10,
+2026-11-11,nvda_ret,-0.0547377784716222,ok,Yahoo Finance NVDA,2026-11-10,
+2026-11-11,open,44.39,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,premium,-0.0042,ok,國泰投信 cwapi,2026-11-11,
+2026-11-11,ret20,-0.14794007490636707,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,ret5,0.03081105573176246,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,ret60,-0.08162526471051312,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,rsi14,43.6740514115738,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,rv20,0.46078515838596074,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,sox_ret,-0.0035479229458174055,ok,Yahoo Finance ^SOX,2026-11-10,
+2026-11-11,stock_foreign_net_lots,1868.011,ok,TWSE T86,2026-11-11,
+2026-11-11,stock_institutional_net_lots,1946.54,ok,TWSE T86,2026-11-11,
+2026-11-11,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4457, ""close"": 2395.0, ""prev_close"": 2285.0, ""ret"": 0.04814004376367609, ""contrib"": 0.02145601750547043}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0989, ""close"": 3990.0, ""prev_close"": 3830.0, ""ret"": 0.04177545691906004, ""contrib"": 0.004131592689295038}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.048799999999999996, ""close"": 242.0, ""prev_close"": 241.5, ""ret"": 0.0020703933747412417, ""contrib"": 0.00010103519668737259}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0441, ""close"": 1295.0, ""prev_close"": 1275.0, ""ret"": 0.015686274509803866, ""contrib"": 0.0006917647058823505}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0268, ""close"": 4500.0, ""prev_close"": 4365.0, ""ret"": 0.030927835051546282, ""contrib"": 0.0008288659793814403}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0259, ""close"": 3040.0, ""prev_close"": 2790.0, ""ret"": 0.08960573476702516, ""contrib"": 0.0023207885304659514}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.024700000000000003, ""close"": 298.0, ""prev_close"": 298.5, ""ret"": -0.0016750418760469454, ""contrib"": -4.1373534338359555e-05}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.022400000000000003, ""close"": 1575.0, ""prev_close"": 1545.0, ""ret"": 0.01941747572815533, ""contrib"": 0.0004349514563106795}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0216, ""close"": 864.0, ""prev_close"": 828.0, ""ret"": 0.04347826086956519, ""contrib"": 0.0009391304347826081}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.019799999999999998, ""close"": 104.0, ""prev_close"": 100.5, ""ret"": 0.03482587064676612, ""contrib"": 0.0006895522388059691}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-11,權重基準日 2026-11-11
+2026-11-11,trust_net_100m,185.85,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,tsm_ret,0.02022545408856402,ok,Yahoo Finance TSM,2026-11-10,
+2026-11-11,turnover_100m,4.8285,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,twd_change,0.0008638882820930505,ok,Yahoo Finance TWD=X,2026-11-10,
+2026-11-11,us10y,4.982999801635742,ok,Yahoo Finance ^TNX,2026-11-10,
+2026-11-11,usdtwd,32.78860092163086,ok,Yahoo Finance TWD=X,2026-11-10,
+2026-11-11,vix,19.459999084472656,ok,Yahoo Finance ^VIX,2026-11-10,
+2026-11-11,volume_lots,10805,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,volume_ratio,0.45290270206465905,ok,TWSE STOCK_DAY,2026-11-11,
+2026-11-11,wcr,0.03155232520274348,ok,國泰投信權重 + TWSE 個股收盤,2026-11-11,權重基準日 2026-11-11
+2026-11-12,avg_vol20,23058.9121,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-11-12,權重基準日 2026-11-12
+2026-11-12,close,44.03,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,close_adj,67.79850980281863,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,day_direction,down,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,dealer_net_100m,-65.41,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,drawdown20,-0.15489443378118994,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,drawdown60,-0.192110091743119,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,foreign_net_100m,-6.85,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,high,45.98,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,institutional_net,53.42,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,institutional_net_100m,53.42,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,low,44.02,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,ma120,75.47050155133599,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,ma20,72.04919765906847,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,ma60,76.2597921611226,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,nav,44.19,ok,國泰投信 cwapi,2026-11-12,
+2026-11-12,ndx_ret,0.015970733360735068,ok,Yahoo Finance ^IXIC,2026-11-11,
+2026-11-12,nvda_ret,0.028657684619467716,ok,Yahoo Finance NVDA,2026-11-11,
+2026-11-12,open,45.88,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,premium,-0.0036,ok,國泰投信 cwapi,2026-11-12,
+2026-11-12,ret20,-0.15326923076923082,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,ret5,0.04163709486633538,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,ret60,-0.1250303520246916,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,rsi14,39.598761903854616,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,rv20,0.4645452842960468,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,sox_ret,0.05658747701032096,ok,Yahoo Finance ^SOX,2026-11-11,
+2026-11-12,stock_foreign_net_lots,330.558,ok,TWSE T86,2026-11-12,
+2026-11-12,stock_institutional_net_lots,1465.254,ok,TWSE T86,2026-11-12,
+2026-11-12,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45020000000000004, ""close"": 2340.0, ""prev_close"": 2395.0, ""ret"": -0.022964509394572064, ""contrib"": -0.010338622129436344}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.0987, ""close"": 3850.0, ""prev_close"": 3990.0, ""ret"": -0.03508771929824561, ""contrib"": -0.0034631578947368416}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.05, ""close"": 240.0, ""prev_close"": 242.0, ""ret"": -0.008264462809917328, ""contrib"": -0.0004132231404958664}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0436, ""close"": 1240.0, ""prev_close"": 1295.0, ""ret"": -0.0424710424710425, ""contrib"": -0.0018517374517374528}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0253, ""close"": 4105.0, ""prev_close"": 4500.0, ""ret"": -0.08777777777777773, ""contrib"": -0.0022207777777777764}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.024399999999999998, ""close"": 2775.0, ""prev_close"": 3040.0, ""ret"": -0.08717105263157898, ""contrib"": -0.002126973684210527}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.023799999999999998, ""close"": 278.5, ""prev_close"": 298.0, ""ret"": -0.06543624161073824, ""contrib"": -0.00155738255033557}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.022400000000000003, ""close"": 1525.0, ""prev_close"": 1575.0, ""ret"": -0.031746031746031744, ""contrib"": -0.0007111111111111111}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.020499999999999997, ""close"": 792.0, ""prev_close"": 864.0, ""ret"": -0.08333333333333337, ""contrib"": -0.0017083333333333338}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0199, ""close"": 101.0, ""prev_close"": 104.0, ""ret"": -0.028846153846153855, ""contrib"": -0.0005740384615384618}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-12,權重基準日 2026-11-12
+2026-11-12,trust_net_100m,125.68,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,tsm_ret,0.04254942153381158,ok,Yahoo Finance TSM,2026-11-11,
+2026-11-12,turnover_100m,7.8231,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,twd_change,0.0050383143879790815,ok,Yahoo Finance TWD=X,2026-11-11,
+2026-11-12,us10y,4.998000144958496,ok,Yahoo Finance ^TNX,2026-11-11,
+2026-11-12,usdtwd,32.953800201416016,ok,Yahoo Finance TWD=X,2026-11-11,
+2026-11-12,vix,17.489999771118164,ok,Yahoo Finance ^VIX,2026-11-11,
+2026-11-12,volume_lots,17292,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,volume_ratio,0.7498960022489526,ok,TWSE STOCK_DAY,2026-11-12,
+2026-11-12,wcr,-0.024965357534713285,ok,國泰投信權重 + TWSE 個股收盤,2026-11-12,權重基準日 2026-11-12
+2026-11-13,avg_vol20,24267.6962,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,breadth_count,6,ok,國泰投信權重 + TWSE 個股收盤,2026-11-13,權重基準日 2026-11-13
+2026-11-13,close,44.8,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,close_adj,68.98417531606346,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,day_direction,up,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,dealer_net_100m,68.92,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,drawdown20,-0.10399999999999987,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,drawdown60,-0.17798165137614663,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,foreign_net_100m,288.37,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,high,46.07,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,institutional_net,452.68,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,institutional_net_100m,452.68,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,low,44.68,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,ma120,75.485821788456,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,ma20,71.48716140928357,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,ma60,76.12277959556955,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,nav,44.82,ok,國泰投信 cwapi,2026-11-13,
+2026-11-13,ndx_ret,-0.003930686589733057,ok,Yahoo Finance ^IXIC,2026-11-12,
+2026-11-13,nvda_ret,-0.0434006416367948,ok,Yahoo Finance NVDA,2026-11-12,
+2026-11-13,open,45.31,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,premium,-0.0004,ok,國泰投信 cwapi,2026-11-13,
+2026-11-13,ret20,-0.1401151631477925,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,ret5,0.11637179167704992,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,ret60,-0.10647965114563562,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,rsi14,42.61913207201142,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,rv20,0.4721247285201574,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,sox_ret,-0.005437318219513321,ok,Yahoo Finance ^SOX,2026-11-12,
+2026-11-13,stock_foreign_net_lots,9433.425,ok,TWSE T86,2026-11-13,
+2026-11-13,stock_institutional_net_lots,19012.426,ok,TWSE T86,2026-11-13,
+2026-11-13,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4458, ""close"": 2350.0, ""prev_close"": 2340.0, ""ret"": 0.004273504273504258, ""contrib"": 0.0019051282051281984}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1041, ""close"": 4120.0, ""prev_close"": 3850.0, ""ret"": 0.07012987012987004, ""contrib"": 0.0073005194805194715}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0495, ""close"": 241.0, ""prev_close"": 240.0, ""ret"": 0.004166666666666652, ""contrib"": 0.00020624999999999927}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.043, ""close"": 1240.0, ""prev_close"": 1240.0, ""ret"": 0.0, ""contrib"": 0.0}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0264, ""close"": 3040.0, ""prev_close"": 2775.0, ""ret"": 0.09549549549549541, ""contrib"": 0.0025210810810810786}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0256, ""close"": 4215.0, ""prev_close"": 4105.0, ""ret"": 0.02679658952496955, ""contrib"": 0.0006859926918392205}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0233, ""close"": 276.5, ""prev_close"": 278.5, ""ret"": -0.007181328545781018, ""contrib"": -0.00016732495511669773}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.022000000000000002, ""close"": 1520.0, ""prev_close"": 1525.0, ""ret"": -0.003278688524590123, ""contrib"": -7.213114754098272e-05}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.02, ""close"": 785.0, ""prev_close"": 792.0, ""ret"": -0.008838383838383868, ""contrib"": -0.00017676767676767736}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0197, ""close"": 101.5, ""prev_close"": 101.0, ""ret"": 0.004950495049504955, ""contrib"": 9.752475247524761e-05}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-13,權重基準日 2026-11-13
+2026-11-13,trust_net_100m,95.39,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,tsm_ret,-0.01901540039453209,ok,Yahoo Finance TSM,2026-11-12,
+2026-11-13,turnover_100m,14.9589,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,twd_change,-0.002788748832136867,ok,Yahoo Finance TWD=X,2026-11-12,
+2026-11-13,us10y,5.103000164031982,ok,Yahoo Finance ^TNX,2026-11-12,
+2026-11-13,usdtwd,32.861900329589844,ok,Yahoo Finance TWD=X,2026-11-12,
+2026-11-13,vix,18.700000762939453,ok,Yahoo Finance ^VIX,2026-11-12,
+2026-11-13,volume_lots,32947,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,volume_ratio,1.3576379368058846,ok,TWSE STOCK_DAY,2026-11-13,
+2026-11-13,wcr,0.012300272431617859,ok,國泰投信權重 + TWSE 個股收盤,2026-11-13,權重基準日 2026-11-13
+2026-11-14,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2383 無 2026-11-14 收盤；2303 無 2026-11-14 收盤；3231 無 2026-11-14 收盤
+2026-11-14,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-14,ndx_ret,-0.009060139497874764,ok,Yahoo Finance ^IXIC,2026-11-13,
+2026-11-14,nvda_ret,-0.02009745645841854,ok,Yahoo Finance NVDA,2026-11-13,
+2026-11-14,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-14,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,sox_ret,-0.03429722376875555,ok,Yahoo Finance ^SOX,2026-11-13,
+2026-11-14,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-14,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-14,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,tsm_ret,-0.016671137169476324,ok,Yahoo Finance TSM,2026-11-13,
+2026-11-14,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,twd_change,0.0023461469258405643,ok,Yahoo Finance TWD=X,2026-11-13,
+2026-11-14,us10y,5.1539998054504395,ok,Yahoo Finance ^TNX,2026-11-13,
+2026-11-14,usdtwd,32.93899917602539,ok,Yahoo Finance TWD=X,2026-11-13,
+2026-11-14,vix,19.299999237060547,ok,Yahoo Finance ^VIX,2026-11-13,
+2026-11-14,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-14,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2383 無 2026-11-14 收盤；2303 無 2026-11-14 收盤；3231 無 2026-11-14 收盤
+2026-11-16,avg_vol20,23360.61085,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,breadth_count,0,stale,國泰投信權重 + TWSE 個股收盤,2026-11-17,權重基準日 2026-11-17，非 2026-11-16 當日權重；歷史日的加權貢獻為估計值
+2026-11-16,close,41.56,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,close_adj,63.99514120838388,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,day_direction,down,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,dealer_net_100m,-259.03,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,drawdown20,-0.16879999999999973,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,drawdown60,-0.23743119266055024,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,foreign_net_100m,-701.89,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,high,44.1,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,institutional_net,-1143.94,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,institutional_net_100m,-1143.94,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,low,41.56,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,ma120,75.4340900539258,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,ma20,70.84120467836642,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,ma60,75.89439817529082,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,nav,41.64,ok,國泰投信 cwapi,2026-11-16,
+2026-11-16,ndx_ret,-0.009060139497874764,stale,Yahoo Finance ^IXIC,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,nvda_ret,-0.02009745645841854,stale,Yahoo Finance NVDA,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,open,44.1,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,premium,-0.0019,ok,國泰投信 cwapi,2026-11-16,
+2026-11-16,ret20,-0.16796796796796798,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,ret5,-0.022577610536218318,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,ret60,-0.17636078864799465,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,rsi14,34.74584365639076,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,rv20,0.5130286347532202,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,sox_ret,-0.03429722376875555,stale,Yahoo Finance ^SOX,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,stock_foreign_net_lots,-8586.244,ok,TWSE T86,2026-11-16,
+2026-11-16,stock_institutional_net_lots,-10527.354,ok,TWSE T86,2026-11-16,
+2026-11-16,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4567, ""close"": 2215.0, ""prev_close"": 2350.0, ""ret"": -0.057446808510638325, ""contrib"": -0.02623595744680852}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.10769999999999999, ""close"": 3795.0, ""prev_close"": 4120.0, ""ret"": -0.07888349514563109, ""contrib"": -0.008495752427184467}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0499, ""close"": 218.5, ""prev_close"": 241.0, ""ret"": -0.09336099585062241, ""contrib"": -0.004658713692946058}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0406, ""close"": 1120.0, ""prev_close"": 1240.0, ""ret"": -0.09677419354838712, ""contrib"": -0.003929032258064517}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0246, ""close"": 264.5, ""prev_close"": 276.5, ""ret"": -0.04339963833634719, ""contrib"": -0.001067631103074141}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.023799999999999998, ""close"": 3795.0, ""prev_close"": 4215.0, ""ret"": -0.09964412811387902, ""contrib"": -0.00237153024911032}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.023799999999999998, ""close"": 2740.0, ""prev_close"": 3040.0, ""ret"": -0.09868421052631582, ""contrib"": -0.002348684210526316}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.021400000000000002, ""close"": 1380.0, ""prev_close"": 1520.0, ""ret"": -0.09210526315789469, ""contrib"": -0.0019710526315789467}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0199, ""close"": 95.2, ""prev_close"": 101.5, ""ret"": -0.06206896551724139, ""contrib"": -0.0012351724137931038}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.018000000000000002, ""close"": 707.0, ""prev_close"": 785.0, ""ret"": -0.09936305732484074, ""contrib"": -0.0017885350318471336}]",stale,國泰投信權重 + TWSE 個股收盤,2026-11-17,權重基準日 2026-11-17，非 2026-11-16 當日權重；歷史日的加權貢獻為估計值
+2026-11-16,trust_net_100m,-183.02,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,tsm_ret,-0.016671137169476324,stale,Yahoo Finance TSM,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,turnover_100m,12.8597,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,twd_change,0.0023461469258405643,stale,Yahoo Finance TWD=X,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,us10y,5.1539998054504395,stale,Yahoo Finance ^TNX,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,usdtwd,32.93899917602539,stale,Yahoo Finance TWD=X,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,vix,19.299999237060547,stale,Yahoo Finance ^VIX,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,volume_lots,30130,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,volume_ratio,1.2897783021799705,ok,TWSE STOCK_DAY,2026-11-16,
+2026-11-16,wcr,-0.05410206146493352,stale,國泰投信權重 + TWSE 個股收盤,2026-11-17,權重基準日 2026-11-17，非 2026-11-16 當日權重；歷史日的加權貢獻為估計值
+2026-11-17,avg_vol20,24148.21655,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,breadth_count,2,ok,國泰投信權重 + TWSE 個股收盤,2026-11-17,權重基準日 2026-11-17
+2026-11-17,close,40.48,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,close_adj,62.33212983915734,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,day_direction,down,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,dealer_net_100m,-156.96,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,drawdown20,-0.18452860596293308,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,drawdown60,-0.2572477064220182,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,foreign_net_100m,-380.94,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,high,42.04,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,institutional_net,-576.11,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,institutional_net_100m,-576.11,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,low,40.11,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,ma120,75.35358957195338,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,ma20,70.10824781563323,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,ma60,75.66342437400935,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,nav,40.4,ok,國泰投信 cwapi,2026-11-17,
+2026-11-17,ndx_ret,-0.02492453245085191,ok,Yahoo Finance ^IXIC,2026-11-16,
+2026-11-17,nvda_ret,-0.04120360124274092,ok,Yahoo Finance NVDA,2026-11-16,
+2026-11-17,open,40.7,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,premium,0.002,ok,國泰投信 cwapi,2026-11-17,
+2026-11-17,ret20,-0.1903999999999999,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,ret5,-0.07979086155944537,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,ret60,-0.18189167340339485,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,rsi14,32.58495628663451,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,rv20,0.5152322689811168,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,sox_ret,-0.05279450139328523,ok,Yahoo Finance ^SOX,2026-11-16,
+2026-11-17,stock_foreign_net_lots,-2075.391,ok,TWSE T86,2026-11-17,
+2026-11-17,stock_institutional_net_lots,-5691.745,ok,TWSE T86,2026-11-17,
+2026-11-17,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4567, ""close"": 2170.0, ""prev_close"": 2215.0, ""ret"": -0.020316027088036148, ""contrib"": -0.009278329571106109}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.10769999999999999, ""close"": 3840.0, ""prev_close"": 3795.0, ""ret"": 0.011857707509881354, ""contrib"": 0.0012770750988142217}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0499, ""close"": 219.0, ""prev_close"": 218.5, ""ret"": 0.0022883295194509046, ""contrib"": 0.00011418764302060014}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0406, ""close"": 1055.0, ""prev_close"": 1120.0, ""ret"": -0.0580357142857143, ""contrib"": -0.0023562500000000003}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0246, ""close"": 262.5, ""prev_close"": 264.5, ""ret"": -0.007561436672967825, ""contrib"": -0.0001860113421550085}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.023799999999999998, ""close"": 3540.0, ""prev_close"": 3795.0, ""ret"": -0.06719367588932801, ""contrib"": -0.0015992094861660064}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.023799999999999998, ""close"": 2470.0, ""prev_close"": 2740.0, ""ret"": -0.0985401459854015, ""contrib"": -0.002345255474452556}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.021400000000000002, ""close"": 1330.0, ""prev_close"": 1380.0, ""ret"": -0.036231884057971064, ""contrib"": -0.0007753623188405808}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0199, ""close"": 92.4, ""prev_close"": 95.2, ""ret"": -0.02941176470588236, ""contrib"": -0.000585294117647059}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.018000000000000002, ""close"": 637.0, ""prev_close"": 707.0, ""ret"": -0.09900990099009899, ""contrib"": -0.001782178217821782}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-17,權重基準日 2026-11-17
+2026-11-17,trust_net_100m,-38.21,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,tsm_ret,-0.06340129431632802,ok,Yahoo Finance TSM,2026-11-16,
+2026-11-17,turnover_100m,10.7248,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,twd_change,-0.0019004579281348688,ok,Yahoo Finance TWD=X,2026-11-16,
+2026-11-17,us10y,5.120999813079834,ok,Yahoo Finance ^TNX,2026-11-16,
+2026-11-17,usdtwd,32.876399993896484,ok,Yahoo Finance TWD=X,2026-11-16,
+2026-11-17,vix,22.90999984741211,ok,Yahoo Finance ^VIX,2026-11-16,
+2026-11-17,volume_lots,26183,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,volume_ratio,1.0842780851242615,ok,TWSE STOCK_DAY,2026-11-17,
+2026-11-17,wcr,-0.01751662778635428,ok,國泰投信權重 + TWSE 個股收盤,2026-11-17,權重基準日 2026-11-17
+2026-11-18,avg_vol20,23898.1072,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,breadth_count,9,ok,國泰投信權重 + TWSE 個股收盤,2026-11-18,權重基準日 2026-11-18
+2026-11-18,close,41.04,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,close_adj,63.19443203060814,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,day_direction,up,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,dealer_net_100m,-42.01,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,drawdown20,-0.1717457114026234,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,drawdown60,-0.24697247706422,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,foreign_net_100m,-765.64,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,high,41.62,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,institutional_net,-641.53,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,institutional_net_100m,-641.53,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,low,39.78,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,ma120,75.25268498054601,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,ma20,69.44612291862639,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,ma60,75.4709462062748,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,nav,40.97,ok,國泰投信 cwapi,2026-11-18,
+2026-11-18,ndx_ret,-0.00740027270705379,ok,Yahoo Finance ^IXIC,2026-11-17,
+2026-11-18,nvda_ret,-0.004355019075440891,ok,Yahoo Finance NVDA,2026-11-17,
+2026-11-18,open,41.28,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,premium,0.0017000000000000001,ok,國泰投信 cwapi,2026-11-18,
+2026-11-18,ret20,-0.1732473811442382,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,ret5,-0.09802197802197787,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,ret60,-0.15451174289245928,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,rsi14,34.847562085604565,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,rv20,0.5221134121490814,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,sox_ret,0.003353518323685911,ok,Yahoo Finance ^SOX,2026-11-17,
+2026-11-18,stock_foreign_net_lots,368.284,ok,TWSE T86,2026-11-18,
+2026-11-18,stock_institutional_net_lots,-1912.438,ok,TWSE T86,2026-11-18,
+2026-11-18,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4514, ""close"": 2175.0, ""prev_close"": 2170.0, ""ret"": 0.0023041474654377225, ""contrib"": 0.0010400921658985881}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.10890000000000001, ""close"": 3940.0, ""prev_close"": 3840.0, ""ret"": 0.02604166666666674, ""contrib"": 0.002835937500000008}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0496, ""close"": 221.0, ""prev_close"": 219.0, ""ret"": 0.009132420091324311, ""contrib"": 0.00045296803652968584}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0404, ""close"": 1060.0, ""prev_close"": 1055.0, ""ret"": 0.004739336492890933, ""contrib"": 0.00019146919431279369}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0258, ""close"": 2715.0, ""prev_close"": 2470.0, ""ret"": 0.09919028340080982, ""contrib"": 0.0025591093117408935}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0245, ""close"": 265.0, ""prev_close"": 262.5, ""ret"": 0.00952380952380949, ""contrib"": 0.00023333333333333252}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.023, ""close"": 3465.0, ""prev_close"": 3540.0, ""ret"": -0.021186440677966156, ""contrib"": -0.0004872881355932216}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0225, ""close"": 1420.0, ""prev_close"": 1330.0, ""ret"": 0.06766917293233088, ""contrib"": 0.0015225563909774446}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0197, ""close"": 93.0, ""prev_close"": 92.4, ""ret"": 0.006493506493506329, ""contrib"": 0.00012792207792207468}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.018500000000000003, ""close"": 662.0, ""prev_close"": 637.0, ""ret"": 0.03924646781789631, ""contrib"": 0.0007260596546310819}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-18,權重基準日 2026-11-18
+2026-11-18,trust_net_100m,166.12,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,tsm_ret,-0.036845653543577384,ok,Yahoo Finance TSM,2026-11-17,
+2026-11-18,turnover_100m,5.6378,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,twd_change,0.002631013751934752,ok,Yahoo Finance TWD=X,2026-11-17,
+2026-11-18,us10y,5.103000164031982,ok,Yahoo Finance ^TNX,2026-11-17,
+2026-11-18,usdtwd,32.96289825439453,ok,Yahoo Finance TWD=X,2026-11-17,
+2026-11-18,vix,25.459999084472656,ok,Yahoo Finance ^VIX,2026-11-17,
+2026-11-18,volume_lots,13826,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,volume_ratio,0.5785333911298214,ok,TWSE STOCK_DAY,2026-11-18,
+2026-11-18,wcr,0.00920215952975268,ok,國泰投信權重 + TWSE 個股收盤,2026-11-18,權重基準日 2026-11-18
+2026-11-19,avg_vol20,24131.46605,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-11-19,權重基準日 2026-11-19
+2026-11-19,close,39.04,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,close_adj,60.11478134685531,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,day_direction,down,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,dealer_net_100m,-233.03,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,drawdown20,-0.21210898082744678,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,drawdown60,-0.283669724770642,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,foreign_net_100m,-243.12,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,high,41.32,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,institutional_net,-432.25,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,institutional_net_100m,-432.25,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,low,38.91,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,ma120,75.12552961299323,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,ma20,68.67082085899162,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,ma60,75.22354760134665,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,nav,38.99,ok,國泰投信 cwapi,2026-11-19,
+2026-11-19,ndx_ret,0.004172082005239108,ok,Yahoo Finance ^IXIC,2026-11-18,
+2026-11-19,nvda_ret,-0.028946351509443247,ok,Yahoo Finance NVDA,2026-11-18,
+2026-11-19,open,40.95,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,premium,0.0013,ok,國泰投信 cwapi,2026-11-19,
+2026-11-19,ret20,-0.2050498880065158,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,ret5,-0.11333181921417212,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,ret60,-0.19802793755135517,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,rsi14,30.863517838569436,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,rv20,0.540918903760762,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,sox_ret,0.001028730212919271,ok,Yahoo Finance ^SOX,2026-11-18,
+2026-11-19,stock_foreign_net_lots,-4424.601,ok,TWSE T86,2026-11-19,
+2026-11-19,stock_institutional_net_lots,-4800.805,ok,TWSE T86,2026-11-19,
+2026-11-19,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45799999999999996, ""close"": 2100.0, ""prev_close"": 2175.0, ""ret"": -0.03448275862068961, ""contrib"": -0.015793103448275843}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1081, ""close"": 3720.0, ""prev_close"": 3940.0, ""ret"": -0.055837563451776595, ""contrib"": -0.00603604060913705}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.052000000000000005, ""close"": 220.5, ""prev_close"": 221.0, ""ret"": -0.002262443438914019, ""contrib"": -0.00011764705882352901}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.04, ""close"": 1000.0, ""prev_close"": 1060.0, ""ret"": -0.05660377358490565, ""contrib"": -0.002264150943396226}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0255, ""close"": 262.5, ""prev_close"": 265.0, ""ret"": -0.009433962264150941, ""contrib"": -0.00024056603773584898}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.024399999999999998, ""close"": 2445.0, ""prev_close"": 2715.0, ""ret"": -0.09944751381215466, ""contrib"": -0.0024265193370165737}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0225, ""close"": 1350.0, ""prev_close"": 1420.0, ""ret"": -0.04929577464788737, ""contrib"": -0.0011091549295774658}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0218, ""close"": 3120.0, ""prev_close"": 3465.0, ""ret"": -0.09956709956709953, ""contrib"": -0.00217056277056277}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0196, ""close"": 88.2, ""prev_close"": 93.0, ""ret"": -0.05161290322580647, ""contrib"": -0.001011612903225807}, {""code"": ""3231"", ""name"": ""緯創"", ""weight"": 0.0177, ""close"": 156.0, ""prev_close"": 162.0, ""ret"": -0.03703703703703709, ""contrib"": -0.0006555555555555565}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-19,權重基準日 2026-11-19
+2026-11-19,trust_net_100m,43.9,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,tsm_ret,0.008145882998954246,ok,Yahoo Finance TSM,2026-11-18,
+2026-11-19,turnover_100m,8.2805,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,twd_change,-0.0015804836138672007,ok,Yahoo Finance TWD=X,2026-11-18,
+2026-11-19,us10y,5.065999984741211,ok,Yahoo Finance ^TNX,2026-11-18,
+2026-11-19,usdtwd,32.91080093383789,ok,Yahoo Finance TWD=X,2026-11-18,
+2026-11-19,vix,24.559999465942383,ok,Yahoo Finance ^VIX,2026-11-18,
+2026-11-19,volume_lots,20880,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,volume_ratio,0.8652641309374571,ok,TWSE STOCK_DAY,2026-11-19,
+2026-11-19,wcr,-0.03182491359330667,ok,國泰投信權重 + TWSE 個股收盤,2026-11-19,權重基準日 2026-11-19
+2026-11-20,avg_vol20,25611.84095,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-11-20,權重基準日 2026-11-20
+2026-11-20,close,36.07,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,close_adj,55.54150008148235,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,day_direction,down,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,dealer_net_100m,-340.83,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,drawdown20,-0.26998583282736277,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,drawdown60,-0.3381651376146787,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,foreign_net_100m,-95.11,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,high,37.85,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,institutional_net,-509.41,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,institutional_net_100m,-509.41,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,low,35.96,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,ma120,74.94558805704264,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,ma20,67.6329785785669,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,ma60,74.90223738000846,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,nav,36.36,ok,國泰投信 cwapi,2026-11-20,
+2026-11-20,ndx_ret,-0.022541315031164966,ok,Yahoo Finance ^IXIC,2026-11-19,
+2026-11-20,nvda_ret,-0.032988942533417775,ok,Yahoo Finance NVDA,2026-11-19,
+2026-11-20,open,37.67,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,premium,-0.008,ok,國泰投信 cwapi,2026-11-20,
+2026-11-20,ret20,-0.27204843592330963,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,ret5,-0.19486607142857137,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,ret60,-0.25766618645811823,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,rsi14,26.092801450555356,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,rv20,0.5822479167099348,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,sox_ret,-0.024146370259519268,ok,Yahoo Finance ^SOX,2026-11-19,
+2026-11-20,stock_foreign_net_lots,1622.847,ok,TWSE T86,2026-11-20,
+2026-11-20,stock_institutional_net_lots,-3485.381,ok,TWSE T86,2026-11-20,
+2026-11-20,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4679, ""close"": 2000.0, ""prev_close"": 2100.0, ""ret"": -0.04761904761904767, ""contrib"": -0.022280952380952405}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.10439999999999999, ""close"": 3350.0, ""prev_close"": 3720.0, ""ret"": -0.09946236559139787, ""contrib"": -0.010383870967741937}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.053200000000000004, ""close"": 210.0, ""prev_close"": 220.5, ""ret"": -0.04761904761904767, ""contrib"": -0.0025333333333333362}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.038599999999999995, ""close"": 900.0, ""prev_close"": 1000.0, ""ret"": -0.09999999999999998, ""contrib"": -0.003859999999999999}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0262, ""close"": 252.0, ""prev_close"": 262.5, ""ret"": -0.040000000000000036, ""contrib"": -0.001048000000000001}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0236, ""close"": 2205.0, ""prev_close"": 2445.0, ""ret"": -0.09815950920245398, ""contrib"": -0.002316564417177914}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.022000000000000002, ""close"": 1230.0, ""prev_close"": 1350.0, ""ret"": -0.0888888888888889, ""contrib"": -0.0019555555555555563}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.021, ""close"": 2810.0, ""prev_close"": 3120.0, ""ret"": -0.09935897435897434, ""contrib"": -0.0020865384615384613}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0192, ""close"": 80.3, ""prev_close"": 88.2, ""ret"": -0.08956916099773249, ""contrib"": -0.0017197278911564636}, {""code"": ""3231"", ""name"": ""緯創"", ""weight"": 0.0179, ""close"": 147.0, ""prev_close"": 156.0, ""ret"": -0.05769230769230771, ""contrib"": -0.001032692307692308}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-20,權重基準日 2026-11-20
+2026-11-20,trust_net_100m,-73.47,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,tsm_ret,-0.029038660087935653,ok,Yahoo Finance TSM,2026-11-19,
+2026-11-20,turnover_100m,14.0822,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,twd_change,0.0005803623329430074,ok,Yahoo Finance TWD=X,2026-11-19,
+2026-11-20,us10y,5.052000045776367,ok,Yahoo Finance ^TNX,2026-11-19,
+2026-11-20,usdtwd,32.929901123046875,ok,Yahoo Finance TWD=X,2026-11-19,
+2026-11-20,vix,28.440000534057617,ok,Yahoo Finance ^VIX,2026-11-19,
+2026-11-20,volume_lots,38438,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,volume_ratio,1.5008047674136442,ok,TWSE STOCK_DAY,2026-11-20,
+2026-11-20,wcr,-0.04921723531514838,ok,國泰投信權重 + TWSE 個股收盤,2026-11-20,權重基準日 2026-11-20
+2026-11-21,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2383 無 2026-11-21 收盤；2303 無 2026-11-21 收盤；3037 無 2026-11-21 收盤
+2026-11-21,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-21,ndx_ret,-0.05282709601959734,ok,Yahoo Finance ^IXIC,2026-11-20,
+2026-11-21,nvda_ret,-0.14008766643897297,ok,Yahoo Finance NVDA,2026-11-20,
+2026-11-21,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-21,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,sox_ret,-0.10734182249194024,ok,Yahoo Finance ^SOX,2026-11-20,
+2026-11-21,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-21,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-21,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,tsm_ret,-0.09480532031582822,ok,Yahoo Finance TSM,2026-11-20,
+2026-11-21,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,twd_change,0.00292735163528568,ok,Yahoo Finance TWD=X,2026-11-20,
+2026-11-21,us10y,4.9120001792907715,ok,Yahoo Finance ^TNX,2026-11-20,
+2026-11-21,usdtwd,33.02629852294922,ok,Yahoo Finance TWD=X,2026-11-20,
+2026-11-21,vix,35.88999938964844,ok,Yahoo Finance ^VIX,2026-11-20,
+2026-11-21,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-21,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2383 無 2026-11-21 收盤；2303 無 2026-11-21 收盤；3037 無 2026-11-21 收盤
+2026-11-23,avg_vol20,26329.8636,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,breadth_count,9,stale,國泰投信權重 + TWSE 個股收盤,2026-11-24,權重基準日 2026-11-24，非 2026-11-23 當日權重；歷史日的加權貢獻為估計值
+2026-11-23,close,37.91,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,close_adj,58.37477871053494,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,day_direction,up,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,dealer_net_100m,-190.01,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,drawdown20,-0.2327464076097956,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,drawdown60,-0.3044036697247706,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,foreign_net_100m,-289.48,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,high,38.09,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,institutional_net,-521.04,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,institutional_net_100m,-521.04,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,low,35.52,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,ma120,74.80804181065271,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,ma20,66.7945436799152,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,ma60,74.63148475739519,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,nav,37.69,ok,國泰投信 cwapi,2026-11-23,
+2026-11-23,ndx_ret,-0.05282709601959734,stale,Yahoo Finance ^IXIC,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,nvda_ret,-0.14008766643897297,stale,Yahoo Finance NVDA,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,open,35.52,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,premium,0.0058,ok,國泰投信 cwapi,2026-11-23,
+2026-11-23,ret20,-0.22315573770491792,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,ret5,-0.08782483156881626,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,ret60,-0.2177053239785386,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,rsi14,33.002265306077064,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,rv20,0.627766125525195,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,sox_ret,-0.10734182249194024,stale,Yahoo Finance ^SOX,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,stock_foreign_net_lots,1000.114,ok,TWSE T86,2026-11-23,
+2026-11-23,stock_institutional_net_lots,-709.528,ok,TWSE T86,2026-11-23,
+2026-11-23,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4593, ""close"": 2030.0, ""prev_close"": 2000.0, ""ret"": 0.014999999999999902, ""contrib"": 0.006889499999999955}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.11109999999999999, ""close"": 3685.0, ""prev_close"": 3350.0, ""ret"": 0.10000000000000009, ""contrib"": 0.011110000000000009}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.050499999999999996, ""close"": 206.0, ""prev_close"": 210.0, ""ret"": -0.01904761904761909, ""contrib"": -0.0009619047619047641}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.040999999999999995, ""close"": 990.0, ""prev_close"": 900.0, ""ret"": 0.10000000000000009, ""contrib"": 0.004100000000000003}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0259, ""close"": 257.0, ""prev_close"": 252.0, ""ret"": 0.01984126984126977, ""contrib"": 0.0005138888888888871}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0245, ""close"": 2365.0, ""prev_close"": 2205.0, ""ret"": 0.07256235827664392, ""contrib"": 0.0017777777777777761}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0233, ""close"": 1350.0, ""prev_close"": 1230.0, ""ret"": 0.09756097560975618, ""contrib"": 0.002273170731707319}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.022400000000000003, ""close"": 3090.0, ""prev_close"": 2810.0, ""ret"": 0.0996441281138789, ""contrib"": 0.002232028469750888}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0204, ""close"": 88.3, ""prev_close"": 80.3, ""ret"": 0.09962640099626396, ""contrib"": 0.002032378580323785}, {""code"": ""3231"", ""name"": ""緯創"", ""weight"": 0.0175, ""close"": 148.5, ""prev_close"": 147.0, ""ret"": 0.010204081632652962, ""contrib"": 0.00017857142857142684}]",stale,國泰投信權重 + TWSE 個股收盤,2026-11-24,權重基準日 2026-11-24，非 2026-11-23 當日權重；歷史日的加權貢獻為估計值
+2026-11-23,trust_net_100m,-41.55,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,tsm_ret,-0.09480532031582822,stale,Yahoo Finance TSM,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,turnover_100m,12.2826,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,twd_change,0.00292735163528568,stale,Yahoo Finance TWD=X,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,us10y,4.9120001792907715,stale,Yahoo Finance ^TNX,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,usdtwd,33.02629852294922,stale,Yahoo Finance TWD=X,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,vix,35.88999938964844,stale,Yahoo Finance ^VIX,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,volume_lots,33278,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,volume_ratio,1.2638752522819754,ok,TWSE STOCK_DAY,2026-11-23,
+2026-11-23,wcr,0.030145411115115286,stale,國泰投信權重 + TWSE 個股收盤,2026-11-24,權重基準日 2026-11-24，非 2026-11-23 當日權重；歷史日的加權貢獻為估計值
+2026-11-24,avg_vol20,25355.8206,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,breadth_count,10,stale,國泰投信權重 + TWSE 個股收盤,2026-11-25,權重基準日 2026-11-25，非 2026-11-24 當日權重；歷史日的加權貢獻為估計值
+2026-11-24,close,41.7,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,close_adj,64.21071675624655,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,day_direction,up,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,dealer_net_100m,-810.25,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,drawdown20,-0.15604128718882826,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,drawdown60,-0.23486238532110093,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,foreign_net_100m,-503.9,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,high,41.7,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,institutional_net,-1216.52,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,institutional_net_100m,-1216.52,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,low,41.7,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,ma120,74.69858266564947,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,ma20,66.2910207931216,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,ma60,74.45697121864919,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,nav,41.3,ok,國泰投信 cwapi,2026-11-24,
+2026-11-24,ndx_ret,0.06507417179449404,ok,Yahoo Finance ^IXIC,2026-11-23,
+2026-11-24,nvda_ret,0.3148251784973235,ok,Yahoo Finance NVDA,2026-11-23,
+2026-11-24,open,41.7,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,premium,0.0097,ok,國泰投信 cwapi,2026-11-24,
+2026-11-24,ret20,-0.13557213930348233,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,ret5,0.03013833992094872,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,ret60,-0.14020618556700992,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,rsi14,44.509749001523595,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,rv20,0.7426616161686735,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,sox_ret,0.14026846152023675,ok,Yahoo Finance ^SOX,2026-11-23,
+2026-11-24,stock_foreign_net_lots,447.53,ok,TWSE T86,2026-11-24,
+2026-11-24,stock_institutional_net_lots,-2709.468,ok,TWSE T86,2026-11-24,
+2026-11-24,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4646, ""close"": 2230.0, ""prev_close"": 2030.0, ""ret"": 0.09852216748768483, ""contrib"": 0.04577339901477837}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.10490000000000001, ""close"": 4050.0, ""prev_close"": 3685.0, ""ret"": 0.09905020352781557, ""contrib"": 0.010390366350067855}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0483, ""close"": 226.5, ""prev_close"": 206.0, ""ret"": 0.09951456310679618, ""contrib"": 0.0048065533980582555}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0418, ""close"": 1085.0, ""prev_close"": 990.0, ""ret"": 0.09595959595959602, ""contrib"": 0.004011111111111114}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0252, ""close"": 2600.0, ""prev_close"": 2365.0, ""ret"": 0.09936575052854124, ""contrib"": 0.002504016913319239}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.025099999999999997, ""close"": 282.5, ""prev_close"": 257.0, ""ret"": 0.09922178988326857, ""contrib"": 0.0024904669260700407}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.024300000000000002, ""close"": 1485.0, ""prev_close"": 1350.0, ""ret"": 0.10000000000000009, ""contrib"": 0.0024300000000000025}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0232, ""close"": 3395.0, ""prev_close"": 3090.0, ""ret"": 0.09870550161812308, ""contrib"": 0.0022899676375404553}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.019299999999999998, ""close"": 97.1, ""prev_close"": 88.3, ""ret"": 0.09966024915062288, ""contrib"": 0.0019234428086070214}, {""code"": ""3231"", ""name"": ""緯創"", ""weight"": 0.0171, ""close"": 163.0, ""prev_close"": 148.5, ""ret"": 0.09764309764309775, ""contrib"": 0.0016696969696969716}]",stale,國泰投信權重 + TWSE 個股收盤,2026-11-25,權重基準日 2026-11-25，非 2026-11-24 當日權重；歷史日的加權貢獻為估計值
+2026-11-24,trust_net_100m,97.63,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,tsm_ret,0.14084909746158591,ok,Yahoo Finance TSM,2026-11-23,
+2026-11-24,turnover_100m,2.2004,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,twd_change,-0.0021709134330509805,ok,Yahoo Finance TWD=X,2026-11-23,
+2026-11-24,us10y,4.918000221252441,ok,Yahoo Finance ^TNX,2026-11-23,
+2026-11-24,usdtwd,32.9546012878418,ok,Yahoo Finance TWD=X,2026-11-23,
+2026-11-24,vix,26.6200008392334,ok,Yahoo Finance ^VIX,2026-11-23,
+2026-11-24,volume_lots,5277,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,volume_ratio,0.2081096125124028,ok,TWSE STOCK_DAY,2026-11-24,
+2026-11-24,wcr,0.07828902112924933,stale,國泰投信權重 + TWSE 個股收盤,2026-11-25,權重基準日 2026-11-25，非 2026-11-24 當日權重；歷史日的加權貢獻為估計值
+2026-11-25,avg_vol20,26382.97715,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,breadth_count,0,stale,國泰投信權重 + TWSE 個股收盤,2026-11-26,權重基準日 2026-11-26，非 2026-11-25 當日權重；歷史日的加權貢獻為估計值
+2026-11-25,close,39.05,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,close_adj,60.13017960027404,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,day_direction,down,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,dealer_net_100m,-128.33,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,drawdown20,-0.19284828441504798,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,drawdown60,-0.2834862385321102,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,foreign_net_100m,-1236.55,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,high,40.35,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,institutional_net,-814.53,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,institutional_net_100m,-814.53,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,low,37.57,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,ma120,74.54807479897701,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,ma20,65.49339126602963,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,ma60,74.18801505893478,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,nav,39.43,ok,國泰投信 cwapi,2026-11-25,
+2026-11-25,ndx_ret,-0.014779077587664169,ok,Yahoo Finance ^IXIC,2026-11-24,
+2026-11-25,nvda_ret,-0.05858829439653457,ok,Yahoo Finance NVDA,2026-11-24,
+2026-11-25,open,39.58,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,premium,-0.0096,ok,國泰投信 cwapi,2026-11-25,
+2026-11-25,ret20,-0.20967415502934628,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,ret5,-0.048489278752436804,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,ret60,-0.21158893599838446,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,rsi14,39.41239886591168,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,rv20,0.7600630609555141,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,sox_ret,-0.07880119733192448,ok,Yahoo Finance ^SOX,2026-11-24,
+2026-11-25,stock_foreign_net_lots,-1371.397,ok,TWSE T86,2026-11-25,
+2026-11-25,stock_institutional_net_lots,2076.675,ok,TWSE T86,2026-11-25,
+2026-11-25,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4484, ""close"": 2150.0, ""prev_close"": 2230.0, ""ret"": -0.0358744394618834, ""contrib"": -0.016086098654708517}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1032, ""close"": 3645.0, ""prev_close"": 4050.0, ""ret"": -0.09999999999999998, ""contrib"": -0.010319999999999998}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.049, ""close"": 206.5, ""prev_close"": 226.5, ""ret"": -0.08830022075055188, ""contrib"": -0.004326710816777043}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.043, ""close"": 1055.0, ""prev_close"": 1085.0, ""ret"": -0.027649769585253448, ""contrib"": -0.001188940092165898}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.026699999999999998, ""close"": 2545.0, ""prev_close"": 2600.0, ""ret"": -0.02115384615384619, ""contrib"": -0.0005648076923076932}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.026099999999999998, ""close"": 261.0, ""prev_close"": 282.5, ""ret"": -0.07610619469026547, ""contrib"": -0.0019863716814159287}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0258, ""close"": 1475.0, ""prev_close"": 1485.0, ""ret"": -0.006734006734006703, ""contrib"": -0.00017373737373737295}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0245, ""close"": 3355.0, ""prev_close"": 3395.0, ""ret"": -0.01178203240058906, ""contrib"": -0.00028865979381443197}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.019, ""close"": 87.4, ""prev_close"": 97.1, ""ret"": -0.0998970133882594, ""contrib"": -0.0018980432543769287}, {""code"": ""3231"", ""name"": ""緯創"", ""weight"": 0.0182, ""close"": 152.0, ""prev_close"": 163.0, ""ret"": -0.06748466257668717, ""contrib"": -0.0012282208588957066}]",stale,國泰投信權重 + TWSE 個股收盤,2026-11-26,權重基準日 2026-11-26，非 2026-11-25 當日權重；歷史日的加權貢獻為估計值
+2026-11-25,trust_net_100m,550.35,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,tsm_ret,-0.03960394294488745,ok,Yahoo Finance TSM,2026-11-24,
+2026-11-25,turnover_100m,11.9383,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,twd_change,-0.0032196411305160932,ok,Yahoo Finance TWD=X,2026-11-24,
+2026-11-25,us10y,4.9039998054504395,ok,Yahoo Finance ^TNX,2026-11-24,
+2026-11-25,usdtwd,32.8484992980957,ok,Yahoo Finance TWD=X,2026-11-24,
+2026-11-25,vix,26.360000610351562,ok,Yahoo Finance ^VIX,2026-11-24,
+2026-11-25,volume_lots,30547,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,volume_ratio,1.1578381327597822,ok,TWSE STOCK_DAY,2026-11-25,
+2026-11-25,wcr,-0.03806159021819952,stale,國泰投信權重 + TWSE 個股收盤,2026-11-26,權重基準日 2026-11-26，非 2026-11-25 當日權重；歷史日的加權貢獻為估計值
+2026-11-26,avg_vol20,26462.282750000002,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,breadth_count,9,stale,國泰投信權重 + TWSE 個股收盤,2026-11-27,權重基準日 2026-11-27，非 2026-11-26 當日權重；歷史日的加權貢獻為估計值
+2026-11-26,close,40.92,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,close_adj,63.00965298958295,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,day_direction,up,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,dealer_net_100m,128.65,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,drawdown20,-0.12750533049040524,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,drawdown60,-0.24917431192660544,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,foreign_net_100m,-491.81,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,high,41.27,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,institutional_net,-151.03,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,institutional_net_100m,-151.03,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,low,40.0,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,ma120,74.42391062567192,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,ma20,64.91903641350972,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,ma60,73.96499702191969,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,nav,40.7,ok,國泰投信 cwapi,2026-11-26,
+2026-11-26,ndx_ret,-0.0062248736212895395,ok,Yahoo Finance ^IXIC,2026-11-25,
+2026-11-26,nvda_ret,-0.03912988569951603,ok,Yahoo Finance NVDA,2026-11-25,
+2026-11-26,open,40.15,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,premium,0.0054,ok,國泰投信 cwapi,2026-11-26,
+2026-11-26,ret20,-0.15419594873914788,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,ret5,0.04815573770491799,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,ret60,-0.17516629711751586,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,rsi14,44.263182507367134,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,rv20,0.7864914439535436,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,sox_ret,-0.006525858866402445,ok,Yahoo Finance ^SOX,2026-11-25,
+2026-11-26,stock_foreign_net_lots,-845.11,ok,TWSE T86,2026-11-26,
+2026-11-26,stock_institutional_net_lots,-890.613,ok,TWSE T86,2026-11-26,
+2026-11-26,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45530000000000004, ""close"": 2145.0, ""prev_close"": 2150.0, ""ret"": -0.0023255813953488857, ""contrib"": -0.0010588372093023478}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1024, ""close"": 3705.0, ""prev_close"": 3645.0, ""ret"": 0.016460905349794164, ""contrib"": 0.0016855967078189225}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0495, ""close"": 216.5, ""prev_close"": 206.5, ""ret"": 0.04842615012106544, ""contrib"": 0.002397094430992739}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0431, ""close"": 1120.0, ""prev_close"": 1055.0, ""ret"": 0.06161137440758302, ""contrib"": 0.0026554502369668283}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0268, ""close"": 2795.0, ""prev_close"": 2545.0, ""ret"": 0.0982318271119842, ""contrib"": 0.0026326129666011766}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0258, ""close"": 281.0, ""prev_close"": 261.0, ""ret"": 0.07662835249042144, ""contrib"": 0.001977011494252873}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0248, ""close"": 1620.0, ""prev_close"": 1475.0, ""ret"": 0.09830508474576272, ""contrib"": 0.0024379661016949153}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0241, ""close"": 3660.0, ""prev_close"": 3355.0, ""ret"": 0.09090909090909083, ""contrib"": 0.002190909090909089}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0187, ""close"": 88.8, ""prev_close"": 87.4, ""ret"": 0.016018306636155444, ""contrib"": 0.0002995423340961068}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0181, ""close"": 643.0, ""prev_close"": 585.0, ""ret"": 0.09914529914529924, ""contrib"": 0.0017945299145299164}]",stale,國泰投信權重 + TWSE 個股收盤,2026-11-27,權重基準日 2026-11-27，非 2026-11-26 當日權重；歷史日的加權貢獻為估計值
+2026-11-26,trust_net_100m,212.13,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,tsm_ret,-0.019644947392136736,ok,Yahoo Finance TSM,2026-11-25,
+2026-11-26,turnover_100m,7.9586,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,twd_change,0.002207167382975994,ok,Yahoo Finance TWD=X,2026-11-25,
+2026-11-26,us10y,4.8480000495910645,ok,Yahoo Finance ^TNX,2026-11-25,
+2026-11-26,usdtwd,32.92100143432617,ok,Yahoo Finance TWD=X,2026-11-25,
+2026-11-26,vix,28.290000915527344,ok,Yahoo Finance ^VIX,2026-11-25,
+2026-11-26,volume_lots,19588,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,volume_ratio,0.7402313014737928,ok,TWSE STOCK_DAY,2026-11-26,
+2026-11-26,wcr,0.01701187606856022,stale,國泰投信權重 + TWSE 個股收盤,2026-11-27,權重基準日 2026-11-27，非 2026-11-26 當日權重；歷史日的加權貢獻為估計值
+2026-11-27,avg_vol20,25481.212349999998,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,breadth_count,5,ok,國泰投信權重 + TWSE 個股收盤,2026-11-27,權重基準日 2026-11-27
+2026-11-27,close,40.64,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,close_adj,62.578501893857556,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,day_direction,down,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,dealer_net_100m,-1.95,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,drawdown20,-0.12696025778732567,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,drawdown60,-0.2543119266055046,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,foreign_net_100m,-296.28,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,high,41.0,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,institutional_net,-213.03,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,institutional_net_100m,-213.03,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,low,40.3,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,ma120,74.28734821985731,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,ma20,64.43707108150241,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,ma60,73.72478426858696,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,nav,40.73,ok,國泰投信 cwapi,2026-11-27,
+2026-11-27,ndx_ret,-0.0062248736212895395,stale,Yahoo Finance ^IXIC,2026-11-25,美股資料為 2026-11-25，較預期的 2026-11-26 舊 1 天（休市或缺值）
+2026-11-27,nvda_ret,-0.03912988569951603,stale,Yahoo Finance NVDA,2026-11-25,美股資料為 2026-11-25，較預期的 2026-11-26 舊 1 天（休市或缺值）
+2026-11-27,open,40.96,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,premium,-0.0022,ok,國泰投信 cwapi,2026-11-27,
+2026-11-27,ret20,-0.13347547974413643,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,ret5,0.1266980870529526,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,ret60,-0.1871999999999997,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,ret60_positive,False,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,rsi14,43.69902419169184,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,rv20,0.7816176710412801,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,sox_ret,-0.006525858866402445,stale,Yahoo Finance ^SOX,2026-11-25,美股資料為 2026-11-25，較預期的 2026-11-26 舊 1 天（休市或缺值）
+2026-11-27,stock_foreign_net_lots,96.03,ok,TWSE T86,2026-11-27,
+2026-11-27,stock_institutional_net_lots,-472.869,ok,TWSE T86,2026-11-27,
+2026-11-27,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45530000000000004, ""close"": 2180.0, ""prev_close"": 2145.0, ""ret"": 0.01631701631701632, ""contrib"": 0.007429137529137531}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1024, ""close"": 3680.0, ""prev_close"": 3705.0, ""ret"": -0.006747638326585648, ""contrib"": -0.0006909581646423704}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0495, ""close"": 219.0, ""prev_close"": 216.5, ""ret"": 0.011547344110854452, ""contrib"": 0.0005715935334872954}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0431, ""close"": 1125.0, ""prev_close"": 1120.0, ""ret"": 0.0044642857142858094, ""contrib"": 0.0001924107142857184}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0268, ""close"": 2805.0, ""prev_close"": 2795.0, ""ret"": 0.003577817531305927, ""contrib"": 9.588550983899884e-05}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0258, ""close"": 278.0, ""prev_close"": 281.0, ""ret"": -0.010676156583629859, ""contrib"": -0.00027544483985765035}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0248, ""close"": 1555.0, ""prev_close"": 1620.0, ""ret"": -0.04012345679012341, ""contrib"": -0.0009950617283950606}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0241, ""close"": 3605.0, ""prev_close"": 3660.0, ""ret"": -0.015027322404371546, ""contrib"": -0.00036215846994535424}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0187, ""close"": 87.5, ""prev_close"": 88.8, ""ret"": -0.014639639639639657, ""contrib"": -0.0002737612612612616}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0181, ""close"": 646.0, ""prev_close"": 643.0, ""ret"": 0.004665629860031162, ""contrib"": 8.444790046656404e-05}]",ok,國泰投信權重 + TWSE 個股收盤,2026-11-27,權重基準日 2026-11-27
+2026-11-27,trust_net_100m,85.21,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,tsm_ret,-0.019644947392136736,stale,Yahoo Finance TSM,2026-11-25,美股資料為 2026-11-25，較預期的 2026-11-26 舊 1 天（休市或缺值）
+2026-11-27,turnover_100m,3.2158,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,twd_change,0.008140631512496554,ok,Yahoo Finance TWD=X,2026-11-26,
+2026-11-27,us10y,4.8480000495910645,stale,Yahoo Finance ^TNX,2026-11-25,美股資料為 2026-11-25，較預期的 2026-11-26 舊 1 天（休市或缺值）
+2026-11-27,usdtwd,33.18899917602539,ok,Yahoo Finance TWD=X,2026-11-26,
+2026-11-27,vix,26.799999237060547,ok,Yahoo Finance ^VIX,2026-11-26,
+2026-11-27,volume_lots,7895,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,volume_ratio,0.30981865743134474,ok,TWSE STOCK_DAY,2026-11-27,
+2026-11-27,wcr,0.005776090723114411,ok,國泰投信權重 + TWSE 個股收盤,2026-11-27,權重基準日 2026-11-27
+2026-11-28,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-11-28 收盤；3037 無 2026-11-28 收盤；2303 無 2026-11-28 收盤
+2026-11-28,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-28,ndx_ret,0.023051971980625918,ok,Yahoo Finance ^IXIC,2026-11-27,
+2026-11-28,nvda_ret,0.007970545325399092,ok,Yahoo Finance NVDA,2026-11-27,
+2026-11-28,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-11-28,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,sox_ret,0.046935175361698445,ok,Yahoo Finance ^SOX,2026-11-27,
+2026-11-28,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-28,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-11-28,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,tsm_ret,0.032131799140241224,ok,Yahoo Finance TSM,2026-11-27,
+2026-11-28,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,twd_change,-0.008168341839364768,ok,Yahoo Finance TWD=X,2026-11-27,
+2026-11-28,us10y,4.935999870300293,ok,Yahoo Finance ^TNX,2026-11-27,
+2026-11-28,usdtwd,32.91790008544922,ok,Yahoo Finance TWD=X,2026-11-27,
+2026-11-28,vix,23.809999465942383,ok,Yahoo Finance ^VIX,2026-11-27,
+2026-11-28,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-28,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-11-28 收盤；3037 無 2026-11-28 收盤；2303 無 2026-11-28 收盤
+2026-11-30,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-11-30 收盤；3037 無 2026-11-30 收盤；2303 無 2026-11-30 收盤
+2026-11-30,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,dealer_net_100m,69.93,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,foreign_net_100m,342.55,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,institutional_net,536.85,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,institutional_net_100m,536.85,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,nav,42.93,ok,國泰投信 cwapi,2026-11-30,
+2026-11-30,ndx_ret,0.023051971980625918,stale,Yahoo Finance ^IXIC,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,nvda_ret,0.007970545325399092,stale,Yahoo Finance NVDA,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,premium,0.0014000000000000002,ok,國泰投信 cwapi,2026-11-30,
+2026-11-30,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,sox_ret,0.046935175361698445,stale,Yahoo Finance ^SOX,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,stock_foreign_net_lots,1345.508,ok,TWSE T86,2026-11-30,
+2026-11-30,stock_institutional_net_lots,1436.251,ok,TWSE T86,2026-11-30,
+2026-11-30,trust_net_100m,124.37,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,tsm_ret,0.032131799140241224,stale,Yahoo Finance TSM,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,twd_change,-0.008168341839364768,stale,Yahoo Finance TWD=X,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,us10y,4.935999870300293,stale,Yahoo Finance ^TNX,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,usdtwd,32.91790008544922,stale,Yahoo Finance TWD=X,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,vix,23.809999465942383,stale,Yahoo Finance ^VIX,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-11-30,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：2345 無 2026-11-30 收盤；3037 無 2026-11-30 收盤；2303 無 2026-11-30 收盤
+2026-12-01,avg_vol20,25435.27105,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,breadth_count,9,stale,國泰投信權重 + TWSE 個股收盤,2026-12-02,權重基準日 2026-12-02，非 2026-12-01 當日權重；歷史日的加權貢獻為估計值
+2026-12-01,close,43.4,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,close_adj,66.82841983743646,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,close_adj_gt_ma20,True,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,day_direction,up,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,dealer_net_100m,2.0,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,drawdown20,-0.046153846153846434,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,drawdown60,-0.20366972477064227,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,foreign_net_100m,17.61,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,high,44.36,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,institutional_net,265.44,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,institutional_net_100m,265.44,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,low,42.98,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,ma120,74.19500710361768,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,ma20,64.19454859015687,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,ma60,73.56618225837369,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,nav,43.51,ok,國泰投信 cwapi,2026-12-01,
+2026-12-01,ndx_ret,0.014493086781740105,ok,Yahoo Finance ^IXIC,2026-11-30,
+2026-12-01,nvda_ret,0.013688600461160272,ok,Yahoo Finance NVDA,2026-11-30,
+2026-12-01,open,43.04,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,premium,-0.0025,ok,國泰投信 cwapi,2026-12-01,
+2026-12-01,ret20,-0.06766917293233088,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,ret5,0.14481667106304408,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,ret60,-0.12464703509479569,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,rsi14,50.40867343749091,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,rv20,0.8243614383134227,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,sox_ret,0.027430930231989503,ok,Yahoo Finance ^SOX,2026-11-30,
+2026-12-01,stock_foreign_net_lots,3566.759,ok,TWSE T86,2026-12-01,
+2026-12-01,stock_institutional_net_lots,5813.001,ok,TWSE T86,2026-12-01,
+2026-12-01,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4569, ""close"": 2280.0, ""prev_close"": 2180.0, ""ret"": 0.04587155963302747, ""contrib"": 0.02095871559633025}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.10339999999999999, ""close"": 4160.0, ""prev_close"": 3680.0, ""ret"": 0.13043478260869557, ""contrib"": 0.01348695652173912}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0479, ""close"": 226.5, ""prev_close"": 219.0, ""ret"": 0.03424657534246567, ""contrib"": 0.0016404109589041053}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0408, ""close"": 1165.0, ""prev_close"": 1125.0, ""ret"": 0.03555555555555556, ""contrib"": 0.001450666666666667}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0264, ""close"": 4150.0, ""prev_close"": 3605.0, ""ret"": 0.15117891816920936, ""contrib"": 0.003991123439667127}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0256, ""close"": 2900.0, ""prev_close"": 2805.0, ""ret"": 0.033868092691622165, ""contrib"": 0.0008670231729055274}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0241, ""close"": 1650.0, ""prev_close"": 1555.0, ""ret"": 0.06109324758842449, ""contrib"": 0.0014723472668810302}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0241, ""close"": 276.5, ""prev_close"": 278.0, ""ret"": -0.0053956834532373765, ""contrib"": -0.0001300359712230208}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0202, ""close"": 781.0, ""prev_close"": 646.0, ""ret"": 0.20897832817337458, ""contrib"": 0.004221362229102166}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.018799999999999997, ""close"": 94.8, ""prev_close"": 87.5, ""ret"": 0.08342857142857141, ""contrib"": 0.0015684571428571422}]",stale,國泰投信權重 + TWSE 個股收盤,2026-12-02,權重基準日 2026-12-02，非 2026-12-01 當日權重；歷史日的加權貢獻為估計值
+2026-12-01,trust_net_100m,245.84,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,tsm_ret,0.03404652432212307,ok,Yahoo Finance TSM,2026-11-30,
+2026-12-01,turnover_100m,9.4944,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,twd_change,0.00210215743467268,ok,Yahoo Finance TWD=X,2026-11-30,
+2026-12-01,us10y,4.922999858856201,ok,Yahoo Finance ^TNX,2026-11-30,
+2026-12-01,usdtwd,32.987098693847656,ok,Yahoo Finance TWD=X,2026-11-30,
+2026-12-01,vix,21.959999084472656,ok,Yahoo Finance ^VIX,2026-11-30,
+2026-12-01,volume_lots,21755,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,volume_ratio,0.8552918094419129,ok,TWSE STOCK_DAY,2026-12-01,
+2026-12-01,wcr,0.04952702702383011,stale,國泰投信權重 + TWSE 個股收盤,2026-12-02,權重基準日 2026-12-02，非 2026-12-01 當日權重；歷史日的加權貢獻為估計值
+2026-12-02,avg_vol20,24623.495199999998,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,breadth_count,2,stale,國泰投信權重 + TWSE 個股收盤,2026-12-03,權重基準日 2026-12-03，非 2026-12-02 當日權重；歷史日的加權貢獻為估計值
+2026-12-02,close,42.8,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,close_adj,65.9045246323106,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,close_adj_gt_ma20,True,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,day_direction,down,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,dealer_net_100m,-56.95,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,drawdown20,-0.059340659340659796,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,drawdown60,-0.21467889908256899,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,foreign_net_100m,-2.67,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,high,44.7,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,institutional_net,-10.48,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,institutional_net_100m,-10.48,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,low,42.44,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,ma120,74.10905535140758,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,ma20,64.05596430938797,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,ma60,73.35445627386568,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,nav,43.01,ok,國泰投信 cwapi,2026-12-02,
+2026-12-02,ndx_ret,0.01310662523269901,ok,Yahoo Finance ^IXIC,2026-12-01,
+2026-12-02,nvda_ret,0.027007505963730694,ok,Yahoo Finance NVDA,2026-12-01,
+2026-12-02,open,44.58,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,premium,-0.0049,ok,國泰投信 cwapi,2026-12-02,
+2026-12-02,ret20,-0.04035874439461917,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,ret5,0.02637889688249362,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,ret60,-0.1616062683643481,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,rsi14,49.040424964658136,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,rv20,0.812382094689137,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,sox_ret,0.04709123074970001,ok,Yahoo Finance ^SOX,2026-12-01,
+2026-12-02,stock_foreign_net_lots,992.916,ok,TWSE T86,2026-12-02,
+2026-12-02,stock_institutional_net_lots,1555.027,ok,TWSE T86,2026-12-02,
+2026-12-02,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4464, ""close"": 2310.0, ""prev_close"": 2280.0, ""ret"": 0.013157894736842035, ""contrib"": 0.0058736842105262844}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1026, ""close"": 3925.0, ""prev_close"": 4160.0, ""ret"": -0.05649038461538458, ""contrib"": -0.005795913461538458}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.047599999999999996, ""close"": 224.0, ""prev_close"": 226.5, ""ret"": -0.01103752759381893, ""contrib"": -0.000525386313465781}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0437, ""close"": 1125.0, ""prev_close"": 1165.0, ""ret"": -0.03433476394849788, ""contrib"": -0.0015004291845493575}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.028300000000000002, ""close"": 4180.0, ""prev_close"": 4150.0, ""ret"": 0.0072289156626506035, ""contrib"": 0.0002045783132530121}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0269, ""close"": 2830.0, ""prev_close"": 2900.0, ""ret"": -0.024137931034482807, ""contrib"": -0.0006493103448275875}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0253, ""close"": 1595.0, ""prev_close"": 1650.0, ""ret"": -0.033333333333333326, ""contrib"": -0.0008433333333333331}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.023799999999999998, ""close"": 273.5, ""prev_close"": 276.5, ""ret"": -0.010849909584086825, ""contrib"": -0.00025822784810126644}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.021400000000000002, ""close"": 759.0, ""prev_close"": 781.0, ""ret"": -0.028169014084507005, ""contrib"": -0.00060281690140845}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.018600000000000002, ""close"": 92.9, ""prev_close"": 94.8, ""ret"": -0.020042194092826926, ""contrib"": -0.00037278481012658086}]",stale,國泰投信權重 + TWSE 個股收盤,2026-12-03,權重基準日 2026-12-03，非 2026-12-02 當日權重；歷史日的加權貢獻為估計值
+2026-12-02,trust_net_100m,49.14,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,tsm_ret,0.03544355688779999,ok,Yahoo Finance TSM,2026-12-01,
+2026-12-02,turnover_100m,6.4711,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,twd_change,-0.0034619774567296036,ok,Yahoo Finance TWD=X,2026-12-01,
+2026-12-02,us10y,5.053999900817871,ok,Yahoo Finance ^TNX,2026-12-01,
+2026-12-02,usdtwd,32.87289810180664,ok,Yahoo Finance TWD=X,2026-12-01,
+2026-12-02,vix,19.260000228881836,ok,Yahoo Finance ^VIX,2026-12-01,
+2026-12-02,volume_lots,14863,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,volume_ratio,0.6036036671187119,ok,TWSE STOCK_DAY,2026-12-02,
+2026-12-02,wcr,-0.004469939673571518,stale,國泰投信權重 + TWSE 個股收盤,2026-12-03,權重基準日 2026-12-03，非 2026-12-02 當日權重；歷史日的加權貢獻為估計值
+2026-12-03,avg_vol20,23627.6657,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,breadth_count,10,ok,國泰投信權重 + TWSE 個股收盤,2026-12-03,權重基準日 2026-12-03
+2026-12-03,close,44.1,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,close_adj,67.90629757674995,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,close_adj_gt_ma20,True,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,day_direction,up,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,dealer_net_100m,72.3,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,drawdown20,-0.030769230769230993,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,drawdown60,-0.1908256880733945,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,foreign_net_100m,363.21,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,high,44.16,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,institutional_net,526.47,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,institutional_net_100m,526.47,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,low,42.9,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,ma120,74.0597437356146,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,ma20,64.05288465870423,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,ma60,73.20304011524783,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,nav,44.12,ok,國泰投信 cwapi,2026-12-03,
+2026-12-03,ndx_ret,-0.004477372384412592,ok,Yahoo Finance ^IXIC,2026-12-02,
+2026-12-03,nvda_ret,-0.03159505333563839,ok,Yahoo Finance NVDA,2026-12-02,
+2026-12-03,open,42.94,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,premium,-0.0005,ok,國泰投信 cwapi,2026-12-03,
+2026-12-03,ret20,-0.0009062075215227061,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,ret5,0.1293213828425095,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,ret60,-0.11799999999999977,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,rsi14,52.07566199005231,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,rv20,0.8188872286604698,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,sox_ret,-0.025942288570585337,ok,Yahoo Finance ^SOX,2026-12-02,
+2026-12-03,stock_foreign_net_lots,1092.932,ok,TWSE T86,2026-12-03,
+2026-12-03,stock_institutional_net_lots,5537.896,ok,TWSE T86,2026-12-03,
+2026-12-03,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.4464, ""close"": 2315.0, ""prev_close"": 2310.0, ""ret"": 0.0021645021645022577, ""contrib"": 0.0009662337662338079}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1026, ""close"": 3995.0, ""prev_close"": 3925.0, ""ret"": 0.017834394904458595, ""contrib"": 0.0018298089171974517}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.047599999999999996, ""close"": 228.0, ""prev_close"": 224.0, ""ret"": 0.017857142857142794, ""contrib"": 0.0008499999999999969}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0437, ""close"": 1235.0, ""prev_close"": 1125.0, ""ret"": 0.09777777777777774, ""contrib"": 0.004272888888888888}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.028300000000000002, ""close"": 4595.0, ""prev_close"": 4180.0, ""ret"": 0.09928229665071764, ""contrib"": 0.0028096889952153093}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0269, ""close"": 3045.0, ""prev_close"": 2830.0, ""ret"": 0.07597173144876335, ""contrib"": 0.002043639575971734}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0253, ""close"": 1720.0, ""prev_close"": 1595.0, ""ret"": 0.07836990595611293, ""contrib"": 0.001982758620689657}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.023799999999999998, ""close"": 278.0, ""prev_close"": 273.5, ""ret"": 0.01645338208409508, ""contrib"": 0.0003915904936014629}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.021400000000000002, ""close"": 826.0, ""prev_close"": 759.0, ""ret"": 0.08827404479578393, ""contrib"": 0.0018890645586297763}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.018600000000000002, ""close"": 94.7, ""prev_close"": 92.9, ""ret"": 0.019375672766415386, ""contrib"": 0.0003603875134553262}]",ok,國泰投信權重 + TWSE 個股收盤,2026-12-03,權重基準日 2026-12-03
+2026-12-03,trust_net_100m,90.96,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,tsm_ret,-0.020379630533388093,ok,Yahoo Finance TSM,2026-12-02,
+2026-12-03,turnover_100m,5.9747,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,twd_change,-0.0034619774567296036,stale,Yahoo Finance TWD=X,2026-12-01,美股資料為 2026-12-01，較預期的 2026-12-02 舊 1 天（休市或缺值）
+2026-12-03,us10y,5.053999900817871,stale,Yahoo Finance ^TNX,2026-12-01,美股資料為 2026-12-01，較預期的 2026-12-02 舊 1 天（休市或缺值）
+2026-12-03,usdtwd,32.87289810180664,stale,Yahoo Finance TWD=X,2026-12-01,美股資料為 2026-12-01，較預期的 2026-12-02 舊 1 天（休市或缺值）
+2026-12-03,vix,18.3799991607666,ok,Yahoo Finance ^VIX,2026-12-02,
+2026-12-03,volume_lots,13669,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,volume_ratio,0.578521813096416,ok,TWSE STOCK_DAY,2026-12-03,
+2026-12-03,wcr,0.01739606132988341,ok,國泰投信權重 + TWSE 個股收盤,2026-12-03,權重基準日 2026-12-03
+2026-12-04,avg_vol20,22394.0568,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,breadth_count,0,ok,國泰投信權重 + TWSE 個股收盤,2026-12-04,權重基準日 2026-12-04
+2026-12-04,close,42.66,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,close_adj,65.6889490844479,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,close_adj_gt_ma20,True,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,day_direction,down,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,dealer_net_100m,-49.21,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,drawdown20,-0.06241758241758277,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,drawdown60,-0.21724770642201852,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,foreign_net_100m,-412.18,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,high,44.5,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,institutional_net,-387.34,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,institutional_net_100m,-387.34,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,low,42.66,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,ma120,73.96906041826837,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,ma20,64.08291125287082,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,ma60,73.01980089956454,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,nav,42.69,ok,國泰投信 cwapi,2026-12-04,
+2026-12-04,ndx_ret,0.0034027191216865482,ok,Yahoo Finance ^IXIC,2026-12-03,
+2026-12-04,nvda_ret,-0.007579711885260965,ok,Yahoo Finance NVDA,2026-12-03,
+2026-12-04,open,44.5,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,premium,-0.0007000000000000001,ok,國泰投信 cwapi,2026-12-04,
+2026-12-04,ret20,0.009226401703335663,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,ret5,0.04252199413489732,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,ret60,-0.1433734939759026,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,rsi14,48.62108197782397,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,rv20,0.8127344608177188,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,sox_ret,0.03900467881259617,ok,Yahoo Finance ^SOX,2026-12-03,
+2026-12-04,stock_foreign_net_lots,-3323.211,ok,TWSE T86,2026-12-04,
+2026-12-04,stock_institutional_net_lots,-2565.191,ok,TWSE T86,2026-12-04,
+2026-12-04,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45039999999999997, ""close"": 2260.0, ""prev_close"": 2315.0, ""ret"": -0.023758099352051865, ""contrib"": -0.010700647948164159}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.10220000000000001, ""close"": 3850.0, ""prev_close"": 3995.0, ""ret"": -0.03629536921151444, ""contrib"": -0.003709386733416776}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0481, ""close"": 223.0, ""prev_close"": 228.0, ""ret"": -0.021929824561403466, ""contrib"": -0.0010548245614035066}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.043899999999999995, ""close"": 1200.0, ""prev_close"": 1235.0, ""ret"": -0.028340080971659964, ""contrib"": -0.0012441295546558723}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0285, ""close"": 4470.0, ""prev_close"": 4595.0, ""ret"": -0.027203482045701888, ""contrib"": -0.0007752992383025038}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.026000000000000002, ""close"": 2855.0, ""prev_close"": 3045.0, ""ret"": -0.06239737274220036, ""contrib"": -0.0016223316912972097}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0239, ""close"": 270.0, ""prev_close"": 278.0, ""ret"": -0.02877697841726623, ""contrib"": -0.000687769784172663}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.023799999999999998, ""close"": 1565.0, ""prev_close"": 1720.0, ""ret"": -0.09011627906976749, ""contrib"": -0.0021447674418604663}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.021099999999999997, ""close"": 788.0, ""prev_close"": 826.0, ""ret"": -0.04600484261501214, ""contrib"": -0.000970702179176756}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.018600000000000002, ""close"": 91.5, ""prev_close"": 94.7, ""ret"": -0.03379091869060191, ""contrib"": -0.0006285110876451957}]",ok,國泰投信權重 + TWSE 個股收盤,2026-12-04,權重基準日 2026-12-04
+2026-12-04,trust_net_100m,74.05,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,tsm_ret,0.01467851017625943,ok,Yahoo Finance TSM,2026-12-03,
+2026-12-04,turnover_100m,5.7554,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,twd_change,0.0018752898617939717,ok,Yahoo Finance TWD=X,2026-12-03,
+2026-12-04,us10y,5.076000213623047,ok,Yahoo Finance ^TNX,2026-12-03,
+2026-12-04,usdtwd,32.96269989013672,ok,Yahoo Finance TWD=X,2026-12-03,
+2026-12-04,vix,18.459999084472656,ok,Yahoo Finance ^VIX,2026-12-03,
+2026-12-04,volume_lots,13209,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,volume_ratio,0.5898347100736121,ok,TWSE STOCK_DAY,2026-12-04,
+2026-12-04,wcr,-0.023538370220095108,ok,國泰投信權重 + TWSE 個股收盤,2026-12-04,權重基準日 2026-12-04
+2026-12-05,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3017 無 2026-12-05 收盤；3037 無 2026-12-05 收盤；2303 無 2026-12-05 收盤
+2026-12-05,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-12-05,ndx_ret,-0.02366446422227564,ok,Yahoo Finance ^IXIC,2026-12-04,
+2026-12-05,nvda_ret,-0.0781032688688289,ok,Yahoo Finance NVDA,2026-12-04,
+2026-12-05,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-12-05,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,sox_ret,-0.0639663084967359,ok,Yahoo Finance ^SOX,2026-12-04,
+2026-12-05,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-12-05,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-12-05,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,tsm_ret,-0.046908615087021155,ok,Yahoo Finance TSM,2026-12-04,
+2026-12-05,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,twd_change,-0.001356097125162048,ok,Yahoo Finance TWD=X,2026-12-04,
+2026-12-05,us10y,5.021999835968018,ok,Yahoo Finance ^TNX,2026-12-04,
+2026-12-05,usdtwd,32.917999267578125,ok,Yahoo Finance TWD=X,2026-12-04,
+2026-12-05,vix,21.670000076293945,ok,Yahoo Finance ^VIX,2026-12-04,
+2026-12-05,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-05,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3017 無 2026-12-05 收盤；3037 無 2026-12-05 收盤；2303 無 2026-12-05 收盤
+2026-12-07,avg_vol20,20962.7896,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,breadth_count,0,stale,國泰投信權重 + TWSE 個股收盤,2026-12-08,權重基準日 2026-12-08，非 2026-12-07 當日權重；歷史日的加權貢獻為估計值
+2026-12-07,close,40.2,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,close_adj,61.90097874343192,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,day_direction,down,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,dealer_net_100m,-32.46,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,drawdown20,-0.11648351648351685,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,drawdown60,-0.2623853211009176,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,foreign_net_100m,-107.07,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,high,41.6,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,institutional_net,-206.77,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,institutional_net_100m,-206.77,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,low,40.11,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,ma120,73.87205256065423,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,ma20,64.08830064156739,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,ma60,72.75931377923045,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,nav,40.21,ok,國泰投信 cwapi,2026-12-07,
+2026-12-07,ndx_ret,-0.02366446422227564,stale,Yahoo Finance ^IXIC,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,nvda_ret,-0.0781032688688289,stale,Yahoo Finance NVDA,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,open,41.6,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,premium,-0.0002,ok,國泰投信 cwapi,2026-12-07,
+2026-12-07,ret20,0.0017443309244955518,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,ret5,-0.010826771653543399,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,ret60,-0.2015888778550139,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,rsi14,43.3325840021901,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,rv20,0.8191038564658119,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,sox_ret,-0.0639663084967359,stale,Yahoo Finance ^SOX,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,stock_foreign_net_lots,-2618.105,ok,TWSE T86,2026-12-07,
+2026-12-07,stock_institutional_net_lots,-4191.753,ok,TWSE T86,2026-12-07,
+2026-12-07,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45030000000000003, ""close"": 2140.0, ""prev_close"": 2260.0, ""ret"": -0.053097345132743334, ""contrib"": -0.023909734513274324}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1063, ""close"": 3725.0, ""prev_close"": 3850.0, ""ret"": -0.03246753246753242, ""contrib"": -0.003451298701298697}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0496, ""close"": 214.0, ""prev_close"": 223.0, ""ret"": -0.04035874439461884, ""contrib"": -0.0020017937219730946}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0417, ""close"": 1080.0, ""prev_close"": 1200.0, ""ret"": -0.09999999999999998, ""contrib"": -0.004169999999999999}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.0269, ""close"": 4025.0, ""prev_close"": 4470.0, ""ret"": -0.09955257270693507, ""contrib"": -0.0026779642058165536}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0253, ""close"": 2570.0, ""prev_close"": 2855.0, ""ret"": -0.09982486865148865, ""contrib"": -0.0025255691768826627}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.025099999999999997, ""close"": 262.0, ""prev_close"": 270.0, ""ret"": -0.029629629629629672, ""contrib"": -0.0007437037037037046}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.024399999999999998, ""close"": 1455.0, ""prev_close"": 1565.0, ""ret"": -0.07028753993610226, ""contrib"": -0.001715015974440895}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0192, ""close"": 710.0, ""prev_close"": 788.0, ""ret"": -0.09898477157360408, ""contrib"": -0.0019005076142131982}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0192, ""close"": 87.1, ""prev_close"": 91.5, ""ret"": -0.0480874316939891, ""contrib"": -0.0009232786885245907}]",stale,國泰投信權重 + TWSE 個股收盤,2026-12-08,權重基準日 2026-12-08，非 2026-12-07 當日權重；歷史日的加權貢獻為估計值
+2026-12-07,trust_net_100m,-67.25,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,tsm_ret,-0.046908615087021155,stale,Yahoo Finance TSM,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,turnover_100m,7.6625,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,twd_change,-0.001356097125162048,stale,Yahoo Finance TWD=X,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,us10y,5.021999835968018,stale,Yahoo Finance ^TNX,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,usdtwd,32.917999267578125,stale,Yahoo Finance TWD=X,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,vix,21.670000076293945,stale,Yahoo Finance ^VIX,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,volume_lots,18876,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,volume_ratio,0.9004413229430113,ok,TWSE STOCK_DAY,2026-12-07,
+2026-12-07,wcr,-0.04401886630012772,stale,國泰投信權重 + TWSE 個股收盤,2026-12-08,權重基準日 2026-12-08，非 2026-12-07 當日權重；歷史日的加權貢獻為估計值
+2026-12-08,avg_vol20,19997.013750000002,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,breadth_count,6,stale,國泰投信權重 + TWSE 個股收盤,2026-12-09,權重基準日 2026-12-09，非 2026-12-08 當日權重；歷史日的加權貢獻為估計值
+2026-12-08,close,40.29,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,close_adj,62.039563024200795,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,day_direction,up,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,dealer_net_100m,18.16,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,drawdown20,-0.11450549450549485,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,drawdown60,-0.2607339449541286,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,foreign_net_100m,-249.46,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,high,40.6,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,institutional_net,-282.13,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,institutional_net_100m,-282.13,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,low,39.5,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,ma120,73.78030871517868,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,ma20,63.91661011594816,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,ma60,72.47547264121123,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,nav,40.24,ok,國泰投信 cwapi,2026-12-08,
+2026-12-08,ndx_ret,-0.014914769343498668,ok,Yahoo Finance ^IXIC,2026-12-07,
+2026-12-08,nvda_ret,-0.05720050847241498,ok,Yahoo Finance NVDA,2026-12-07,
+2026-12-08,open,39.5,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,premium,0.0012,ok,國泰投信 cwapi,2026-12-08,
+2026-12-08,ret20,-0.05244590780809055,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,ret5,-0.07165898617511524,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,ret60,-0.21538461538461484,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,rsi14,43.57439499127203,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,rv20,0.7898264009535989,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,sox_ret,-0.039586823236864244,ok,Yahoo Finance ^SOX,2026-12-07,
+2026-12-08,stock_foreign_net_lots,646.916,ok,TWSE T86,2026-12-08,
+2026-12-08,stock_institutional_net_lots,-1863.632,ok,TWSE T86,2026-12-08,
+2026-12-08,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.45289999999999997, ""close"": 2130.0, ""prev_close"": 2140.0, ""ret"": -0.004672897196261627, ""contrib"": -0.0021163551401868906}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1026, ""close"": 3775.0, ""prev_close"": 3725.0, ""ret"": 0.01342281879194629, ""contrib"": 0.0013771812080536892}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.049800000000000004, ""close"": 217.0, ""prev_close"": 214.0, ""ret"": 0.014018691588784993, ""contrib"": 0.0006981308411214927}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0408, ""close"": 1075.0, ""prev_close"": 1080.0, ""ret"": -0.00462962962962965, ""contrib"": -0.00018888888888888975}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0271, ""close"": 1510.0, ""prev_close"": 1455.0, ""ret"": 0.037800687285223455, ""contrib"": 0.0010243986254295555}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.026699999999999998, ""close"": 3980.0, ""prev_close"": 4025.0, ""ret"": -0.011180124223602483, ""contrib"": -0.0002985093167701863}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0255, ""close"": 266.5, ""prev_close"": 262.0, ""ret"": 0.01717557251908386, ""contrib"": 0.00043797709923663837}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.024900000000000002, ""close"": 2615.0, ""prev_close"": 2570.0, ""ret"": 0.017509727626459082, ""contrib"": 0.00043599221789883115}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0192, ""close"": 677.0, ""prev_close"": 710.0, ""ret"": -0.04647887323943667, ""contrib"": -0.0008923943661971839}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0189, ""close"": 88.9, ""prev_close"": 87.1, ""ret"": 0.02066590126291623, ""contrib"": 0.00039058553386911676}]",stale,國泰投信權重 + TWSE 個股收盤,2026-12-09,權重基準日 2026-12-09，非 2026-12-08 當日權重；歷史日的加權貢獻為估計值
+2026-12-08,trust_net_100m,-50.83,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,tsm_ret,-0.04913371750009088,ok,Yahoo Finance TSM,2026-12-07,
+2026-12-08,turnover_100m,3.7615,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,twd_change,0.003700087238111882,ok,Yahoo Finance TWD=X,2026-12-07,
+2026-12-08,us10y,5.004000186920166,ok,Yahoo Finance ^TNX,2026-12-07,
+2026-12-08,usdtwd,33.039798736572266,ok,Yahoo Finance TWD=X,2026-12-07,
+2026-12-08,vix,23.260000228881836,ok,Yahoo Finance ^VIX,2026-12-07,
+2026-12-08,volume_lots,9397,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,volume_ratio,0.46992741603730703,ok,TWSE STOCK_DAY,2026-12-08,
+2026-12-08,wcr,0.000868117813566173,stale,國泰投信權重 + TWSE 個股收盤,2026-12-09,權重基準日 2026-12-09，非 2026-12-08 當日權重；歷史日的加權貢獻為估計值
+2026-12-09,avg_vol20,19505.8807,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,breadth_count,2,stale,國泰投信權重 + TWSE 個股收盤,2026-12-10,權重基準日 2026-12-10，非 2026-12-09 當日權重；歷史日的加權貢獻為估計值
+2026-12-09,close,39.79,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,close_adj,61.269650353262584,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,day_direction,down,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,dealer_net_100m,-17.56,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,drawdown20,-0.12549450549450591,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,drawdown60,-0.26990825688073417,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,foreign_net_100m,-357.31,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,high,40.31,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,institutional_net,-353.37,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,institutional_net_100m,-353.37,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,low,39.58,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,ma120,73.66864746048718,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,ma20,63.59324679415412,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,ma60,72.19291469097692,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,nav,39.82,ok,國泰投信 cwapi,2026-12-09,
+2026-12-09,ndx_ret,0.008397128535514442,ok,Yahoo Finance ^IXIC,2026-12-08,
+2026-12-09,nvda_ret,-0.007717540647354193,ok,Yahoo Finance NVDA,2026-12-08,
+2026-12-09,open,39.77,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,premium,-0.0008,ok,國泰投信 cwapi,2026-12-09,
+2026-12-09,ret20,-0.09547624460104587,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,ret5,-0.07032710280373833,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,ret60,-0.2167322834645662,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,rsi14,42.48962490777526,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,rv20,0.7788848339089762,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,sox_ret,-0.006453543975479481,ok,Yahoo Finance ^SOX,2026-12-08,
+2026-12-09,stock_foreign_net_lots,-1605.841,ok,TWSE T86,2026-12-09,
+2026-12-09,stock_institutional_net_lots,-3754.911,ok,TWSE T86,2026-12-09,
+2026-12-09,top_holdings,"[{""code"": ""2330"", ""name"": ""台積電"", ""weight"": 0.44799999999999995, ""close"": 2120.0, ""prev_close"": 2130.0, ""ret"": -0.0046948356807511304, ""contrib"": -0.002103286384976506}, {""code"": ""2454"", ""name"": ""聯發科"", ""weight"": 0.1073, ""close"": 3605.0, ""prev_close"": 3775.0, ""ret"": -0.04503311258278142, ""contrib"": -0.004832052980132446}, {""code"": ""2317"", ""name"": ""鴻海"", ""weight"": 0.0489, ""close"": 215.5, ""prev_close"": 217.0, ""ret"": -0.00691244239631339, ""contrib"": -0.00033801843317972477}, {""code"": ""2308"", ""name"": ""台達電"", ""weight"": 0.0407, ""close"": 1040.0, ""prev_close"": 1075.0, ""ret"": -0.032558139534883734, ""contrib"": -0.001325116279069768}, {""code"": ""2345"", ""name"": ""智邦"", ""weight"": 0.0273, ""close"": 1660.0, ""prev_close"": 1510.0, ""ret"": 0.09933774834437092, ""contrib"": 0.0027119205298013266}, {""code"": ""2383"", ""name"": ""台光電"", ""weight"": 0.027000000000000003, ""close"": 3915.0, ""prev_close"": 3980.0, ""ret"": -0.01633165829145733, ""contrib"": -0.00044095477386934796}, {""code"": ""2382"", ""name"": ""廣達"", ""weight"": 0.0253, ""close"": 268.5, ""prev_close"": 266.5, ""ret"": 0.007504690431519689, ""contrib"": 0.00018986866791744815}, {""code"": ""3017"", ""name"": ""奇鋐"", ""weight"": 0.0246, ""close"": 2545.0, ""prev_close"": 2615.0, ""ret"": -0.026768642447418722, ""contrib"": -0.0006585086042065006}, {""code"": ""3037"", ""name"": ""欣興"", ""weight"": 0.0192, ""close"": 670.0, ""prev_close"": 677.0, ""ret"": -0.010339734121122546, ""contrib"": -0.00019852289512555286}, {""code"": ""2303"", ""name"": ""聯電"", ""weight"": 0.0191, ""close"": 86.5, ""prev_close"": 88.9, ""ret"": -0.02699662542182235, ""contrib"": -0.0005156355455568068}]",stale,國泰投信權重 + TWSE 個股收盤,2026-12-10,權重基準日 2026-12-10，非 2026-12-09 當日權重；歷史日的加權貢獻為估計值
+2026-12-09,trust_net_100m,21.49,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,tsm_ret,-0.009272222000344943,ok,Yahoo Finance TSM,2026-12-08,
+2026-12-09,turnover_100m,4.4915,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,twd_change,-0.0022698972484711533,ok,Yahoo Finance TWD=X,2026-12-08,
+2026-12-09,us10y,5.004000186920166,ok,Yahoo Finance ^TNX,2026-12-08,
+2026-12-09,usdtwd,32.96480178833008,ok,Yahoo Finance TWD=X,2026-12-08,
+2026-12-09,vix,21.829999923706055,ok,Yahoo Finance ^VIX,2026-12-08,
+2026-12-09,volume_lots,11263,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,volume_ratio,0.5774344246860896,ok,TWSE STOCK_DAY,2026-12-09,
+2026-12-09,wcr,-0.007510306698397879,stale,國泰投信權重 + TWSE 個股收盤,2026-12-10,權重基準日 2026-12-10，非 2026-12-09 當日權重；歷史日的加權貢獻為估計值
+2026-12-10,avg_vol20,19434.507449999997,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3017 無 2026-12-10 收盤；3037 無 2026-12-10 收盤；2303 無 2026-12-10 收盤
+2026-12-10,close,40.1,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,close_adj,61.74699620924428,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,day_direction,up,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,dealer_net_100m,-4.59,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,drawdown20,-0.10491071428571452,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,drawdown60,-0.26422018348623866,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,foreign_net_100m,-82.98,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,high,40.93,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,institutional_net,-69.14,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,institutional_net_100m,-69.14,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,low,39.93,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,ma120,73.54276645405776,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,ma20,63.17749395184749,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,ma60,71.91446294165425,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,nav,40.07,ok,國泰投信 cwapi,2026-12-10,
+2026-12-10,ndx_ret,0.0015512908808190673,ok,Yahoo Finance ^IXIC,2026-12-09,
+2026-12-10,nvda_ret,0.022793829508354735,ok,Yahoo Finance NVDA,2026-12-09,
+2026-12-10,open,40.81,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,premium,0.0007000000000000001,ok,國泰投信 cwapi,2026-12-10,
+2026-12-10,ret20,-0.1186813186813187,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,ret5,-0.0907029478458048,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,ret60,-0.2129538763493617,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,rsi14,43.42993135139576,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,rv20,0.7672358147348168,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,sox_ret,0.032944398436768996,ok,Yahoo Finance ^SOX,2026-12-09,
+2026-12-10,stock_foreign_net_lots,665.252,ok,TWSE T86,2026-12-10,
+2026-12-10,stock_institutional_net_lots,-2122.626,ok,TWSE T86,2026-12-10,
+2026-12-10,trust_net_100m,18.43,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,tsm_ret,0.011224907780228666,ok,Yahoo Finance TSM,2026-12-09,
+2026-12-10,turnover_100m,3.7967,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,twd_change,-0.00012439933923702462,ok,Yahoo Finance TWD=X,2026-12-09,
+2026-12-10,us10y,4.936999797821045,ok,Yahoo Finance ^TNX,2026-12-09,
+2026-12-10,usdtwd,32.96070098876953,ok,Yahoo Finance TWD=X,2026-12-09,
+2026-12-10,vix,20.729999542236328,ok,Yahoo Finance ^VIX,2026-12-09,
+2026-12-10,volume_lots,9378,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,volume_ratio,0.4825374156832568,ok,TWSE STOCK_DAY,2026-12-10,
+2026-12-10,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3017 無 2026-12-10 收盤；3037 無 2026-12-10 收盤；2303 無 2026-12-10 收盤
+2026-12-11,avg_vol20,19756.0522,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,breadth_count,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3017 無 2026-12-11 收盤；3037 無 2026-12-11 收盤；2303 無 2026-12-11 收盤
+2026-12-11,close,37.53,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,close_adj,57.789645080621895,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,close_adj_gt_ma120,False,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,close_adj_gt_ma20,False,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,day_direction,down,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,dealer_net_100m,-108.5,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,drawdown20,-0.16227678571428594,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,drawdown60,-0.31137614678899084,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,foreign_net_100m,-501.88,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,high,38.41,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,institutional_net,-707.54,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,institutional_net_100m,-707.54,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,low,37.5,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,ma120,73.38038539887177,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,ma20,62.67705071573764,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,ma20_gt_ma60,False,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,ma60,71.58160403025198,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,nav,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-12-11,ndx_ret,-0.030296699365956692,ok,Yahoo Finance ^IXIC,2026-12-10,
+2026-12-11,nvda_ret,-0.054585207269993496,ok,Yahoo Finance NVDA,2026-12-10,
+2026-12-11,open,38.41,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,premium,,missing,國泰投信 cwapi,,當日正式 NAV 尚未發布；不以前一日 NAV 代算折溢價
+2026-12-11,ret20,-0.14762661821485368,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,ret5,-0.12025316455696189,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,ret60,-0.2568316831683165,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,ret60_positive,False,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,rsi14,37.897790648650535,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,rv20,0.7900870355227476,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,sox_ret,-0.046942229921536516,ok,Yahoo Finance ^SOX,2026-12-10,
+2026-12-11,stock_foreign_net_lots,-3884.952,ok,TWSE T86,2026-12-11,
+2026-12-11,stock_institutional_net_lots,-9503.306,ok,TWSE T86,2026-12-11,
+2026-12-11,trust_net_100m,-97.16,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,tsm_ret,-0.05028844354180895,ok,Yahoo Finance TSM,2026-12-10,
+2026-12-11,turnover_100m,8.9619,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,twd_change,0.001161976517426666,ok,Yahoo Finance TWD=X,2026-12-10,
+2026-12-11,us10y,4.928999900817871,ok,Yahoo Finance ^TNX,2026-12-10,
+2026-12-11,usdtwd,32.999000549316406,ok,Yahoo Finance TWD=X,2026-12-10,
+2026-12-11,vix,26.229999542236328,ok,Yahoo Finance ^VIX,2026-12-10,
+2026-12-11,volume_lots,23723,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,volume_ratio,1.2007804372980955,ok,TWSE STOCK_DAY,2026-12-11,
+2026-12-11,wcr,,missing,國泰投信權重 + TWSE 個股收盤,,僅 0/10 檔取得報酬：3017 無 2026-12-11 收盤；3037 無 2026-12-11 收盤；2303 無 2026-12-11 收盤
+2026-12-12,close,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,close_adj_gt_ma120,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,close_adj_gt_ma20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,day_direction,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,drawdown20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,institutional_net,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,ma20_gt_ma60,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,ndx_ret,0.010869006599213193,ok,Yahoo Finance ^IXIC,2026-12-11,
+2026-12-12,nvda_ret,0.01560881651060031,ok,Yahoo Finance NVDA,2026-12-11,
+2026-12-12,ret60_positive,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,rsi14,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,rv20,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,sox_ret,0.04239815350361398,ok,Yahoo Finance ^SOX,2026-12-11,
+2026-12-12,stock_foreign_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-12-12,stock_institutional_net_lots,,missing,TWSE T86,,00881 當日無法人交易紀錄
+2026-12-12,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,tsm_ret,0.020693243856768184,ok,Yahoo Finance TSM,2026-12-11,
+2026-12-12,turnover_100m,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,twd_change,0.001161976517426666,stale,Yahoo Finance TWD=X,2026-12-10,美股資料為 2026-12-10，較預期的 2026-12-11 舊 1 天（休市或缺值）
+2026-12-12,us10y,4.928999900817871,stale,Yahoo Finance ^TNX,2026-12-10,美股資料為 2026-12-10，較預期的 2026-12-11 舊 1 天（休市或缺值）
+2026-12-12,usdtwd,32.999000549316406,stale,Yahoo Finance TWD=X,2026-12-10,美股資料為 2026-12-10，較預期的 2026-12-11 舊 1 天（休市或缺值）
+2026-12-12,vix,23.25,ok,Yahoo Finance ^VIX,2026-12-11,
+2026-12-12,volume_lots,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）
+2026-12-12,volume_ratio,,missing,TWSE STOCK_DAY,,TWSE 尚未發布該日資料（休市或收盤資料未更新）

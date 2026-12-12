@@ -195,3 +195,63 @@ def test_recovered_days_looks_backward() -> None:
     assert washout.recovered_days(rows) == 3
     rows[-1]["close"] = 47000.0
     assert washout.recovered_days(rows) == 0
+
+
+# ------------------------------------------------ 非交易日不可進入序列
+
+def _snap(day: str, close: float | None, net: float | None = 100.0) -> dict:
+    def fld(v):
+        return ({"value": v, "status": "ok"} if v is not None
+                else {"value": None, "status": "missing"})
+    return {"trade_date": day, "fields": {
+        "taiex": fld(close), "institutional_net_100m": fld(net),
+        "market_foreign_net_100m": fld(net), "trust_net_100m": fld(net),
+        "dealer_net_100m": fld(net)}}
+
+
+def test_non_trading_days_are_dropped_from_the_series():
+    """非交易日也會有快照：W3 窗的 cron 是 UTC 週日到週四，
+    台北週六清晨照樣跑一次，於是每個週六都留下一列全空資料。"""
+    rows = washout.rows_from_snapshots([
+        _snap("2026-12-04", 40963.46), _snap("2026-12-05", None, None),
+        _snap("2026-12-07", 38886.28)])
+    assert [r["date"] for r in rows] == ["2026-12-04", "2026-12-07"]
+
+
+def test_empty_saturday_no_longer_poisons_the_three_day_sum():
+    """這是這個剔除存在的全部理由。
+
+    `cumulative` 只要視窗內有一天缺值就回 None，週六那列全空會讓
+    **每個週一、週二的 W1（20 分）都掉**，2026-12-07 更因為覆蓋率掉到 59
+    而整天不出分。實測 20 個交易日受害。
+    """
+    rows = washout.rows_from_snapshots([
+        _snap("2026-12-02", 1.0, 10.0), _snap("2026-12-03", 1.0, 20.0),
+        _snap("2026-12-04", 1.0, -387.34), _snap("2026-12-05", None, None),
+        _snap("2026-12-07", 1.0, -206.77)])
+    assert washout.cumulative(rows, "institutional_net_100m", 3) == pytest.approx(-574.11)
+    assert washout.buying_count(rows, 3) == 0
+
+
+def test_a_real_gap_on_a_trading_day_still_blocks_the_sum():
+    """剔除的是「沒開盤」，不是「抓不到」。有收盤卻缺法人資料仍要回 None —— 
+    那是真的不知道，不可以跳過去拿更早一天來湊。"""
+    rows = washout.rows_from_snapshots([
+        _snap("2026-12-03", 1.0, 20.0), _snap("2026-12-04", 1.0, None),
+        _snap("2026-12-07", 1.0, -206.77)])
+    assert len(rows) == 3
+    assert washout.cumulative(rows, "institutional_net_100m", 3) is None
+
+
+def test_a_non_trading_day_derives_nothing():
+    """剔除空列是為了不讓它毒化鄰近日子，**不是要讓它借用鄰居的資料**。
+
+    空列被濾掉之後，序列最後一筆會是「上一個交易日」。若照樣推導下去，
+    週六就會拿週五的收盤位置與三日累計算出一個分數並發布出去 ——
+    修正 W1 缺值時差點就這樣把一個假分數放上網頁。
+    """
+    rows = washout.rows_from_snapshots([
+        _snap("2026-12-10", 1.0, 10.0), _snap("2026-12-11", 1.0, 20.0),
+        _snap("2026-12-12", None, None)])          # 週六
+    assert washout.rubric_inputs(rows, date(2026, 12, 12)) == {}
+    assert washout.rubric_inputs(rows, date(2026, 12, 11))["institutions_buying"] == 3

@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-11-21",
  "first_collected_at": "2026-11-21T00:12:16",
- "updated_at": "2026-11-28T16:48:45",
+ "updated_at": "2026-12-12T15:45:47",
  "windows": [
   "w1",
   "w2",
@@ -279,9 +279,9 @@
   "washout": {
    "rubric_version": "washout-0.2",
    "eos": null,
-   "raw_eos": 0.0,
+   "raw_eos": null,
    "earned": 0.0,
-   "available": 8.0,
+   "available": 0.0,
    "coverage_status": "insufficient",
    "published": false,
    "rating": null,
@@ -296,6 +296,7 @@
     "W5a",
     "W5b",
     "W6a",
+    "W7a",
     "W7b"
    ],
    "dimensions": {
@@ -452,19 +453,19 @@
     "W7": {
      "key": "W7",
      "name": "近一至三日重新站回",
-     "earned": 0.0,
-     "available": 8.0,
+     "earned": null,
+     "available": 0.0,
      "max": 10.0,
      "complete": false,
      "items": [
       {
        "id": "W7a",
        "name": "站上前三個交易日收盤的日數",
-       "earned": 0.0,
-       "available": 8.0,
+       "earned": null,
+       "available": 0.0,
        "max": 8.0,
-       "scored": true,
-       "detail": "0 -> 0"
+       "scored": false,
+       "detail": "缺值"
       },
       {
        "id": "W7b",
@@ -479,22 +480,17 @@
     }
    },
    "summary": {
-    "headline": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方",
+    "headline": "當日可計分項目僅 0/100，依規則不計算 EOS；已取得的項目仍列於下方",
     "drivers": [],
     "drags": [],
     "evidence": [],
     "quality": [
-     "11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
+     "12 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 0 標準化"
     ],
     "watch": [],
-    "text": "當日可計分項目僅 8/100，依規則不計算 EOS；已取得的項目仍列於下方　11 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 8 標準化"
+    "text": "當日可計分項目僅 0/100，依規則不計算 EOS；已取得的項目仍列於下方　12 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 0 標準化"
    },
-   "inputs": {
-    "taiex_ma5": 39157.456,
-    "taiex_ma10": 41118.504,
-    "taiex_ma20": 42719.5695,
-    "recovered_days_3": 0
-   }
+   "inputs": {}
   }
  },
  "fields": {

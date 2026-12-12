@@ -2830,8 +2830,8 @@
 2026-10-23,resistance_date,2026-10-06,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
 2026-10-23,resistance_high,49968.92,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
 2026-10-23,resistance_high_date,2026-10-06,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
-2026-10-23,sox_latest_session_ret,-0.06723549832778697,stale,Yahoo Finance ^SOX,2026-10-22,最新已收完的美股時段，對應明日展望燈號
-2026-10-23,sox_prev_session_ret,-0.06723549832778697,ok,Yahoo Finance ^SOX,2026-10-22,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-10-23,sox_latest_session_ret,0.004424112802455582,ok,Yahoo Finance ^SOX,2026-10-23,最新已收完的美股時段，對應明日展望燈號
+2026-10-23,sox_prev_session_ret,-0.06723524369545197,ok,Yahoo Finance ^SOX,2026-10-22,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
 2026-10-23,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
 2026-10-23,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
 2026-10-23,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
@@ -2843,10 +2843,2234 @@
 2026-10-23,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
 2026-10-23,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
 2026-10-23,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
-2026-10-23,us10y,5.145999908447266,stale,Yahoo Finance ^TNX,2026-10-21,美股資料為 2026-10-21，較預期的 2026-10-22 舊 1 天（休市或缺值）
-2026-10-23,us10y_latest,5.145999908447266,stale,Yahoo Finance ^TNX,2026-10-21,最新已收完的美股時段
+2026-10-23,us10y,4.953000068664551,ok,Yahoo Finance ^TNX,2026-10-22,
+2026-10-23,us10y_latest,4.98799991607666,ok,Yahoo Finance ^TNX,2026-10-23,最新已收完的美股時段
 2026-10-23,wave_cumulative_100m,-816.57,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
 2026-10-23,wave_days,1,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
 2026-10-23,wave_direction,sell,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
 2026-10-23,wave_start,2026-10-22,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
 2026-10-23,window_days,55,ok,marketflow,2026-10-23,由最近 55 個交易日的序列推導
+2026-10-26,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-26,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-26,avg_buy_wave_cumulative_100m,1186.7925,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,avg_buy_wave_days,3.25,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,avg_sell_wave_cumulative_100m,-2005.0985714285712,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,avg_sell_wave_days,3.4285714285714284,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,completed_buy_waves,8,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,completed_sell_waves,7,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-26,foreign_futures_oi_change_5d,10285.0,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,gap_to_resistance_pct,0.08530338870882155,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,latest_close,46041.43,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-26,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-26,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-10-26,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-10-26,margin_change_2d_100m,-42.19937000000027,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-10-26,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-10-26,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-26,max_buy_wave_cumulative_100m,2515.84,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,max_buy_wave_days,6,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,resistance_close,49822.55,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,resistance_date,2026-10-06,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,resistance_high,49968.92,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,resistance_high_date,2026-10-06,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,sox_latest_session_ret,0.028202689812538706,ok,Yahoo Finance ^SOX,2026-10-26,最新已收完的美股時段，對應明日展望燈號
+2026-10-26,sox_prev_session_ret,0.004424112802455582,stale,Yahoo Finance ^SOX,2026-10-23,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-10-26,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-10-26,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-26,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-26,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-26,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-10-26,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-10-26,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-10-26,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-26,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-10-26,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-10-26,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-26,us10y,4.98799991607666,stale,Yahoo Finance ^TNX,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-25 舊 2 天（休市或缺值）
+2026-10-26,us10y_latest,4.986000061035156,ok,Yahoo Finance ^TNX,2026-10-26,最新已收完的美股時段
+2026-10-26,wave_cumulative_100m,-816.57,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,wave_days,1,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,wave_direction,sell,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,wave_start,2026-10-22,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-26,window_days,56,ok,marketflow,2026-10-26,由最近 56 個交易日的序列推導
+2026-10-27,advance_ratio_pct,47.01,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-27,
+2026-10-27,advancing,464.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-27,
+2026-10-27,avg_buy_wave_cumulative_100m,1186.7925,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,avg_buy_wave_days,3.25,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,avg_sell_wave_cumulative_100m,-2005.0985714285712,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,avg_sell_wave_days,3.4285714285714284,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,completed_buy_waves,8,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,completed_sell_waves,7,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,dealer_futures_net_oi,1454.0,ok,期交所 三大法人-區分各期貨契約,2026-10-27,
+2026-10-27,dealer_net_100m,-123.99,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,declining,523.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-27,
+2026-10-27,foreign_futures_long_oi,9755.0,ok,期交所 三大法人-區分各期貨契約,2026-10-27,
+2026-10-27,foreign_futures_net_oi,-86043.0,ok,期交所 三大法人-區分各期貨契約,2026-10-27,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-10-27,foreign_futures_oi_change_5d,3705.0,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,foreign_futures_short_oi,95798.0,ok,期交所 三大法人-區分各期貨契約,2026-10-27,
+2026-10-27,foreign_net_100m,-80.39,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,gap_to_resistance_pct,0.08401316116307114,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,institutional_net_100m,31.67,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,latest_close,46096.23,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,limit_down,2.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-27,
+2026-10-27,limit_up,9.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-27,
+2026-10-27,margin_balance_100m,6233.8686,ok,TWSE MI_MARGN,2026-10-27,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-10-27,margin_change_100m,-104.93314,ok,TWSE MI_MARGN,2026-10-27,
+2026-10-27,margin_change_2d_100m,-42.19937000000027,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,margin_prev_100m,6338.80174,ok,TWSE MI_MARGN,2026-10-27,
+2026-10-27,market_foreign_net_100m,-80.39,ok,TWSE BFI82U,2026-10-27,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-10-27,market_turnover_100m,10316.83538938,ok,TWSE FMTQIK,2026-10-27,
+2026-10-27,max_buy_wave_cumulative_100m,2515.84,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,max_buy_wave_days,6,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,resistance_close,49822.55,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,resistance_date,2026-10-06,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,resistance_high,49968.92,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,resistance_high_date,2026-10-06,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,sox_latest_session_ret,0.028202689812538706,stale,Yahoo Finance ^SOX,2026-10-26,最新已收完的美股時段，對應明日展望燈號
+2026-10-27,sox_prev_session_ret,0.028202689812538706,ok,Yahoo Finance ^SOX,2026-10-26,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-10-27,stock_flow_count,1343,ok,TWSE T86,2026-10-27,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-10-27,taiex,46096.23,ok,TWSE FMTQIK,2026-10-27,
+2026-10-27,taiex_change,54.8,ok,TWSE FMTQIK,2026-10-27,
+2026-10-27,taiex_change_pct,0.0011902323624613743,ok,TWSE FMTQIK,2026-10-27,
+2026-10-27,taiex_high,46585.45,ok,TWSE MI_5MINS_HIST,2026-10-27,
+2026-10-27,taiex_low,45676.67,ok,TWSE MI_5MINS_HIST,2026-10-27,
+2026-10-27,taiex_open,46211.2,ok,TWSE MI_5MINS_HIST,2026-10-27,
+2026-10-27,trust_futures_net_oi,85052.0,ok,期交所 三大法人-區分各期貨契約,2026-10-27,
+2026-10-27,trust_net_100m,236.05,ok,TWSE BFI82U,2026-10-27,
+2026-10-27,txo_pc_oi_pct,61.96,ok,TAIFEX 選擇權買賣權比,2026-10-27,
+2026-10-27,txo_pc_volume_pct,89.89,ok,TAIFEX 選擇權買賣權比,2026-10-27,
+2026-10-27,unchanged,89.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-27,
+2026-10-27,us10y,4.98799991607666,stale,Yahoo Finance ^TNX,2026-10-23,美股資料為 2026-10-23，較預期的 2026-10-26 舊 3 天（休市或缺值）
+2026-10-27,us10y_latest,4.98799991607666,stale,Yahoo Finance ^TNX,2026-10-23,最新已收完的美股時段
+2026-10-27,wave_cumulative_100m,-896.96,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,wave_days,2,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,wave_direction,sell,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,wave_start,2026-10-22,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-27,window_days,57,ok,marketflow,2026-10-27,由最近 57 個交易日的序列推導
+2026-10-28,advance_ratio_pct,71.83,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-28,
+2026-10-28,advancing,714.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-28,
+2026-10-28,avg_buy_wave_cumulative_100m,1186.7925,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,avg_buy_wave_days,3.25,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,avg_sell_wave_days,3.25,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,completed_buy_waves,8,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,completed_sell_waves,8,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,dealer_futures_net_oi,483.0,ok,期交所 三大法人-區分各期貨契約,2026-10-28,
+2026-10-28,dealer_net_100m,21.65,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,declining,280.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-28,
+2026-10-28,foreign_futures_long_oi,10510.0,ok,期交所 三大法人-區分各期貨契約,2026-10-28,
+2026-10-28,foreign_futures_net_oi,-84917.0,ok,期交所 三大法人-區分各期貨契約,2026-10-28,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-10-28,foreign_futures_oi_change_5d,1155.0,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,foreign_futures_short_oi,95427.0,ok,期交所 三大法人-區分各期貨契約,2026-10-28,
+2026-10-28,foreign_net_100m,159.57,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,gap_to_resistance_pct,0.06236427827614747,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,institutional_net_100m,324.42,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,latest_close,47035.58,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,limit_down,2.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-28,
+2026-10-28,limit_up,32.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-28,
+2026-10-28,margin_balance_100m,6322.99552,ok,TWSE MI_MARGN,2026-10-28,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-10-28,margin_change_100m,89.12719,ok,TWSE MI_MARGN,2026-10-28,
+2026-10-28,margin_change_2d_100m,,missing,marketflow,,歷史序列不足
+2026-10-28,margin_prev_100m,6233.86833,ok,TWSE MI_MARGN,2026-10-28,
+2026-10-28,market_foreign_net_100m,159.57,ok,TWSE BFI82U,2026-10-28,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-10-28,market_turnover_100m,7503.40536882,ok,TWSE FMTQIK,2026-10-28,
+2026-10-28,max_buy_wave_cumulative_100m,2515.84,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,max_buy_wave_days,6,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,resistance_close,49822.55,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,resistance_date,2026-10-06,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,resistance_high,49968.92,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,resistance_high_date,2026-10-06,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,sox_latest_session_ret,0.01754844328325711,ok,Yahoo Finance ^SOX,2026-10-28,最新已收完的美股時段，對應明日展望燈號
+2026-10-28,sox_prev_session_ret,0.03600228838819208,ok,Yahoo Finance ^SOX,2026-10-27,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-10-28,stock_flow_count,1339,ok,TWSE T86,2026-10-28,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-10-28,taiex,47035.58,ok,TWSE FMTQIK,2026-10-28,
+2026-10-28,taiex_change,939.35,ok,TWSE FMTQIK,2026-10-28,
+2026-10-28,taiex_change_pct,0.020378022237393382,ok,TWSE FMTQIK,2026-10-28,
+2026-10-28,taiex_high,47060.46,ok,TWSE MI_5MINS_HIST,2026-10-28,
+2026-10-28,taiex_low,46402.79,ok,TWSE MI_5MINS_HIST,2026-10-28,
+2026-10-28,taiex_open,46402.79,ok,TWSE MI_5MINS_HIST,2026-10-28,
+2026-10-28,trust_futures_net_oi,87179.0,ok,期交所 三大法人-區分各期貨契約,2026-10-28,
+2026-10-28,trust_net_100m,143.2,ok,TWSE BFI82U,2026-10-28,
+2026-10-28,txo_pc_oi_pct,69.38,ok,TAIFEX 選擇權買賣權比,2026-10-28,
+2026-10-28,txo_pc_volume_pct,92.29,ok,TAIFEX 選擇權買賣權比,2026-10-28,
+2026-10-28,unchanged,87.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-28,
+2026-10-28,us10y,4.993000030517578,ok,Yahoo Finance ^TNX,2026-10-27,
+2026-10-28,us10y_latest,5.045000076293945,ok,Yahoo Finance ^TNX,2026-10-28,最新已收完的美股時段
+2026-10-28,wave_cumulative_100m,159.57,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,wave_days,1,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,wave_direction,buy,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,wave_start,2026-10-28,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-28,window_days,58,ok,marketflow,2026-10-28,由最近 58 個交易日的序列推導
+2026-10-29,advance_ratio_pct,23.94,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-29,
+2026-10-29,advancing,232.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-29,
+2026-10-29,avg_buy_wave_cumulative_100m,1072.6566666666668,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,avg_buy_wave_days,3.0,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,avg_sell_wave_days,3.25,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,completed_buy_waves,9,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,completed_sell_waves,8,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,dealer_futures_net_oi,1511.0,ok,期交所 三大法人-區分各期貨契約,2026-10-29,
+2026-10-29,dealer_net_100m,-215.0,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,declining,737.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-29,
+2026-10-29,foreign_futures_long_oi,8362.0,ok,期交所 三大法人-區分各期貨契約,2026-10-29,
+2026-10-29,foreign_futures_net_oi,-89522.0,ok,期交所 三大法人-區分各期貨契約,2026-10-29,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-10-29,foreign_futures_oi_change_5d,-2225.0,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,foreign_futures_short_oi,97884.0,ok,期交所 三大法人-區分各期貨契約,2026-10-29,
+2026-10-29,foreign_net_100m,-688.15,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,gap_to_resistance_pct,0.07765192319844162,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,institutional_net_100m,-832.71,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,latest_close,46368.33,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,limit_down,3.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-29,
+2026-10-29,limit_up,7.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-29,
+2026-10-29,margin_balance_100m,6339.10848,ok,TWSE MI_MARGN,2026-10-29,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-10-29,margin_change_100m,16.11296,ok,TWSE MI_MARGN,2026-10-29,
+2026-10-29,margin_change_2d_100m,105.23988000000008,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,margin_prev_100m,6322.99552,ok,TWSE MI_MARGN,2026-10-29,
+2026-10-29,market_foreign_net_100m,-688.15,ok,TWSE BFI82U,2026-10-29,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-10-29,market_turnover_100m,8238.12748529,ok,TWSE FMTQIK,2026-10-29,
+2026-10-29,max_buy_wave_cumulative_100m,2515.84,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,max_buy_wave_days,6,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,resistance_close,49822.55,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,resistance_date,2026-10-06,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,resistance_high,49968.92,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,resistance_high_date,2026-10-06,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,sox_latest_session_ret,0.01754844328325711,stale,Yahoo Finance ^SOX,2026-10-28,最新已收完的美股時段，對應明日展望燈號
+2026-10-29,sox_prev_session_ret,0.01754844328325711,ok,Yahoo Finance ^SOX,2026-10-28,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-10-29,stock_flow_count,1319,ok,TWSE T86,2026-10-29,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-10-29,taiex,46368.33,ok,TWSE FMTQIK,2026-10-29,
+2026-10-29,taiex_change,-667.25,ok,TWSE FMTQIK,2026-10-29,
+2026-10-29,taiex_change_pct,-0.014186069354305825,ok,TWSE FMTQIK,2026-10-29,
+2026-10-29,taiex_high,47015.45,ok,TWSE MI_5MINS_HIST,2026-10-29,
+2026-10-29,taiex_low,46055.07,ok,TWSE MI_5MINS_HIST,2026-10-29,
+2026-10-29,taiex_open,47014.87,ok,TWSE MI_5MINS_HIST,2026-10-29,
+2026-10-29,trust_futures_net_oi,87218.0,ok,期交所 三大法人-區分各期貨契約,2026-10-29,
+2026-10-29,trust_net_100m,70.44,ok,TWSE BFI82U,2026-10-29,
+2026-10-29,txo_pc_oi_pct,64.46,ok,TAIFEX 選擇權買賣權比,2026-10-29,
+2026-10-29,txo_pc_volume_pct,80.96,ok,TAIFEX 選擇權買賣權比,2026-10-29,
+2026-10-29,unchanged,108.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-29,
+2026-10-29,us10y,5.045000076293945,ok,Yahoo Finance ^TNX,2026-10-28,
+2026-10-29,us10y_latest,5.045000076293945,stale,Yahoo Finance ^TNX,2026-10-28,最新已收完的美股時段
+2026-10-29,wave_cumulative_100m,-688.15,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,wave_days,1,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,wave_direction,sell,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,wave_start,2026-10-29,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-29,window_days,59,ok,marketflow,2026-10-29,由最近 59 個交易日的序列推導
+2026-10-30,advance_ratio_pct,8.91,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-30,
+2026-10-30,advancing,92.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-30,
+2026-10-30,avg_buy_wave_cumulative_100m,1072.6566666666668,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,avg_buy_wave_days,3.0,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,avg_sell_wave_days,3.25,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,completed_buy_waves,9,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,completed_sell_waves,8,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,dealer_futures_net_oi,1736.0,ok,期交所 三大法人-區分各期貨契約,2026-10-30,
+2026-10-30,dealer_net_100m,-513.69,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,declining,941.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-30,
+2026-10-30,foreign_futures_long_oi,6528.0,ok,期交所 三大法人-區分各期貨契約,2026-10-30,
+2026-10-30,foreign_futures_net_oi,-92241.0,ok,期交所 三大法人-區分各期貨契約,2026-10-30,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-10-30,foreign_futures_oi_change_5d,-2225.0,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,foreign_futures_short_oi,98769.0,ok,期交所 三大法人-區分各期貨契約,2026-10-30,
+2026-10-30,foreign_net_100m,-1124.67,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,gap_to_resistance_pct,0.10521781577963105,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,institutional_net_100m,-1402.18,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,latest_close,45211.83,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,limit_down,11.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-30,
+2026-10-30,limit_up,4.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-30,
+2026-10-30,margin_balance_100m,6234.67886,ok,TWSE MI_MARGN,2026-10-30,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-10-30,margin_change_100m,-104.42962,ok,TWSE MI_MARGN,2026-10-30,
+2026-10-30,margin_change_2d_100m,-88.31666000000041,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,margin_prev_100m,6339.10848,ok,TWSE MI_MARGN,2026-10-30,
+2026-10-30,market_foreign_net_100m,-1124.67,ok,TWSE BFI82U,2026-10-30,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-10-30,market_turnover_100m,9396.0526766,ok,TWSE FMTQIK,2026-10-30,
+2026-10-30,max_buy_wave_cumulative_100m,2515.84,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,max_buy_wave_days,6,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,resistance_close,49822.55,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,resistance_date,2026-10-06,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,resistance_high,49968.92,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,resistance_high_date,2026-10-06,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,sox_latest_session_ret,-0.01419032905576001,stale,Yahoo Finance ^SOX,2026-10-29,最新已收完的美股時段，對應明日展望燈號
+2026-10-30,sox_prev_session_ret,-0.01419032905576001,ok,Yahoo Finance ^SOX,2026-10-29,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-10-30,stock_flow_count,1319,ok,TWSE T86,2026-10-30,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-10-30,taiex,45211.83,ok,TWSE FMTQIK,2026-10-30,
+2026-10-30,taiex_change,-1156.5,ok,TWSE FMTQIK,2026-10-30,
+2026-10-30,taiex_change_pct,-0.024941592677588345,ok,TWSE FMTQIK,2026-10-30,
+2026-10-30,taiex_high,46139.79,ok,TWSE MI_5MINS_HIST,2026-10-30,
+2026-10-30,taiex_low,44726.26,ok,TWSE MI_5MINS_HIST,2026-10-30,
+2026-10-30,taiex_open,46139.79,ok,TWSE MI_5MINS_HIST,2026-10-30,
+2026-10-30,trust_futures_net_oi,89211.0,ok,期交所 三大法人-區分各期貨契約,2026-10-30,
+2026-10-30,trust_net_100m,236.19,ok,TWSE BFI82U,2026-10-30,
+2026-10-30,txo_pc_oi_pct,62.59,ok,TAIFEX 選擇權買賣權比,2026-10-30,
+2026-10-30,txo_pc_volume_pct,90.91,ok,TAIFEX 選擇權買賣權比,2026-10-30,
+2026-10-30,unchanged,45.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-10-30,
+2026-10-30,us10y,4.988999843597412,ok,Yahoo Finance ^TNX,2026-10-29,
+2026-10-30,us10y_latest,4.988999843597412,stale,Yahoo Finance ^TNX,2026-10-29,最新已收完的美股時段
+2026-10-30,wave_cumulative_100m,-1812.82,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,wave_days,2,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,wave_direction,sell,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,wave_start,2026-10-29,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-30,window_days,60,ok,marketflow,2026-10-30,由最近 60 個交易日的序列推導
+2026-10-31,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-31,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-31,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,avg_buy_wave_days,2.625,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,avg_sell_wave_days,3.25,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,completed_buy_waves,8,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,completed_sell_waves,8,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-31,foreign_futures_oi_change_5d,,missing,marketflow,,歷史序列不足
+2026-10-31,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,gap_to_resistance_pct,0.10521781577963105,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,latest_close,45211.83,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-31,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-31,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-10-31,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-10-31,margin_change_2d_100m,-88.31666000000041,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-10-31,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-10-31,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-31,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,max_buy_wave_days,5,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,resistance_close,49822.55,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,resistance_date,2026-10-06,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,resistance_high,49968.92,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,resistance_high_date,2026-10-06,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,sox_latest_session_ret,-0.07200781168593828,stale,Yahoo Finance ^SOX,2026-10-30,最新已收完的美股時段，對應明日展望燈號
+2026-10-31,sox_prev_session_ret,-0.07200781168593828,ok,Yahoo Finance ^SOX,2026-10-30,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-10-31,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-10-31,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-31,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-31,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-10-31,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-10-31,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-10-31,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-10-31,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-10-31,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-10-31,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-10-31,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-10-31,us10y,4.928999900817871,ok,Yahoo Finance ^TNX,2026-10-30,
+2026-10-31,us10y_latest,4.928999900817871,stale,Yahoo Finance ^TNX,2026-10-30,最新已收完的美股時段
+2026-10-31,wave_cumulative_100m,-1812.82,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,wave_days,2,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,wave_direction,sell,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,wave_start,2026-10-29,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-10-31,window_days,60,ok,marketflow,2026-10-31,由最近 60 個交易日的序列推導
+2026-11-02,advance_ratio_pct,53.68,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-02,
+2026-11-02,advancing,518.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-02,
+2026-11-02,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,avg_buy_wave_days,2.625,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,avg_sell_wave_days,3.25,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,completed_buy_waves,8,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,completed_sell_waves,8,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,dealer_futures_net_oi,1307.0,ok,期交所 三大法人-區分各期貨契約,2026-11-02,
+2026-11-02,dealer_net_100m,-152.88,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,declining,447.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-02,
+2026-11-02,foreign_futures_long_oi,8952.0,ok,期交所 三大法人-區分各期貨契約,2026-11-02,
+2026-11-02,foreign_futures_net_oi,-89379.0,ok,期交所 三大法人-區分各期貨契約,2026-11-02,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-02,foreign_futures_oi_change_5d,-3336.0,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,foreign_futures_short_oi,98331.0,ok,期交所 三大法人-區分各期貨契約,2026-11-02,
+2026-11-02,foreign_net_100m,-735.21,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,gap_to_resistance_pct,0.11239457401512994,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,institutional_net_100m,-549.93,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,latest_close,44920.14,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,limit_down,5.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-02,
+2026-11-02,limit_up,10.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-02,
+2026-11-02,margin_balance_100m,6226.99365,ok,TWSE MI_MARGN,2026-11-02,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-02,margin_change_100m,-7.68521,ok,TWSE MI_MARGN,2026-11-02,
+2026-11-02,margin_change_2d_100m,-7.685209999999643,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,margin_prev_100m,6234.67886,ok,TWSE MI_MARGN,2026-11-02,
+2026-11-02,market_foreign_net_100m,-735.21,ok,TWSE BFI82U,2026-11-02,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-02,market_turnover_100m,7996.87507911,ok,TWSE FMTQIK,2026-11-02,
+2026-11-02,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,max_buy_wave_days,5,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,resistance_close,49822.55,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,resistance_date,2026-10-06,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,resistance_high,49968.92,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,resistance_high_date,2026-10-06,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,sox_latest_session_ret,-0.03372406005811979,ok,Yahoo Finance ^SOX,2026-11-02,最新已收完的美股時段，對應明日展望燈號
+2026-11-02,sox_prev_session_ret,-0.07200781168593828,stale,Yahoo Finance ^SOX,2026-10-30,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-02,stock_flow_count,1329,ok,TWSE T86,2026-11-02,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-02,taiex,44920.14,ok,TWSE FMTQIK,2026-11-02,
+2026-11-02,taiex_change,-291.69,ok,TWSE FMTQIK,2026-11-02,
+2026-11-02,taiex_change_pct,-0.006451630026919945,ok,TWSE FMTQIK,2026-11-02,
+2026-11-02,taiex_high,45156.17,ok,TWSE MI_5MINS_HIST,2026-11-02,
+2026-11-02,taiex_low,44399.1,ok,TWSE MI_5MINS_HIST,2026-11-02,
+2026-11-02,taiex_open,45034.53,ok,TWSE MI_5MINS_HIST,2026-11-02,
+2026-11-02,trust_futures_net_oi,89139.0,ok,期交所 三大法人-區分各期貨契約,2026-11-02,
+2026-11-02,trust_net_100m,338.16,ok,TWSE BFI82U,2026-11-02,
+2026-11-02,txo_pc_oi_pct,61.58,ok,TAIFEX 選擇權買賣權比,2026-11-02,
+2026-11-02,txo_pc_volume_pct,93.75,ok,TAIFEX 選擇權買賣權比,2026-11-02,
+2026-11-02,unchanged,116.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-02,
+2026-11-02,us10y,4.928999900817871,stale,Yahoo Finance ^TNX,2026-10-30,美股資料為 2026-10-30，較預期的 2026-11-01 舊 2 天（休市或缺值）
+2026-11-02,us10y_latest,4.894000053405762,ok,Yahoo Finance ^TNX,2026-11-02,最新已收完的美股時段
+2026-11-02,wave_cumulative_100m,-2548.03,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,wave_days,3,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,wave_direction,sell,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,wave_start,2026-10-29,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-02,window_days,60,ok,marketflow,2026-11-02,由最近 60 個交易日的序列推導
+2026-11-03,advance_ratio_pct,5.48,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-03,
+2026-11-03,advancing,58.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-03,
+2026-11-03,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,avg_buy_wave_days,2.625,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,avg_sell_wave_days,3.25,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,completed_buy_waves,8,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,completed_sell_waves,8,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,dealer_futures_net_oi,3976.0,ok,期交所 三大法人-區分各期貨契約,2026-11-03,
+2026-11-03,dealer_net_100m,-590.54,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,declining,1000.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-03,
+2026-11-03,foreign_futures_long_oi,10506.0,ok,期交所 三大法人-區分各期貨契約,2026-11-03,
+2026-11-03,foreign_futures_net_oi,-91812.0,ok,期交所 三大法人-區分各期貨契約,2026-11-03,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-03,foreign_futures_oi_change_5d,-6895.0,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,foreign_futures_short_oi,102318.0,ok,期交所 三大法人-區分各期貨契約,2026-11-03,
+2026-11-03,foreign_net_100m,-1073.07,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,gap_to_resistance_pct,0.15381570968935196,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,institutional_net_100m,-1479.01,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,latest_close,43307.54,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,limit_down,33.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-03,
+2026-11-03,limit_up,2.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-03,
+2026-11-03,margin_balance_100m,5997.74466,ok,TWSE MI_MARGN,2026-11-03,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-03,margin_change_100m,-229.24899,ok,TWSE MI_MARGN,2026-11-03,
+2026-11-03,margin_change_2d_100m,-88.31666000000041,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,margin_prev_100m,6226.99365,ok,TWSE MI_MARGN,2026-11-03,
+2026-11-03,market_foreign_net_100m,-1073.07,ok,TWSE BFI82U,2026-11-03,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-03,market_turnover_100m,10020.3566099,ok,TWSE FMTQIK,2026-11-03,
+2026-11-03,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,max_buy_wave_days,5,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,resistance_close,49822.55,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,resistance_date,2026-10-06,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,resistance_high,49968.92,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,resistance_high_date,2026-10-06,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,sox_latest_session_ret,-0.03372406005811979,stale,Yahoo Finance ^SOX,2026-11-02,最新已收完的美股時段，對應明日展望燈號
+2026-11-03,sox_prev_session_ret,-0.03372406005811979,ok,Yahoo Finance ^SOX,2026-11-02,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-03,stock_flow_count,1339,ok,TWSE T86,2026-11-03,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-03,taiex,43307.54,ok,TWSE FMTQIK,2026-11-03,
+2026-11-03,taiex_change,-1612.6,ok,TWSE FMTQIK,2026-11-03,
+2026-11-03,taiex_change_pct,-0.035899264784125785,ok,TWSE FMTQIK,2026-11-03,
+2026-11-03,taiex_high,44614.64,ok,TWSE MI_5MINS_HIST,2026-11-03,
+2026-11-03,taiex_low,43191.58,ok,TWSE MI_5MINS_HIST,2026-11-03,
+2026-11-03,taiex_open,44481.59,ok,TWSE MI_5MINS_HIST,2026-11-03,
+2026-11-03,trust_futures_net_oi,86998.0,ok,期交所 三大法人-區分各期貨契約,2026-11-03,
+2026-11-03,trust_net_100m,184.6,ok,TWSE BFI82U,2026-11-03,
+2026-11-03,txo_pc_oi_pct,47.77,ok,TAIFEX 選擇權買賣權比,2026-11-03,
+2026-11-03,txo_pc_volume_pct,79.99,ok,TAIFEX 選擇權買賣權比,2026-11-03,
+2026-11-03,unchanged,22.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-03,
+2026-11-03,us10y,4.894000053405762,ok,Yahoo Finance ^TNX,2026-11-02,
+2026-11-03,us10y_latest,4.894000053405762,stale,Yahoo Finance ^TNX,2026-11-02,最新已收完的美股時段
+2026-11-03,wave_cumulative_100m,-3621.1,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,wave_days,4,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,wave_direction,sell,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,wave_start,2026-10-29,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-03,window_days,60,ok,marketflow,2026-11-03,由最近 60 個交易日的序列推導
+2026-11-04,advance_ratio_pct,44.6,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-04,
+2026-11-04,advancing,438.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-04,
+2026-11-04,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,avg_buy_wave_days,2.625,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,avg_sell_wave_days,3.25,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,completed_buy_waves,8,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,completed_sell_waves,8,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,dealer_futures_net_oi,2961.0,ok,期交所 三大法人-區分各期貨契約,2026-11-04,
+2026-11-04,dealer_net_100m,-375.19,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,declining,544.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-04,
+2026-11-04,foreign_futures_long_oi,11103.0,ok,期交所 三大法人-區分各期貨契約,2026-11-04,
+2026-11-04,foreign_futures_net_oi,-93647.0,ok,期交所 三大法人-區分各期貨契約,2026-11-04,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-04,foreign_futures_oi_change_5d,-4125.0,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,foreign_futures_short_oi,104750.0,ok,期交所 三大法人-區分各期貨契約,2026-11-04,
+2026-11-04,foreign_net_100m,-1499.0,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,gap_to_resistance_pct,0.1634502482135168,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,institutional_net_100m,-1601.6,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,latest_close,42948.91,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,limit_down,2.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-04,
+2026-11-04,limit_up,20.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-04,
+2026-11-04,margin_balance_100m,5969.4587,ok,TWSE MI_MARGN,2026-11-04,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-04,margin_change_100m,-28.28596,ok,TWSE MI_MARGN,2026-11-04,
+2026-11-04,margin_change_2d_100m,-257.5349500000002,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,margin_prev_100m,5997.74466,ok,TWSE MI_MARGN,2026-11-04,
+2026-11-04,market_foreign_net_100m,-1499.0,ok,TWSE BFI82U,2026-11-04,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-04,market_turnover_100m,11769.30442854,ok,TWSE FMTQIK,2026-11-04,
+2026-11-04,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,max_buy_wave_days,5,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,resistance_close,49822.55,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,resistance_date,2026-10-06,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,resistance_high,49968.92,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,resistance_high_date,2026-10-06,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,sox_latest_session_ret,0.026342139575519008,stale,Yahoo Finance ^SOX,2026-11-03,最新已收完的美股時段，對應明日展望燈號
+2026-11-04,sox_prev_session_ret,0.026342139575519008,ok,Yahoo Finance ^SOX,2026-11-03,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-04,stock_flow_count,1344,ok,TWSE T86,2026-11-04,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-04,taiex,42948.91,ok,TWSE FMTQIK,2026-11-04,
+2026-11-04,taiex_change,-358.63,ok,TWSE FMTQIK,2026-11-04,
+2026-11-04,taiex_change_pct,-0.008281006032667753,ok,TWSE FMTQIK,2026-11-04,
+2026-11-04,taiex_high,43741.54,ok,TWSE MI_5MINS_HIST,2026-11-04,
+2026-11-04,taiex_low,41855.82,ok,TWSE MI_5MINS_HIST,2026-11-04,
+2026-11-04,taiex_open,43449.45,ok,TWSE MI_5MINS_HIST,2026-11-04,
+2026-11-04,trust_futures_net_oi,89500.0,ok,期交所 三大法人-區分各期貨契約,2026-11-04,
+2026-11-04,trust_net_100m,272.58,ok,TWSE BFI82U,2026-11-04,
+2026-11-04,txo_pc_oi_pct,49.37,ok,TAIFEX 選擇權買賣權比,2026-11-04,
+2026-11-04,txo_pc_volume_pct,85.0,ok,TAIFEX 選擇權買賣權比,2026-11-04,
+2026-11-04,unchanged,99.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-04,
+2026-11-04,us10y,4.952000141143799,ok,Yahoo Finance ^TNX,2026-11-03,
+2026-11-04,us10y_latest,4.952000141143799,stale,Yahoo Finance ^TNX,2026-11-03,最新已收完的美股時段
+2026-11-04,wave_cumulative_100m,-5120.1,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,wave_days,5,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,wave_direction,sell,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,wave_start,2026-10-29,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-04,window_days,60,ok,marketflow,2026-11-04,由最近 60 個交易日的序列推導
+2026-11-05,advance_ratio_pct,16.31,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-05,
+2026-11-05,advancing,167.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-05,
+2026-11-05,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,avg_buy_wave_days,2.625,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,avg_sell_wave_days,3.25,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,completed_buy_waves,8,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,completed_sell_waves,8,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,dealer_futures_net_oi,2330.0,ok,期交所 三大法人-區分各期貨契約,2026-11-05,
+2026-11-05,dealer_net_100m,-435.27,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,declining,857.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-05,
+2026-11-05,foreign_futures_long_oi,13388.0,ok,期交所 三大法人-區分各期貨契約,2026-11-05,
+2026-11-05,foreign_futures_net_oi,-95651.0,ok,期交所 三大法人-區分各期貨契約,2026-11-05,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-05,foreign_futures_oi_change_5d,-3410.0,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,foreign_futures_short_oi,109039.0,ok,期交所 三大法人-區分各期貨契約,2026-11-05,
+2026-11-05,foreign_net_100m,-1024.61,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,gap_to_resistance_pct,0.20190635078239846,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,institutional_net_100m,-1233.94,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,latest_close,41574.72,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,limit_down,56.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-05,
+2026-11-05,limit_up,5.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-05,
+2026-11-05,margin_balance_100m,5764.09039,ok,TWSE MI_MARGN,2026-11-05,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-05,margin_change_100m,-205.36796,ok,TWSE MI_MARGN,2026-11-05,
+2026-11-05,margin_change_2d_100m,-233.65427,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,margin_prev_100m,5969.45835,ok,TWSE MI_MARGN,2026-11-05,
+2026-11-05,market_foreign_net_100m,-1024.61,ok,TWSE BFI82U,2026-11-05,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-05,market_turnover_100m,9870.98883153,ok,TWSE FMTQIK,2026-11-05,
+2026-11-05,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,max_buy_wave_days,5,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,resistance_close,49822.55,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,resistance_date,2026-10-06,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,resistance_high,49968.92,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,resistance_high_date,2026-10-06,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,sox_latest_session_ret,-0.0312959876773522,stale,Yahoo Finance ^SOX,2026-11-04,最新已收完的美股時段，對應明日展望燈號
+2026-11-05,sox_prev_session_ret,-0.0312959876773522,ok,Yahoo Finance ^SOX,2026-11-04,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-05,stock_flow_count,1342,ok,TWSE T86,2026-11-05,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-05,taiex,41574.72,ok,TWSE FMTQIK,2026-11-05,
+2026-11-05,taiex_change,-1374.19,ok,TWSE FMTQIK,2026-11-05,
+2026-11-05,taiex_change_pct,-0.03199592259733716,ok,TWSE FMTQIK,2026-11-05,
+2026-11-05,taiex_high,42873.81,ok,TWSE MI_5MINS_HIST,2026-11-05,
+2026-11-05,taiex_low,41513.57,ok,TWSE MI_5MINS_HIST,2026-11-05,
+2026-11-05,taiex_open,42666.13,ok,TWSE MI_5MINS_HIST,2026-11-05,
+2026-11-05,trust_futures_net_oi,90283.0,ok,期交所 三大法人-區分各期貨契約,2026-11-05,
+2026-11-05,trust_net_100m,225.94,ok,TWSE BFI82U,2026-11-05,
+2026-11-05,txo_pc_oi_pct,44.09,ok,TAIFEX 選擇權買賣權比,2026-11-05,
+2026-11-05,txo_pc_volume_pct,72.63,ok,TAIFEX 選擇權買賣權比,2026-11-05,
+2026-11-05,unchanged,61.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-05,
+2026-11-05,us10y,4.894000053405762,ok,Yahoo Finance ^TNX,2026-11-04,
+2026-11-05,us10y_latest,4.894000053405762,stale,Yahoo Finance ^TNX,2026-11-04,最新已收完的美股時段
+2026-11-05,wave_cumulative_100m,-6144.71,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,wave_days,6,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,wave_direction,sell,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,wave_start,2026-10-29,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-05,window_days,60,ok,marketflow,2026-11-05,由最近 60 個交易日的序列推導
+2026-11-06,advance_ratio_pct,9.93,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-06,
+2026-11-06,advancing,105.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-06,
+2026-11-06,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,avg_buy_wave_days,2.625,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,avg_sell_wave_cumulative_100m,-1866.58125,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,avg_sell_wave_days,3.25,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,completed_buy_waves,8,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,completed_sell_waves,8,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,dealer_futures_net_oi,1680.0,ok,期交所 三大法人-區分各期貨契約,2026-11-06,
+2026-11-06,dealer_net_100m,-494.76,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,declining,952.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-06,
+2026-11-06,foreign_futures_long_oi,15873.0,ok,期交所 三大法人-區分各期貨契約,2026-11-06,
+2026-11-06,foreign_futures_net_oi,-99930.0,ok,期交所 三大法人-區分各期貨契約,2026-11-06,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-06,foreign_futures_oi_change_5d,-3410.0,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,foreign_futures_short_oi,115803.0,ok,期交所 三大法人-區分各期貨契約,2026-11-06,
+2026-11-06,foreign_net_100m,-911.88,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,gap_to_resistance_pct,0.25861097929455806,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,institutional_net_100m,-1139.73,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,latest_close,39701.64,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,limit_down,24.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-06,
+2026-11-06,limit_up,4.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-06,
+2026-11-06,margin_balance_100m,5340.52632,ok,TWSE MI_MARGN,2026-11-06,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-06,margin_change_100m,-423.56407,ok,TWSE MI_MARGN,2026-11-06,
+2026-11-06,margin_change_2d_100m,-628.9323800000002,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,margin_prev_100m,5764.09039,ok,TWSE MI_MARGN,2026-11-06,
+2026-11-06,market_foreign_net_100m,-911.88,ok,TWSE BFI82U,2026-11-06,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-06,market_turnover_100m,13210.7185865,ok,TWSE FMTQIK,2026-11-06,
+2026-11-06,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,max_buy_wave_days,5,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,resistance_close,49822.55,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,resistance_date,2026-10-06,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,resistance_high,49968.92,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,resistance_high_date,2026-10-06,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,sox_latest_session_ret,-0.12246115062360807,stale,Yahoo Finance ^SOX,2026-11-05,最新已收完的美股時段，對應明日展望燈號
+2026-11-06,sox_prev_session_ret,-0.12246115062360807,ok,Yahoo Finance ^SOX,2026-11-05,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-06,stock_flow_count,1347,ok,TWSE T86,2026-11-06,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-06,taiex,39701.64,ok,TWSE FMTQIK,2026-11-06,
+2026-11-06,taiex_change,-1873.08,ok,TWSE FMTQIK,2026-11-06,
+2026-11-06,taiex_change_pct,-0.04505334010668021,ok,TWSE FMTQIK,2026-11-06,
+2026-11-06,taiex_high,40435.83,ok,TWSE MI_5MINS_HIST,2026-11-06,
+2026-11-06,taiex_low,37837.05,ok,TWSE MI_5MINS_HIST,2026-11-06,
+2026-11-06,taiex_open,38915.76,ok,TWSE MI_5MINS_HIST,2026-11-06,
+2026-11-06,trust_futures_net_oi,90437.0,ok,期交所 三大法人-區分各期貨契約,2026-11-06,
+2026-11-06,trust_net_100m,266.91,ok,TWSE BFI82U,2026-11-06,
+2026-11-06,txo_pc_oi_pct,39.73,ok,TAIFEX 選擇權買賣權比,2026-11-06,
+2026-11-06,txo_pc_volume_pct,75.85,ok,TAIFEX 選擇權買賣權比,2026-11-06,
+2026-11-06,unchanged,27.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-06,
+2026-11-06,us10y,4.836999893188477,ok,Yahoo Finance ^TNX,2026-11-05,
+2026-11-06,us10y_latest,4.836999893188477,stale,Yahoo Finance ^TNX,2026-11-05,最新已收完的美股時段
+2026-11-06,wave_cumulative_100m,-7056.59,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,wave_days,7,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,wave_direction,sell,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,wave_start,2026-10-29,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-06,window_days,60,ok,marketflow,2026-11-06,由最近 60 個交易日的序列推導
+2026-11-07,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-07,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-07,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,avg_buy_wave_days,2.625,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,avg_sell_wave_cumulative_100m,-2056.6285714285714,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,avg_sell_wave_days,3.4285714285714284,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,completed_buy_waves,8,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,completed_sell_waves,7,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-07,foreign_futures_oi_change_5d,,missing,marketflow,,歷史序列不足
+2026-11-07,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,gap_to_resistance_pct,0.25861097929455806,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,latest_close,39701.64,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-07,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-07,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-07,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-11-07,margin_change_2d_100m,-628.9323800000002,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-07,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-07,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-07,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,max_buy_wave_days,5,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,resistance_close,49822.55,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,resistance_date,2026-10-06,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,resistance_high,49968.92,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,resistance_high_date,2026-10-06,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,sox_latest_session_ret,0.04207129912011043,stale,Yahoo Finance ^SOX,2026-11-06,最新已收完的美股時段，對應明日展望燈號
+2026-11-07,sox_prev_session_ret,0.04207129912011043,ok,Yahoo Finance ^SOX,2026-11-06,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-07,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-11-07,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-07,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-07,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-07,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-07,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-07,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-07,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-07,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-07,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-07,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-07,us10y,4.859000205993652,ok,Yahoo Finance ^TNX,2026-11-06,
+2026-11-07,us10y_latest,4.859000205993652,stale,Yahoo Finance ^TNX,2026-11-06,最新已收完的美股時段
+2026-11-07,wave_cumulative_100m,-7056.59,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,wave_days,7,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,wave_direction,sell,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,wave_start,2026-10-29,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-07,window_days,60,ok,marketflow,2026-11-07,由最近 60 個交易日的序列推導
+2026-11-09,advance_ratio_pct,77.83,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-09,
+2026-11-09,advancing,804.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-09,
+2026-11-09,avg_buy_wave_cumulative_100m,892.25875,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,avg_buy_wave_days,2.625,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,avg_sell_wave_cumulative_100m,-2056.6285714285714,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,avg_sell_wave_days,3.4285714285714284,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,completed_buy_waves,8,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,completed_sell_waves,7,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,dealer_futures_net_oi,1026.0,ok,期交所 三大法人-區分各期貨契約,2026-11-09,
+2026-11-09,dealer_net_100m,-312.19,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,declining,229.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-09,
+2026-11-09,foreign_futures_long_oi,11571.0,ok,期交所 三大法人-區分各期貨契約,2026-11-09,
+2026-11-09,foreign_futures_net_oi,-101771.0,ok,期交所 三大法人-區分各期貨契約,2026-11-09,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-09,foreign_futures_oi_change_5d,-9959.0,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,foreign_futures_short_oi,113342.0,ok,期交所 三大法人-區分各期貨契約,2026-11-09,
+2026-11-09,foreign_net_100m,-900.56,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,gap_to_resistance_pct,0.1993970481281369,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,institutional_net_100m,-899.63,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,latest_close,41661.7,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,limit_down,2.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-09,
+2026-11-09,limit_up,121.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-09,
+2026-11-09,margin_balance_100m,5399.15741,ok,TWSE MI_MARGN,2026-11-09,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-09,margin_change_100m,58.62992,ok,TWSE MI_MARGN,2026-11-09,
+2026-11-09,margin_change_2d_100m,58.63108999999986,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,margin_prev_100m,5340.52749,ok,TWSE MI_MARGN,2026-11-09,
+2026-11-09,market_foreign_net_100m,-900.56,ok,TWSE BFI82U,2026-11-09,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-09,market_turnover_100m,8770.25617232,ok,TWSE FMTQIK,2026-11-09,
+2026-11-09,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,max_buy_wave_days,5,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,resistance_close,49822.55,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,resistance_date,2026-10-06,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,resistance_high,49968.92,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,resistance_high_date,2026-10-06,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,sox_latest_session_ret,0.06854766246905042,ok,Yahoo Finance ^SOX,2026-11-09,最新已收完的美股時段，對應明日展望燈號
+2026-11-09,sox_prev_session_ret,0.04207129912011043,stale,Yahoo Finance ^SOX,2026-11-06,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-09,stock_flow_count,1351,ok,TWSE T86,2026-11-09,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-09,taiex,41661.7,ok,TWSE FMTQIK,2026-11-09,
+2026-11-09,taiex_change,1960.06,ok,TWSE FMTQIK,2026-11-09,
+2026-11-09,taiex_change_pct,0.0493697489574738,ok,TWSE FMTQIK,2026-11-09,
+2026-11-09,taiex_high,42349.36,ok,TWSE MI_5MINS_HIST,2026-11-09,
+2026-11-09,taiex_low,40347.28,ok,TWSE MI_5MINS_HIST,2026-11-09,
+2026-11-09,taiex_open,40347.28,ok,TWSE MI_5MINS_HIST,2026-11-09,
+2026-11-09,trust_futures_net_oi,95551.0,ok,期交所 三大法人-區分各期貨契約,2026-11-09,
+2026-11-09,trust_net_100m,313.12,ok,TWSE BFI82U,2026-11-09,
+2026-11-09,txo_pc_oi_pct,51.19,ok,TAIFEX 選擇權買賣權比,2026-11-09,
+2026-11-09,txo_pc_volume_pct,79.81,ok,TAIFEX 選擇權買賣權比,2026-11-09,
+2026-11-09,unchanged,52.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-09,
+2026-11-09,us10y,4.859000205993652,stale,Yahoo Finance ^TNX,2026-11-06,美股資料為 2026-11-06，較預期的 2026-11-08 舊 2 天（休市或缺值）
+2026-11-09,us10y_latest,4.863999843597412,ok,Yahoo Finance ^TNX,2026-11-09,最新已收完的美股時段
+2026-11-09,wave_cumulative_100m,-7957.15,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,wave_days,8,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,wave_direction,sell,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,wave_start,2026-10-29,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-09,window_days,60,ok,marketflow,2026-11-09,由最近 60 個交易日的序列推導
+2026-11-10,advance_ratio_pct,51.72,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-10,
+2026-11-10,advancing,526.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-10,
+2026-11-10,avg_buy_wave_cumulative_100m,968.8342857142858,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,avg_buy_wave_days,2.7142857142857144,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,avg_sell_wave_cumulative_100m,-2056.6285714285714,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,avg_sell_wave_days,3.4285714285714284,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,completed_buy_waves,7,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,completed_sell_waves,7,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,dealer_futures_net_oi,85.0,ok,期交所 三大法人-區分各期貨契約,2026-11-10,
+2026-11-10,dealer_net_100m,-175.36,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,declining,491.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-10,
+2026-11-10,foreign_futures_long_oi,9875.0,ok,期交所 三大法人-區分各期貨契約,2026-11-10,
+2026-11-10,foreign_futures_net_oi,-103473.0,ok,期交所 三大法人-區分各期貨契約,2026-11-10,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-10,foreign_futures_oi_change_5d,-9826.0,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,foreign_futures_short_oi,113348.0,ok,期交所 三大法人-區分各期貨契約,2026-11-10,
+2026-11-10,foreign_net_100m,-341.17,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,gap_to_resistance_pct,0.16990573123381014,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,institutional_net_100m,-117.62,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,latest_close,42711.92,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,limit_down,2.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-10,
+2026-11-10,limit_up,30.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-10,
+2026-11-10,margin_balance_100m,5366.78732,ok,TWSE MI_MARGN,2026-11-10,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-10,margin_change_100m,-32.37009,ok,TWSE MI_MARGN,2026-11-10,
+2026-11-10,margin_change_2d_100m,-628.9323800000002,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,margin_prev_100m,5399.15741,ok,TWSE MI_MARGN,2026-11-10,
+2026-11-10,market_foreign_net_100m,-341.17,ok,TWSE BFI82U,2026-11-10,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-10,market_turnover_100m,10340.12240502,ok,TWSE FMTQIK,2026-11-10,
+2026-11-10,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,max_buy_wave_days,5,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,resistance_close,49822.55,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,resistance_date,2026-10-06,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,resistance_high,49968.92,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,resistance_high_date,2026-10-06,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,sox_latest_session_ret,0.06854766246905042,stale,Yahoo Finance ^SOX,2026-11-09,最新已收完的美股時段，對應明日展望燈號
+2026-11-10,sox_prev_session_ret,0.06854766246905042,ok,Yahoo Finance ^SOX,2026-11-09,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-10,stock_flow_count,1341,ok,TWSE T86,2026-11-10,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-10,taiex,42711.92,ok,TWSE FMTQIK,2026-11-10,
+2026-11-10,taiex_change,1050.22,ok,TWSE FMTQIK,2026-11-10,
+2026-11-10,taiex_change_pct,0.025208284827551445,ok,TWSE FMTQIK,2026-11-10,
+2026-11-10,taiex_high,43135.92,ok,TWSE MI_5MINS_HIST,2026-11-10,
+2026-11-10,taiex_low,41930.03,ok,TWSE MI_5MINS_HIST,2026-11-10,
+2026-11-10,taiex_open,42130.33,ok,TWSE MI_5MINS_HIST,2026-11-10,
+2026-11-10,trust_futures_net_oi,98519.0,ok,期交所 三大法人-區分各期貨契約,2026-11-10,
+2026-11-10,trust_net_100m,398.91,ok,TWSE BFI82U,2026-11-10,
+2026-11-10,txo_pc_oi_pct,66.54,ok,TAIFEX 選擇權買賣權比,2026-11-10,
+2026-11-10,txo_pc_volume_pct,118.36,ok,TAIFEX 選擇權買賣權比,2026-11-10,
+2026-11-10,unchanged,68.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-10,
+2026-11-10,us10y,4.863999843597412,ok,Yahoo Finance ^TNX,2026-11-09,
+2026-11-10,us10y_latest,4.863999843597412,stale,Yahoo Finance ^TNX,2026-11-09,最新已收完的美股時段
+2026-11-10,wave_cumulative_100m,-8298.32,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,wave_days,9,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,wave_direction,sell,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,wave_start,2026-10-29,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-10,window_days,60,ok,marketflow,2026-11-10,由最近 60 個交易日的序列推導
+2026-11-11,advance_ratio_pct,63.27,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-11,
+2026-11-11,advancing,634.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-11,
+2026-11-11,avg_buy_wave_cumulative_100m,968.8342857142858,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,avg_buy_wave_days,2.7142857142857144,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,avg_sell_wave_cumulative_100m,-2056.6285714285714,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,avg_sell_wave_days,3.4285714285714284,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,completed_buy_waves,7,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,completed_sell_waves,7,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,dealer_futures_net_oi,33.0,ok,期交所 三大法人-區分各期貨契約,2026-11-11,
+2026-11-11,dealer_net_100m,62.57,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,declining,368.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-11,
+2026-11-11,foreign_futures_long_oi,8086.0,ok,期交所 三大法人-區分各期貨契約,2026-11-11,
+2026-11-11,foreign_futures_net_oi,-104271.0,ok,期交所 三大法人-區分各期貨契約,2026-11-11,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-11,foreign_futures_oi_change_5d,-8620.0,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,foreign_futures_short_oi,112357.0,ok,期交所 三大法人-區分各期貨契約,2026-11-11,
+2026-11-11,foreign_net_100m,-7.66,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,gap_to_resistance_pct,0.12905869447083684,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,institutional_net_100m,240.76,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,latest_close,44257.15,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,limit_down,3.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-11,
+2026-11-11,limit_up,34.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-11,
+2026-11-11,margin_balance_100m,5411.58093,ok,TWSE MI_MARGN,2026-11-11,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-11,margin_change_100m,44.79361,ok,TWSE MI_MARGN,2026-11-11,
+2026-11-11,margin_change_2d_100m,12.42352000000028,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,margin_prev_100m,5366.78732,ok,TWSE MI_MARGN,2026-11-11,
+2026-11-11,market_foreign_net_100m,-7.66,ok,TWSE BFI82U,2026-11-11,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-11,market_turnover_100m,8762.95459349,ok,TWSE FMTQIK,2026-11-11,
+2026-11-11,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,max_buy_wave_days,5,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,resistance_close,49822.55,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,resistance_date,2026-10-06,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,resistance_high,49968.92,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,resistance_high_date,2026-10-06,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,sox_latest_session_ret,-0.0035479229458174055,stale,Yahoo Finance ^SOX,2026-11-10,最新已收完的美股時段，對應明日展望燈號
+2026-11-11,sox_prev_session_ret,-0.0035479229458174055,ok,Yahoo Finance ^SOX,2026-11-10,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-11,stock_flow_count,1327,ok,TWSE T86,2026-11-11,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-11,taiex,44257.15,ok,TWSE FMTQIK,2026-11-11,
+2026-11-11,taiex_change,1545.23,ok,TWSE FMTQIK,2026-11-11,
+2026-11-11,taiex_change_pct,0.0361779568794847,ok,TWSE FMTQIK,2026-11-11,
+2026-11-11,taiex_high,44257.15,ok,TWSE MI_5MINS_HIST,2026-11-11,
+2026-11-11,taiex_low,42708.05,ok,TWSE MI_5MINS_HIST,2026-11-11,
+2026-11-11,taiex_open,43135.76,ok,TWSE MI_5MINS_HIST,2026-11-11,
+2026-11-11,trust_futures_net_oi,101870.0,ok,期交所 三大法人-區分各期貨契約,2026-11-11,
+2026-11-11,trust_net_100m,185.85,ok,TWSE BFI82U,2026-11-11,
+2026-11-11,txo_pc_oi_pct,65.17,ok,TAIFEX 選擇權買賣權比,2026-11-11,
+2026-11-11,txo_pc_volume_pct,107.08,ok,TAIFEX 選擇權買賣權比,2026-11-11,
+2026-11-11,unchanged,81.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-11,
+2026-11-11,us10y,4.982999801635742,ok,Yahoo Finance ^TNX,2026-11-10,
+2026-11-11,us10y_latest,4.982999801635742,stale,Yahoo Finance ^TNX,2026-11-10,最新已收完的美股時段
+2026-11-11,wave_cumulative_100m,-8305.98,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,wave_days,10,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,wave_direction,sell,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,wave_start,2026-10-29,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-11,window_days,60,ok,marketflow,2026-11-11,由最近 60 個交易日的序列推導
+2026-11-12,advance_ratio_pct,27.51,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-12,
+2026-11-12,advancing,277.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-12,
+2026-11-12,avg_buy_wave_cumulative_100m,968.8342857142858,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,avg_buy_wave_days,2.7142857142857144,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,avg_sell_wave_cumulative_100m,-2371.8616666666667,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,avg_sell_wave_days,3.6666666666666665,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,completed_buy_waves,7,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,completed_sell_waves,6,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,dealer_futures_net_oi,-187.0,ok,期交所 三大法人-區分各期貨契約,2026-11-12,
+2026-11-12,dealer_net_100m,-65.41,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,declining,730.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-12,
+2026-11-12,foreign_futures_long_oi,7218.0,ok,期交所 三大法人-區分各期貨契約,2026-11-12,
+2026-11-12,foreign_futures_net_oi,-99573.0,ok,期交所 三大法人-區分各期貨契約,2026-11-12,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-12,foreign_futures_oi_change_5d,357.0,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,foreign_futures_short_oi,106791.0,ok,期交所 三大法人-區分各期貨契約,2026-11-12,
+2026-11-12,foreign_net_100m,-6.85,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,gap_to_resistance_pct,0.1595904285425533,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,institutional_net_100m,53.42,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,latest_close,43091.87,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,limit_down,10.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-12,
+2026-11-12,limit_up,12.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-12,
+2026-11-12,margin_balance_100m,5334.74629,ok,TWSE MI_MARGN,2026-11-12,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-12,margin_change_100m,-76.83464,ok,TWSE MI_MARGN,2026-11-12,
+2026-11-12,margin_change_2d_100m,-32.04103000000032,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,margin_prev_100m,5411.58093,ok,TWSE MI_MARGN,2026-11-12,
+2026-11-12,market_foreign_net_100m,-6.85,ok,TWSE BFI82U,2026-11-12,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-12,market_turnover_100m,10568.42457091,ok,TWSE FMTQIK,2026-11-12,
+2026-11-12,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,max_buy_wave_days,5,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,resistance_close,49822.55,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,resistance_date,2026-10-06,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,resistance_high,49968.92,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,resistance_high_date,2026-10-06,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,sox_latest_session_ret,-0.005437318219513321,ok,Yahoo Finance ^SOX,2026-11-12,最新已收完的美股時段，對應明日展望燈號
+2026-11-12,sox_prev_session_ret,0.05658747701032096,ok,Yahoo Finance ^SOX,2026-11-11,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-12,stock_flow_count,1331,ok,TWSE T86,2026-11-12,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-12,taiex,43091.87,ok,TWSE FMTQIK,2026-11-12,
+2026-11-12,taiex_change,-1165.28,ok,TWSE FMTQIK,2026-11-12,
+2026-11-12,taiex_change_pct,-0.026329756886740333,ok,TWSE FMTQIK,2026-11-12,
+2026-11-12,taiex_high,44525.24,ok,TWSE MI_5MINS_HIST,2026-11-12,
+2026-11-12,taiex_low,42943.5,ok,TWSE MI_5MINS_HIST,2026-11-12,
+2026-11-12,taiex_open,44180.46,ok,TWSE MI_5MINS_HIST,2026-11-12,
+2026-11-12,trust_futures_net_oi,98901.0,ok,期交所 三大法人-區分各期貨契約,2026-11-12,
+2026-11-12,trust_net_100m,125.68,ok,TWSE BFI82U,2026-11-12,
+2026-11-12,txo_pc_oi_pct,66.69,ok,TAIFEX 選擇權買賣權比,2026-11-12,
+2026-11-12,txo_pc_volume_pct,98.17,ok,TAIFEX 選擇權買賣權比,2026-11-12,
+2026-11-12,unchanged,75.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-12,
+2026-11-12,us10y,4.998000144958496,ok,Yahoo Finance ^TNX,2026-11-11,
+2026-11-12,us10y_latest,5.103000164031982,ok,Yahoo Finance ^TNX,2026-11-12,最新已收完的美股時段
+2026-11-12,wave_cumulative_100m,-8312.83,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,wave_days,11,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,wave_direction,sell,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,wave_start,2026-10-29,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-12,window_days,60,ok,marketflow,2026-11-12,由最近 60 個交易日的序列推導
+2026-11-13,advance_ratio_pct,80.3,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-13,
+2026-11-13,advancing,811.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-13,
+2026-11-13,avg_buy_wave_cumulative_100m,968.8342857142858,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,avg_buy_wave_days,2.7142857142857144,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,avg_sell_wave_cumulative_100m,-3220.5714285714284,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,avg_sell_wave_days,4.714285714285714,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,completed_buy_waves,7,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,completed_sell_waves,7,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,dealer_futures_net_oi,-2771.0,ok,期交所 三大法人-區分各期貨契約,2026-11-13,
+2026-11-13,dealer_net_100m,68.92,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,declining,199.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-13,
+2026-11-13,foreign_futures_long_oi,6186.0,ok,期交所 三大法人-區分各期貨契約,2026-11-13,
+2026-11-13,foreign_futures_net_oi,-100870.0,ok,期交所 三大法人-區分各期貨契約,2026-11-13,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-13,foreign_futures_oi_change_5d,357.0,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,foreign_futures_short_oi,107056.0,ok,期交所 三大法人-區分各期貨契約,2026-11-13,
+2026-11-13,foreign_net_100m,288.37,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,gap_to_resistance_pct,0.1441049274735821,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,institutional_net_100m,452.68,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,latest_close,43675.12,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,limit_down,3.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-13,
+2026-11-13,limit_up,28.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-13,
+2026-11-13,margin_balance_100m,5365.98938,ok,TWSE MI_MARGN,2026-11-13,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-13,margin_change_100m,31.24309,ok,TWSE MI_MARGN,2026-11-13,
+2026-11-13,margin_change_2d_100m,-45.5915500000001,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,margin_prev_100m,5334.74629,ok,TWSE MI_MARGN,2026-11-13,
+2026-11-13,market_foreign_net_100m,288.37,ok,TWSE BFI82U,2026-11-13,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-13,market_turnover_100m,9515.80008082,ok,TWSE FMTQIK,2026-11-13,
+2026-11-13,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,max_buy_wave_days,5,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,resistance_close,49822.55,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,resistance_date,2026-10-06,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,resistance_high,49968.92,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,resistance_high_date,2026-10-06,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,sox_latest_session_ret,-0.005437318219513321,stale,Yahoo Finance ^SOX,2026-11-12,最新已收完的美股時段，對應明日展望燈號
+2026-11-13,sox_prev_session_ret,-0.005437318219513321,ok,Yahoo Finance ^SOX,2026-11-12,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-13,stock_flow_count,1342,ok,TWSE T86,2026-11-13,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-13,taiex,43675.12,ok,TWSE FMTQIK,2026-11-13,
+2026-11-13,taiex_change,583.25,ok,TWSE FMTQIK,2026-11-13,
+2026-11-13,taiex_change_pct,0.013535035727156886,ok,TWSE FMTQIK,2026-11-13,
+2026-11-13,taiex_high,44489.48,ok,TWSE MI_5MINS_HIST,2026-11-13,
+2026-11-13,taiex_low,43534.12,ok,TWSE MI_5MINS_HIST,2026-11-13,
+2026-11-13,taiex_open,43719.75,ok,TWSE MI_5MINS_HIST,2026-11-13,
+2026-11-13,trust_futures_net_oi,99923.0,ok,期交所 三大法人-區分各期貨契約,2026-11-13,
+2026-11-13,trust_net_100m,95.39,ok,TWSE BFI82U,2026-11-13,
+2026-11-13,txo_pc_oi_pct,57.75,ok,TAIFEX 選擇權買賣權比,2026-11-13,
+2026-11-13,txo_pc_volume_pct,98.66,ok,TAIFEX 選擇權買賣權比,2026-11-13,
+2026-11-13,unchanged,74.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-13,
+2026-11-13,us10y,5.103000164031982,ok,Yahoo Finance ^TNX,2026-11-12,
+2026-11-13,us10y_latest,5.103000164031982,stale,Yahoo Finance ^TNX,2026-11-12,最新已收完的美股時段
+2026-11-13,wave_cumulative_100m,288.37,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,wave_days,1,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,wave_direction,buy,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,wave_start,2026-11-13,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-13,window_days,60,ok,marketflow,2026-11-13,由最近 60 個交易日的序列推導
+2026-11-14,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-14,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-14,avg_buy_wave_cumulative_100m,917.8716666666668,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,avg_buy_wave_days,2.6666666666666665,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,avg_sell_wave_cumulative_100m,-3220.5714285714284,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,avg_sell_wave_days,4.714285714285714,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,completed_buy_waves,6,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,completed_sell_waves,7,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-14,foreign_futures_oi_change_5d,,missing,marketflow,,歷史序列不足
+2026-11-14,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,gap_to_resistance_pct,0.1441049274735821,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,latest_close,43675.12,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-14,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-14,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-14,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-11-14,margin_change_2d_100m,-45.5915500000001,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-14,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-14,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-14,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,max_buy_wave_days,5,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,resistance_close,49822.55,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,resistance_date,2026-10-06,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,resistance_high,49968.92,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,resistance_high_date,2026-10-06,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,sox_latest_session_ret,-0.03429722376875555,stale,Yahoo Finance ^SOX,2026-11-13,最新已收完的美股時段，對應明日展望燈號
+2026-11-14,sox_prev_session_ret,-0.03429722376875555,ok,Yahoo Finance ^SOX,2026-11-13,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-14,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-11-14,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-14,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-14,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-14,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-14,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-14,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-14,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-14,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-14,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-14,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-14,us10y,5.1539998054504395,ok,Yahoo Finance ^TNX,2026-11-13,
+2026-11-14,us10y_latest,5.1539998054504395,stale,Yahoo Finance ^TNX,2026-11-13,最新已收完的美股時段
+2026-11-14,wave_cumulative_100m,288.37,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,wave_days,1,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,wave_direction,buy,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,wave_start,2026-11-13,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-14,window_days,60,ok,marketflow,2026-11-14,由最近 60 個交易日的序列推導
+2026-11-16,advance_ratio_pct,9.46,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-16,
+2026-11-16,advancing,99.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-16,
+2026-11-16,avg_buy_wave_cumulative_100m,827.9428571428572,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,avg_buy_wave_days,2.4285714285714284,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,avg_sell_wave_cumulative_100m,-3220.5714285714284,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,avg_sell_wave_days,4.714285714285714,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,completed_buy_waves,7,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,completed_sell_waves,7,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,dealer_futures_net_oi,1159.0,ok,期交所 三大法人-區分各期貨契約,2026-11-16,
+2026-11-16,dealer_net_100m,-259.03,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,declining,948.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-16,
+2026-11-16,foreign_futures_long_oi,12030.0,ok,期交所 三大法人-區分各期貨契約,2026-11-16,
+2026-11-16,foreign_futures_net_oi,-96787.0,ok,期交所 三大法人-區分各期貨契約,2026-11-16,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-16,foreign_futures_oi_change_5d,6686.0,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,foreign_futures_short_oi,108817.0,ok,期交所 三大法人-區分各期貨契約,2026-11-16,
+2026-11-16,foreign_net_100m,-701.89,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,gap_to_resistance_pct,0.21756390338420384,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,institutional_net_100m,-1143.94,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,latest_close,41040.08,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,limit_down,83.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-16,
+2026-11-16,limit_up,8.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-16,
+2026-11-16,margin_balance_100m,5244.97993,ok,TWSE MI_MARGN,2026-11-16,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-16,margin_change_100m,-121.00913,ok,TWSE MI_MARGN,2026-11-16,
+2026-11-16,margin_change_2d_100m,-121.00944999999956,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,margin_prev_100m,5365.98906,ok,TWSE MI_MARGN,2026-11-16,
+2026-11-16,market_foreign_net_100m,-701.89,ok,TWSE BFI82U,2026-11-16,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-16,market_turnover_100m,9031.15129889,ok,TWSE FMTQIK,2026-11-16,
+2026-11-16,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,max_buy_wave_days,5,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,resistance_close,49822.55,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,resistance_date,2026-10-06,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,resistance_high,49968.92,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,resistance_high_date,2026-10-06,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,sox_latest_session_ret,-0.05279450139328523,ok,Yahoo Finance ^SOX,2026-11-16,最新已收完的美股時段，對應明日展望燈號
+2026-11-16,sox_prev_session_ret,-0.03429722376875555,stale,Yahoo Finance ^SOX,2026-11-13,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-16,stock_flow_count,1343,ok,TWSE T86,2026-11-16,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-16,taiex,41040.08,ok,TWSE FMTQIK,2026-11-16,
+2026-11-16,taiex_change,-2635.04,ok,TWSE FMTQIK,2026-11-16,
+2026-11-16,taiex_change_pct,-0.06033274779783089,ok,TWSE FMTQIK,2026-11-16,
+2026-11-16,taiex_high,43512.42,ok,TWSE MI_5MINS_HIST,2026-11-16,
+2026-11-16,taiex_low,41040.08,ok,TWSE MI_5MINS_HIST,2026-11-16,
+2026-11-16,taiex_open,43512.42,ok,TWSE MI_5MINS_HIST,2026-11-16,
+2026-11-16,trust_futures_net_oi,92406.0,ok,期交所 三大法人-區分各期貨契約,2026-11-16,
+2026-11-16,trust_net_100m,-183.02,ok,TWSE BFI82U,2026-11-16,
+2026-11-16,txo_pc_oi_pct,53.79,ok,TAIFEX 選擇權買賣權比,2026-11-16,
+2026-11-16,txo_pc_volume_pct,81.01,ok,TAIFEX 選擇權買賣權比,2026-11-16,
+2026-11-16,unchanged,36.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-16,
+2026-11-16,us10y,5.1539998054504395,stale,Yahoo Finance ^TNX,2026-11-13,美股資料為 2026-11-13，較預期的 2026-11-15 舊 2 天（休市或缺值）
+2026-11-16,us10y_latest,5.120999813079834,ok,Yahoo Finance ^TNX,2026-11-16,最新已收完的美股時段
+2026-11-16,wave_cumulative_100m,-701.89,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,wave_days,1,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,wave_direction,sell,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,wave_start,2026-11-16,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-16,window_days,60,ok,marketflow,2026-11-16,由最近 60 個交易日的序列推導
+2026-11-17,advance_ratio_pct,22.87,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-17,
+2026-11-17,advancing,234.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-17,
+2026-11-17,avg_buy_wave_cumulative_100m,827.9428571428572,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,avg_buy_wave_days,2.4285714285714284,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,avg_sell_wave_cumulative_100m,-3220.5714285714284,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,avg_sell_wave_days,4.714285714285714,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,completed_buy_waves,7,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,completed_sell_waves,7,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,dealer_futures_net_oi,-436.0,ok,期交所 三大法人-區分各期貨契約,2026-11-17,
+2026-11-17,dealer_net_100m,-156.96,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,declining,789.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-17,
+2026-11-17,foreign_futures_long_oi,17052.0,ok,期交所 三大法人-區分各期貨契約,2026-11-17,
+2026-11-17,foreign_futures_net_oi,-97896.0,ok,期交所 三大法人-區分各期貨契約,2026-11-17,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-17,foreign_futures_oi_change_5d,6375.0,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,foreign_futures_short_oi,114948.0,ok,期交所 三大法人-區分各期貨契約,2026-11-17,
+2026-11-17,foreign_net_100m,-380.94,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,gap_to_resistance_pct,0.24635296071970264,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,institutional_net_100m,-576.11,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,latest_close,40092.11,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,limit_down,30.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-17,
+2026-11-17,limit_up,6.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-17,
+2026-11-17,margin_balance_100m,5087.21233,ok,TWSE MI_MARGN,2026-11-17,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-17,margin_change_100m,-157.7676,ok,TWSE MI_MARGN,2026-11-17,
+2026-11-17,margin_change_2d_100m,-45.5915500000001,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,margin_prev_100m,5244.97993,ok,TWSE MI_MARGN,2026-11-17,
+2026-11-17,market_foreign_net_100m,-380.94,ok,TWSE BFI82U,2026-11-17,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-17,market_turnover_100m,10128.67829864,ok,TWSE FMTQIK,2026-11-17,
+2026-11-17,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,max_buy_wave_days,5,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,resistance_close,49822.55,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,resistance_date,2026-10-06,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,resistance_high,49968.92,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,resistance_high_date,2026-10-06,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,sox_latest_session_ret,0.003353518323685911,ok,Yahoo Finance ^SOX,2026-11-17,最新已收完的美股時段，對應明日展望燈號
+2026-11-17,sox_prev_session_ret,-0.05279450139328523,ok,Yahoo Finance ^SOX,2026-11-16,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-17,stock_flow_count,1351,ok,TWSE T86,2026-11-17,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-17,taiex,40092.11,ok,TWSE FMTQIK,2026-11-17,
+2026-11-17,taiex_change,-947.97,ok,TWSE FMTQIK,2026-11-17,
+2026-11-17,taiex_change_pct,-0.023098639183939212,ok,TWSE FMTQIK,2026-11-17,
+2026-11-17,taiex_high,41533.84,ok,TWSE MI_5MINS_HIST,2026-11-17,
+2026-11-17,taiex_low,39786.45,ok,TWSE MI_5MINS_HIST,2026-11-17,
+2026-11-17,taiex_open,40546.64,ok,TWSE MI_5MINS_HIST,2026-11-17,
+2026-11-17,trust_futures_net_oi,91226.0,ok,期交所 三大法人-區分各期貨契約,2026-11-17,
+2026-11-17,trust_net_100m,-38.21,ok,TWSE BFI82U,2026-11-17,
+2026-11-17,txo_pc_oi_pct,54.08,ok,TAIFEX 選擇權買賣權比,2026-11-17,
+2026-11-17,txo_pc_volume_pct,78.95,ok,TAIFEX 選擇權買賣權比,2026-11-17,
+2026-11-17,unchanged,61.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-17,
+2026-11-17,us10y,5.120999813079834,ok,Yahoo Finance ^TNX,2026-11-16,
+2026-11-17,us10y_latest,5.103000164031982,ok,Yahoo Finance ^TNX,2026-11-17,最新已收完的美股時段
+2026-11-17,wave_cumulative_100m,-1082.83,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,wave_days,2,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,wave_direction,sell,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,wave_start,2026-11-16,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-17,window_days,60,ok,marketflow,2026-11-17,由最近 60 個交易日的序列推導
+2026-11-18,advance_ratio_pct,48.62,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-18,
+2026-11-18,advancing,492.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-18,
+2026-11-18,avg_buy_wave_cumulative_100m,827.9428571428572,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,avg_buy_wave_days,2.4285714285714284,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,avg_sell_wave_cumulative_100m,-3733.3466666666664,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,avg_sell_wave_days,5.333333333333333,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,completed_buy_waves,7,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,completed_sell_waves,6,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,dealer_futures_net_oi,-1457.0,ok,期交所 三大法人-區分各期貨契約,2026-11-18,
+2026-11-18,dealer_net_100m,-42.01,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,declining,520.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-18,
+2026-11-18,foreign_futures_long_oi,9922.0,ok,期交所 三大法人-區分各期貨契約,2026-11-18,
+2026-11-18,foreign_futures_net_oi,-99438.0,ok,期交所 三大法人-區分各期貨契約,2026-11-18,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-18,foreign_futures_oi_change_5d,135.0,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,foreign_futures_short_oi,109360.0,ok,期交所 三大法人-區分各期貨契約,2026-11-18,
+2026-11-18,foreign_net_100m,-765.64,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,gap_to_resistance_pct,0.24316536596300362,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,institutional_net_100m,-641.53,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,latest_close,40194.91,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,limit_down,4.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-18,
+2026-11-18,limit_up,21.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-18,
+2026-11-18,margin_balance_100m,5080.2657,ok,TWSE MI_MARGN,2026-11-18,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-18,margin_change_100m,-6.94878,ok,TWSE MI_MARGN,2026-11-18,
+2026-11-18,margin_change_2d_100m,-164.7142300000005,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,margin_prev_100m,5087.21448,ok,TWSE MI_MARGN,2026-11-18,
+2026-11-18,market_foreign_net_100m,-765.64,ok,TWSE BFI82U,2026-11-18,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-18,market_turnover_100m,10751.74308798,ok,TWSE FMTQIK,2026-11-18,
+2026-11-18,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,max_buy_wave_days,5,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,resistance_close,49822.55,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,resistance_date,2026-10-06,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,resistance_high,49968.92,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,resistance_high_date,2026-10-06,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,sox_latest_session_ret,0.001028730212919271,ok,Yahoo Finance ^SOX,2026-11-18,最新已收完的美股時段，對應明日展望燈號
+2026-11-18,sox_prev_session_ret,0.003353518323685911,ok,Yahoo Finance ^SOX,2026-11-17,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-18,stock_flow_count,1344,ok,TWSE T86,2026-11-18,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-18,taiex,40194.91,ok,TWSE FMTQIK,2026-11-18,
+2026-11-18,taiex_change,102.8,ok,TWSE FMTQIK,2026-11-18,
+2026-11-18,taiex_change_pct,0.002564095529020548,ok,TWSE FMTQIK,2026-11-18,
+2026-11-18,taiex_high,40938.2,ok,TWSE MI_5MINS_HIST,2026-11-18,
+2026-11-18,taiex_low,39260.99,ok,TWSE MI_5MINS_HIST,2026-11-18,
+2026-11-18,taiex_open,40720.09,ok,TWSE MI_5MINS_HIST,2026-11-18,
+2026-11-18,trust_futures_net_oi,93573.0,ok,期交所 三大法人-區分各期貨契約,2026-11-18,
+2026-11-18,trust_net_100m,166.12,ok,TWSE BFI82U,2026-11-18,
+2026-11-18,txo_pc_oi_pct,39.8,ok,TAIFEX 選擇權買賣權比,2026-11-18,
+2026-11-18,txo_pc_volume_pct,91.97,ok,TAIFEX 選擇權買賣權比,2026-11-18,
+2026-11-18,unchanged,71.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-18,
+2026-11-18,us10y,5.103000164031982,ok,Yahoo Finance ^TNX,2026-11-17,
+2026-11-18,us10y_latest,5.065999984741211,ok,Yahoo Finance ^TNX,2026-11-18,最新已收完的美股時段
+2026-11-18,wave_cumulative_100m,-1848.47,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,wave_days,3,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,wave_direction,sell,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,wave_start,2026-11-16,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-18,window_days,60,ok,marketflow,2026-11-18,由最近 60 個交易日的序列推導
+2026-11-19,advance_ratio_pct,6.32,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-19,
+2026-11-19,advancing,67.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-19,
+2026-11-19,avg_buy_wave_cumulative_100m,921.4200000000001,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,avg_buy_wave_days,2.6666666666666665,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,avg_sell_wave_cumulative_100m,-3733.3466666666664,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,avg_sell_wave_days,5.333333333333333,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,completed_buy_waves,6,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,completed_sell_waves,6,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,dealer_futures_net_oi,-1455.0,ok,期交所 三大法人-區分各期貨契約,2026-11-19,
+2026-11-19,dealer_net_100m,-233.03,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,declining,993.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-19,
+2026-11-19,foreign_futures_long_oi,12664.0,ok,期交所 三大法人-區分各期貨契約,2026-11-19,
+2026-11-19,foreign_futures_net_oi,-99219.0,ok,期交所 三大法人-區分各期貨契約,2026-11-19,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-19,foreign_futures_oi_change_5d,1651.0,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,foreign_futures_short_oi,111883.0,ok,期交所 三大法人-區分各期貨契約,2026-11-19,
+2026-11-19,foreign_net_100m,-243.12,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,gap_to_resistance_pct,0.3003633653413013,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,institutional_net_100m,-432.25,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,latest_close,38426.89,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,limit_down,128.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-19,
+2026-11-19,limit_up,1.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-19,
+2026-11-19,margin_balance_100m,4843.6833,ok,TWSE MI_MARGN,2026-11-19,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-19,margin_change_100m,-236.58312,ok,TWSE MI_MARGN,2026-11-19,
+2026-11-19,margin_change_2d_100m,-243.5290300000006,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,margin_prev_100m,5080.26642,ok,TWSE MI_MARGN,2026-11-19,
+2026-11-19,market_foreign_net_100m,-243.12,ok,TWSE BFI82U,2026-11-19,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-19,market_turnover_100m,9429.88976493,ok,TWSE FMTQIK,2026-11-19,
+2026-11-19,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,max_buy_wave_days,5,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,resistance_close,49822.55,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,resistance_date,2026-10-06,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,resistance_high,49968.92,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,resistance_high_date,2026-10-06,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,sox_latest_session_ret,-0.024146370259519268,ok,Yahoo Finance ^SOX,2026-11-19,最新已收完的美股時段，對應明日展望燈號
+2026-11-19,sox_prev_session_ret,0.001028730212919271,ok,Yahoo Finance ^SOX,2026-11-18,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-19,stock_flow_count,1347,ok,TWSE T86,2026-11-19,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-19,taiex,38426.89,ok,TWSE FMTQIK,2026-11-19,
+2026-11-19,taiex_change,-1768.02,ok,TWSE FMTQIK,2026-11-19,
+2026-11-19,taiex_change_pct,-0.04398616640763719,ok,TWSE FMTQIK,2026-11-19,
+2026-11-19,taiex_high,40315.53,ok,TWSE MI_5MINS_HIST,2026-11-19,
+2026-11-19,taiex_low,38259.7,ok,TWSE MI_5MINS_HIST,2026-11-19,
+2026-11-19,taiex_open,40145.73,ok,TWSE MI_5MINS_HIST,2026-11-19,
+2026-11-19,trust_futures_net_oi,91791.0,ok,期交所 三大法人-區分各期貨契約,2026-11-19,
+2026-11-19,trust_net_100m,43.9,ok,TWSE BFI82U,2026-11-19,
+2026-11-19,txo_pc_oi_pct,41.0,ok,TAIFEX 選擇權買賣權比,2026-11-19,
+2026-11-19,txo_pc_volume_pct,73.38,ok,TAIFEX 選擇權買賣權比,2026-11-19,
+2026-11-19,unchanged,25.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-19,
+2026-11-19,us10y,5.065999984741211,ok,Yahoo Finance ^TNX,2026-11-18,
+2026-11-19,us10y_latest,5.052000045776367,ok,Yahoo Finance ^TNX,2026-11-19,最新已收完的美股時段
+2026-11-19,wave_cumulative_100m,-2091.59,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,wave_days,4,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,wave_direction,sell,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,wave_start,2026-11-16,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-19,window_days,60,ok,marketflow,2026-11-19,由最近 60 個交易日的序列推導
+2026-11-20,advance_ratio_pct,1.49,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-20,
+2026-11-20,advancing,16.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-20,
+2026-11-20,avg_buy_wave_cumulative_100m,921.4200000000001,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,avg_buy_wave_days,2.6666666666666665,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,avg_sell_wave_cumulative_100m,-4201.014,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,avg_sell_wave_days,6.0,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,completed_buy_waves,6,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,completed_sell_waves,5,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,dealer_futures_net_oi,282.0,ok,期交所 三大法人-區分各期貨契約,2026-11-20,
+2026-11-20,dealer_net_100m,-340.83,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,declining,1058.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-20,
+2026-11-20,foreign_futures_long_oi,16303.0,ok,期交所 三大法人-區分各期貨契約,2026-11-20,
+2026-11-20,foreign_futures_net_oi,-97863.0,ok,期交所 三大法人-區分各期貨契約,2026-11-20,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-20,foreign_futures_oi_change_5d,1651.0,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,foreign_futures_short_oi,114166.0,ok,期交所 三大法人-區分各期貨契約,2026-11-20,
+2026-11-20,foreign_net_100m,-95.11,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,gap_to_resistance_pct,0.3867432032989493,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,institutional_net_100m,-509.41,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,latest_close,36033.29,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,limit_down,179.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-20,
+2026-11-20,limit_up,4.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-20,
+2026-11-20,margin_balance_100m,4352.27267,ok,TWSE MI_MARGN,2026-11-20,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-20,margin_change_100m,-491.41093,ok,TWSE MI_MARGN,2026-11-20,
+2026-11-20,margin_change_2d_100m,-727.9930299999996,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,margin_prev_100m,4843.6836,ok,TWSE MI_MARGN,2026-11-20,
+2026-11-20,market_foreign_net_100m,-95.11,ok,TWSE BFI82U,2026-11-20,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-20,market_turnover_100m,9353.1042015,ok,TWSE FMTQIK,2026-11-20,
+2026-11-20,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,max_buy_wave_days,5,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,resistance_close,49822.55,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,resistance_date,2026-10-06,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,resistance_high,49968.92,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,resistance_high_date,2026-10-06,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,sox_latest_session_ret,-0.10734182249194024,ok,Yahoo Finance ^SOX,2026-11-20,最新已收完的美股時段，對應明日展望燈號
+2026-11-20,sox_prev_session_ret,-0.024146370259519268,ok,Yahoo Finance ^SOX,2026-11-19,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-20,stock_flow_count,1351,ok,TWSE T86,2026-11-20,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-20,taiex,36033.29,ok,TWSE FMTQIK,2026-11-20,
+2026-11-20,taiex_change,-2393.6,ok,TWSE FMTQIK,2026-11-20,
+2026-11-20,taiex_change_pct,-0.06228971431203514,ok,TWSE FMTQIK,2026-11-20,
+2026-11-20,taiex_high,37646.13,ok,TWSE MI_5MINS_HIST,2026-11-20,
+2026-11-20,taiex_low,35738.68,ok,TWSE MI_5MINS_HIST,2026-11-20,
+2026-11-20,taiex_open,37646.13,ok,TWSE MI_5MINS_HIST,2026-11-20,
+2026-11-20,trust_futures_net_oi,87599.0,ok,期交所 三大法人-區分各期貨契約,2026-11-20,
+2026-11-20,trust_net_100m,-73.47,ok,TWSE BFI82U,2026-11-20,
+2026-11-20,txo_pc_oi_pct,30.05,ok,TAIFEX 選擇權買賣權比,2026-11-20,
+2026-11-20,txo_pc_volume_pct,78.96,ok,TAIFEX 選擇權買賣權比,2026-11-20,
+2026-11-20,unchanged,11.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-20,
+2026-11-20,us10y,5.052000045776367,ok,Yahoo Finance ^TNX,2026-11-19,
+2026-11-20,us10y_latest,5.052000045776367,stale,Yahoo Finance ^TNX,2026-11-19,最新已收完的美股時段
+2026-11-20,wave_cumulative_100m,-2186.7,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,wave_days,5,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,wave_direction,sell,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,wave_start,2026-11-16,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-20,window_days,60,ok,marketflow,2026-11-20,由最近 60 個交易日的序列推導
+2026-11-21,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-21,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-21,avg_buy_wave_cumulative_100m,921.4200000000001,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,avg_buy_wave_days,2.6666666666666665,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,avg_sell_wave_cumulative_100m,-4201.014,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,avg_sell_wave_days,6.0,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,completed_buy_waves,6,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,completed_sell_waves,5,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-21,foreign_futures_oi_change_5d,,missing,marketflow,,歷史序列不足
+2026-11-21,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,gap_to_resistance_pct,0.3867432032989493,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,latest_close,36033.29,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-21,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-21,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-21,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-11-21,margin_change_2d_100m,-727.9930299999996,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-21,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-21,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-21,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,max_buy_wave_days,5,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,resistance_close,49822.55,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,resistance_date,2026-10-06,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,resistance_high,49968.92,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,resistance_high_date,2026-10-06,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,sox_latest_session_ret,-0.10734182249194024,stale,Yahoo Finance ^SOX,2026-11-20,最新已收完的美股時段，對應明日展望燈號
+2026-11-21,sox_prev_session_ret,-0.10734182249194024,ok,Yahoo Finance ^SOX,2026-11-20,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-21,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-11-21,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-21,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-21,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-21,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-21,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-21,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-21,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-21,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-21,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-21,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-21,us10y,4.9120001792907715,ok,Yahoo Finance ^TNX,2026-11-20,
+2026-11-21,us10y_latest,4.9120001792907715,stale,Yahoo Finance ^TNX,2026-11-20,最新已收完的美股時段
+2026-11-21,wave_cumulative_100m,-2186.7,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,wave_days,5,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,wave_direction,sell,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,wave_start,2026-11-16,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-21,window_days,60,ok,marketflow,2026-11-21,由最近 60 個交易日的序列推導
+2026-11-23,advance_ratio_pct,64.3,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-23,
+2026-11-23,advancing,652.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-23,
+2026-11-23,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,avg_buy_wave_days,2.4,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,avg_sell_wave_cumulative_100m,-4201.014,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,avg_sell_wave_days,6.0,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,completed_buy_waves,5,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,completed_sell_waves,5,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,dealer_futures_net_oi,1318.0,ok,期交所 三大法人-區分各期貨契約,2026-11-23,
+2026-11-23,dealer_net_100m,-190.01,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,declining,362.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-23,
+2026-11-23,foreign_futures_long_oi,14599.0,ok,期交所 三大法人-區分各期貨契約,2026-11-23,
+2026-11-23,foreign_futures_net_oi,-103432.0,ok,期交所 三大法人-區分各期貨契約,2026-11-23,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-23,foreign_futures_oi_change_5d,-5536.0,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,foreign_futures_short_oi,118031.0,ok,期交所 三大法人-區分各期貨契約,2026-11-23,
+2026-11-23,foreign_net_100m,-289.48,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,gap_to_resistance_pct,0.35741250992546153,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,institutional_net_100m,-521.04,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,latest_close,36811.89,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,limit_down,9.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-23,
+2026-11-23,limit_up,43.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-23,
+2026-11-23,margin_balance_100m,4338.07523,ok,TWSE MI_MARGN,2026-11-23,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-23,margin_change_100m,-14.19729,ok,TWSE MI_MARGN,2026-11-23,
+2026-11-23,margin_change_2d_100m,-14.197439999999915,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,margin_prev_100m,4352.27252,ok,TWSE MI_MARGN,2026-11-23,
+2026-11-23,market_foreign_net_100m,-289.48,ok,TWSE BFI82U,2026-11-23,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-23,market_turnover_100m,11137.43193221,ok,TWSE FMTQIK,2026-11-23,
+2026-11-23,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,max_buy_wave_days,5,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,resistance_close,49822.55,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,resistance_date,2026-10-06,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,resistance_high,49968.92,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,resistance_high_date,2026-10-06,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,sox_latest_session_ret,0.14026846152023675,ok,Yahoo Finance ^SOX,2026-11-23,最新已收完的美股時段，對應明日展望燈號
+2026-11-23,sox_prev_session_ret,-0.10734182249194024,stale,Yahoo Finance ^SOX,2026-11-20,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-23,stock_flow_count,1364,ok,TWSE T86,2026-11-23,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-23,taiex,36811.89,ok,TWSE FMTQIK,2026-11-23,
+2026-11-23,taiex_change,778.6,ok,TWSE FMTQIK,2026-11-23,
+2026-11-23,taiex_change_pct,0.021607796568117982,ok,TWSE FMTQIK,2026-11-23,
+2026-11-23,taiex_high,37108.2,ok,TWSE MI_5MINS_HIST,2026-11-23,
+2026-11-23,taiex_low,35442.41,ok,TWSE MI_5MINS_HIST,2026-11-23,
+2026-11-23,taiex_open,35899.48,ok,TWSE MI_5MINS_HIST,2026-11-23,
+2026-11-23,trust_futures_net_oi,93565.0,ok,期交所 三大法人-區分各期貨契約,2026-11-23,
+2026-11-23,trust_net_100m,-41.55,ok,TWSE BFI82U,2026-11-23,
+2026-11-23,txo_pc_oi_pct,30.9,ok,TAIFEX 選擇權買賣權比,2026-11-23,
+2026-11-23,txo_pc_volume_pct,54.21,ok,TAIFEX 選擇權買賣權比,2026-11-23,
+2026-11-23,unchanged,72.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-23,
+2026-11-23,us10y,4.9120001792907715,stale,Yahoo Finance ^TNX,2026-11-20,美股資料為 2026-11-20，較預期的 2026-11-22 舊 2 天（休市或缺值）
+2026-11-23,us10y_latest,4.918000221252441,ok,Yahoo Finance ^TNX,2026-11-23,最新已收完的美股時段
+2026-11-23,wave_cumulative_100m,-2476.18,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,wave_days,6,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,wave_direction,sell,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,wave_start,2026-11-16,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-23,window_days,60,ok,marketflow,2026-11-23,由最近 60 個交易日的序列推導
+2026-11-24,advance_ratio_pct,97.59,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-24,
+2026-11-24,advancing,1053.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-24,
+2026-11-24,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,avg_buy_wave_days,2.4,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,avg_sell_wave_cumulative_100m,-4201.014,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,avg_sell_wave_days,6.0,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,completed_buy_waves,5,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,completed_sell_waves,5,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,dealer_futures_net_oi,-233.0,ok,期交所 三大法人-區分各期貨契約,2026-11-24,
+2026-11-24,dealer_net_100m,-810.25,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,declining,26.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-24,
+2026-11-24,foreign_futures_long_oi,12852.0,ok,期交所 三大法人-區分各期貨契約,2026-11-24,
+2026-11-24,foreign_futures_net_oi,-103182.0,ok,期交所 三大法人-區分各期貨契約,2026-11-24,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-24,foreign_futures_oi_change_5d,-3744.0,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,foreign_futures_short_oi,116034.0,ok,期交所 三大法人-區分各期貨契約,2026-11-24,
+2026-11-24,foreign_net_100m,-503.9,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,gap_to_resistance_pct,0.24541359117798434,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,institutional_net_100m,-1216.52,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,latest_close,40122.35,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,limit_down,4.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-24,
+2026-11-24,limit_up,335.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-24,
+2026-11-24,margin_balance_100m,4535.05173,ok,TWSE MI_MARGN,2026-11-24,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-24,margin_change_100m,196.9765,ok,TWSE MI_MARGN,2026-11-24,
+2026-11-24,margin_change_2d_100m,-727.9930299999996,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,margin_prev_100m,4338.07523,ok,TWSE MI_MARGN,2026-11-24,
+2026-11-24,market_foreign_net_100m,-503.9,ok,TWSE BFI82U,2026-11-24,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-24,market_turnover_100m,4325.59877529,ok,TWSE FMTQIK,2026-11-24,
+2026-11-24,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,max_buy_wave_days,5,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,resistance_close,49822.55,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,resistance_date,2026-10-06,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,resistance_high,49968.92,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,resistance_high_date,2026-10-06,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,sox_latest_session_ret,-0.07880119733192448,ok,Yahoo Finance ^SOX,2026-11-24,最新已收完的美股時段，對應明日展望燈號
+2026-11-24,sox_prev_session_ret,0.14026846152023675,ok,Yahoo Finance ^SOX,2026-11-23,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-24,stock_flow_count,1337,ok,TWSE T86,2026-11-24,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-24,taiex,40122.35,ok,TWSE FMTQIK,2026-11-24,
+2026-11-24,taiex_change,3310.46,ok,TWSE FMTQIK,2026-11-24,
+2026-11-24,taiex_change_pct,0.08992909627840352,ok,TWSE FMTQIK,2026-11-24,
+2026-11-24,taiex_high,40180.38,ok,TWSE MI_5MINS_HIST,2026-11-24,
+2026-11-24,taiex_low,39148.91,ok,TWSE MI_5MINS_HIST,2026-11-24,
+2026-11-24,taiex_open,39148.91,ok,TWSE MI_5MINS_HIST,2026-11-24,
+2026-11-24,trust_futures_net_oi,98014.0,ok,期交所 三大法人-區分各期貨契約,2026-11-24,
+2026-11-24,trust_net_100m,97.63,ok,TWSE BFI82U,2026-11-24,
+2026-11-24,txo_pc_oi_pct,45.96,ok,TAIFEX 選擇權買賣權比,2026-11-24,
+2026-11-24,txo_pc_volume_pct,65.3,ok,TAIFEX 選擇權買賣權比,2026-11-24,
+2026-11-24,unchanged,6.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-24,
+2026-11-24,us10y,4.918000221252441,ok,Yahoo Finance ^TNX,2026-11-23,
+2026-11-24,us10y_latest,4.9039998054504395,ok,Yahoo Finance ^TNX,2026-11-24,最新已收完的美股時段
+2026-11-24,wave_cumulative_100m,-2980.08,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,wave_days,7,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,wave_direction,sell,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,wave_start,2026-11-16,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-24,window_days,60,ok,marketflow,2026-11-24,由最近 60 個交易日的序列推導
+2026-11-25,advance_ratio_pct,3.64,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-25,
+2026-11-25,advancing,39.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-25,
+2026-11-25,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,avg_buy_wave_days,2.4,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,avg_sell_wave_cumulative_100m,-4201.014,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,avg_sell_wave_days,6.0,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,completed_buy_waves,5,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,completed_sell_waves,5,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,dealer_futures_net_oi,-651.0,ok,期交所 三大法人-區分各期貨契約,2026-11-25,
+2026-11-25,dealer_net_100m,-128.33,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,declining,1033.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-25,
+2026-11-25,foreign_futures_long_oi,11439.0,ok,期交所 三大法人-區分各期貨契約,2026-11-25,
+2026-11-25,foreign_futures_net_oi,-105709.0,ok,期交所 三大法人-區分各期貨契約,2026-11-25,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-25,foreign_futures_oi_change_5d,-6490.0,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,foreign_futures_short_oi,117148.0,ok,期交所 三大法人-區分各期貨契約,2026-11-25,
+2026-11-25,foreign_net_100m,-1236.55,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,gap_to_resistance_pct,0.3082434207443141,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,institutional_net_100m,-814.53,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,latest_close,38195.43,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,limit_down,46.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-25,
+2026-11-25,limit_up,4.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-25,
+2026-11-25,margin_balance_100m,4341.37987,ok,TWSE MI_MARGN,2026-11-25,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-25,margin_change_100m,-193.67026,ok,TWSE MI_MARGN,2026-11-25,
+2026-11-25,margin_change_2d_100m,3.304639999999381,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,margin_prev_100m,4535.05013,ok,TWSE MI_MARGN,2026-11-25,
+2026-11-25,market_foreign_net_100m,-1236.55,ok,TWSE BFI82U,2026-11-25,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-25,market_turnover_100m,12297.61968894,ok,TWSE FMTQIK,2026-11-25,
+2026-11-25,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,max_buy_wave_days,5,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,resistance_close,49822.55,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,resistance_date,2026-10-06,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,resistance_high,49968.92,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,resistance_high_date,2026-10-06,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,sox_latest_session_ret,-0.006525858866402445,ok,Yahoo Finance ^SOX,2026-11-25,最新已收完的美股時段，對應明日展望燈號
+2026-11-25,sox_prev_session_ret,-0.07880119733192448,ok,Yahoo Finance ^SOX,2026-11-24,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-25,stock_flow_count,1353,ok,TWSE T86,2026-11-25,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-25,taiex,38195.43,ok,TWSE FMTQIK,2026-11-25,
+2026-11-25,taiex_change,-1926.92,ok,TWSE FMTQIK,2026-11-25,
+2026-11-25,taiex_change_pct,-0.04802610016611689,ok,TWSE FMTQIK,2026-11-25,
+2026-11-25,taiex_high,39983.91,ok,TWSE MI_5MINS_HIST,2026-11-25,
+2026-11-25,taiex_low,36681.9,ok,TWSE MI_5MINS_HIST,2026-11-25,
+2026-11-25,taiex_open,39983.91,ok,TWSE MI_5MINS_HIST,2026-11-25,
+2026-11-25,trust_futures_net_oi,100918.0,ok,期交所 三大法人-區分各期貨契約,2026-11-25,
+2026-11-25,trust_net_100m,550.35,ok,TWSE BFI82U,2026-11-25,
+2026-11-25,txo_pc_oi_pct,39.84,ok,TAIFEX 選擇權買賣權比,2026-11-25,
+2026-11-25,txo_pc_volume_pct,84.13,ok,TAIFEX 選擇權買賣權比,2026-11-25,
+2026-11-25,unchanged,14.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-25,
+2026-11-25,us10y,4.9039998054504395,ok,Yahoo Finance ^TNX,2026-11-24,
+2026-11-25,us10y_latest,4.9039998054504395,stale,Yahoo Finance ^TNX,2026-11-24,最新已收完的美股時段
+2026-11-25,wave_cumulative_100m,-4216.63,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,wave_days,8,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,wave_direction,sell,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,wave_start,2026-11-16,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-25,window_days,60,ok,marketflow,2026-11-25,由最近 60 個交易日的序列推導
+2026-11-26,advance_ratio_pct,92.13,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-26,
+2026-11-26,advancing,971.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-26,
+2026-11-26,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,avg_buy_wave_days,2.4,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,avg_sell_wave_cumulative_100m,-4201.014,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,avg_sell_wave_days,6.0,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,completed_buy_waves,5,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,completed_sell_waves,5,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,dealer_futures_net_oi,-2410.0,ok,期交所 三大法人-區分各期貨契約,2026-11-26,
+2026-11-26,dealer_net_100m,128.65,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,declining,83.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-26,
+2026-11-26,foreign_futures_long_oi,9083.0,ok,期交所 三大法人-區分各期貨契約,2026-11-26,
+2026-11-26,foreign_futures_net_oi,-106275.0,ok,期交所 三大法人-區分各期貨契約,2026-11-26,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-26,foreign_futures_oi_change_5d,-8412.0,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,foreign_futures_short_oi,115358.0,ok,期交所 三大法人-區分各期貨契約,2026-11-26,
+2026-11-26,foreign_net_100m,-491.81,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,gap_to_resistance_pct,0.27628633261144253,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,institutional_net_100m,-151.03,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,latest_close,39151.81,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,limit_down,3.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-26,
+2026-11-26,limit_up,57.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-26,
+2026-11-26,margin_balance_100m,4344.84476,ok,TWSE MI_MARGN,2026-11-26,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-26,margin_change_100m,3.46489,ok,TWSE MI_MARGN,2026-11-26,
+2026-11-26,margin_change_2d_100m,-190.20697000000018,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,margin_prev_100m,4341.37987,ok,TWSE MI_MARGN,2026-11-26,
+2026-11-26,market_foreign_net_100m,-491.81,ok,TWSE BFI82U,2026-11-26,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-26,market_turnover_100m,8453.36632675,ok,TWSE FMTQIK,2026-11-26,
+2026-11-26,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,max_buy_wave_days,5,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,resistance_close,49822.55,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,resistance_date,2026-10-06,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,resistance_high,49968.92,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,resistance_high_date,2026-10-06,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,sox_latest_session_ret,-0.006525858866402445,stale,Yahoo Finance ^SOX,2026-11-25,最新已收完的美股時段，對應明日展望燈號
+2026-11-26,sox_prev_session_ret,-0.006525858866402445,ok,Yahoo Finance ^SOX,2026-11-25,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-26,stock_flow_count,1357,ok,TWSE T86,2026-11-26,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-26,taiex,39151.81,ok,TWSE FMTQIK,2026-11-26,
+2026-11-26,taiex_change,956.38,ok,TWSE FMTQIK,2026-11-26,
+2026-11-26,taiex_change_pct,0.025039121172349677,ok,TWSE FMTQIK,2026-11-26,
+2026-11-26,taiex_high,39459.95,ok,TWSE MI_5MINS_HIST,2026-11-26,
+2026-11-26,taiex_low,38435.99,ok,TWSE MI_5MINS_HIST,2026-11-26,
+2026-11-26,taiex_open,38435.99,ok,TWSE MI_5MINS_HIST,2026-11-26,
+2026-11-26,trust_futures_net_oi,104920.0,ok,期交所 三大法人-區分各期貨契約,2026-11-26,
+2026-11-26,trust_net_100m,212.13,ok,TWSE BFI82U,2026-11-26,
+2026-11-26,txo_pc_oi_pct,52.53,ok,TAIFEX 選擇權買賣權比,2026-11-26,
+2026-11-26,txo_pc_volume_pct,85.91,ok,TAIFEX 選擇權買賣權比,2026-11-26,
+2026-11-26,unchanged,32.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-26,
+2026-11-26,us10y,4.8480000495910645,ok,Yahoo Finance ^TNX,2026-11-25,
+2026-11-26,us10y_latest,4.8480000495910645,stale,Yahoo Finance ^TNX,2026-11-25,最新已收完的美股時段
+2026-11-26,wave_cumulative_100m,-4708.44,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,wave_days,9,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,wave_direction,sell,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,wave_start,2026-11-16,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-26,window_days,60,ok,marketflow,2026-11-26,由最近 60 個交易日的序列推導
+2026-11-27,advance_ratio_pct,44.29,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-27,
+2026-11-27,advancing,438.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-27,
+2026-11-27,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,avg_buy_wave_days,2.4,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,avg_sell_wave_cumulative_100m,-4638.15,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,avg_sell_wave_days,6.25,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,completed_buy_waves,5,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,completed_sell_waves,4,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,dealer_futures_net_oi,-3566.0,ok,期交所 三大法人-區分各期貨契約,2026-11-27,
+2026-11-27,dealer_net_100m,-1.95,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,declining,551.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-27,
+2026-11-27,foreign_futures_long_oi,7862.0,ok,期交所 三大法人-區分各期貨契約,2026-11-27,
+2026-11-27,foreign_futures_net_oi,-107503.0,ok,期交所 三大法人-區分各期貨契約,2026-11-27,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-27,foreign_futures_oi_change_5d,-8412.0,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,foreign_futures_short_oi,115365.0,ok,期交所 三大法人-區分各期貨契約,2026-11-27,
+2026-11-27,foreign_net_100m,-296.28,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,gap_to_resistance_pct,0.27121243266015527,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,institutional_net_100m,-213.03,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,latest_close,39308.08,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,limit_down,5.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-27,
+2026-11-27,limit_up,20.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-27,
+2026-11-27,margin_balance_100m,4301.71978,ok,TWSE MI_MARGN,2026-11-27,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-27,margin_change_100m,-43.12498,ok,TWSE MI_MARGN,2026-11-27,
+2026-11-27,margin_change_2d_100m,-39.6600899999994,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,margin_prev_100m,4344.84476,ok,TWSE MI_MARGN,2026-11-27,
+2026-11-27,market_foreign_net_100m,-296.28,ok,TWSE BFI82U,2026-11-27,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-27,market_turnover_100m,6946.60790531,ok,TWSE FMTQIK,2026-11-27,
+2026-11-27,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,max_buy_wave_days,5,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,resistance_close,49822.55,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,resistance_date,2026-10-06,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,resistance_high,49968.92,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,resistance_high_date,2026-10-06,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,sox_latest_session_ret,0.046935175361698445,ok,Yahoo Finance ^SOX,2026-11-27,最新已收完的美股時段，對應明日展望燈號
+2026-11-27,sox_prev_session_ret,-0.006525858866402445,stale,Yahoo Finance ^SOX,2026-11-25,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-27,stock_flow_count,1351,ok,TWSE T86,2026-11-27,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-27,taiex,39308.08,ok,TWSE FMTQIK,2026-11-27,
+2026-11-27,taiex_change,156.27,ok,TWSE FMTQIK,2026-11-27,
+2026-11-27,taiex_change_pct,0.003991386349698775,ok,TWSE FMTQIK,2026-11-27,
+2026-11-27,taiex_high,39495.41,ok,TWSE MI_5MINS_HIST,2026-11-27,
+2026-11-27,taiex_low,38890.53,ok,TWSE MI_5MINS_HIST,2026-11-27,
+2026-11-27,taiex_open,39168.57,ok,TWSE MI_5MINS_HIST,2026-11-27,
+2026-11-27,trust_futures_net_oi,104355.0,ok,期交所 三大法人-區分各期貨契約,2026-11-27,
+2026-11-27,trust_net_100m,85.21,ok,TWSE BFI82U,2026-11-27,
+2026-11-27,txo_pc_oi_pct,46.67,ok,TAIFEX 選擇權買賣權比,2026-11-27,
+2026-11-27,txo_pc_volume_pct,82.07,ok,TAIFEX 選擇權買賣權比,2026-11-27,
+2026-11-27,unchanged,97.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-27,
+2026-11-27,us10y,4.8480000495910645,stale,Yahoo Finance ^TNX,2026-11-25,美股資料為 2026-11-25，較預期的 2026-11-26 舊 1 天（休市或缺值）
+2026-11-27,us10y_latest,4.935999870300293,ok,Yahoo Finance ^TNX,2026-11-27,最新已收完的美股時段
+2026-11-27,wave_cumulative_100m,-5004.72,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,wave_days,10,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,wave_direction,sell,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,wave_start,2026-11-16,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-27,window_days,60,ok,marketflow,2026-11-27,由最近 60 個交易日的序列推導
+2026-11-28,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-28,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-28,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,avg_buy_wave_days,2.4,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,avg_sell_wave_cumulative_100m,-4638.15,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,avg_sell_wave_days,6.25,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,completed_buy_waves,5,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,completed_sell_waves,4,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-28,foreign_futures_oi_change_5d,,missing,marketflow,,歷史序列不足
+2026-11-28,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,gap_to_resistance_pct,0.27121243266015527,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,latest_close,39308.08,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-28,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-28,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-28,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-11-28,margin_change_2d_100m,-39.6600899999994,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-11-28,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-28,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-28,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,max_buy_wave_days,5,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,resistance_close,49822.55,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,resistance_date,2026-10-06,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,resistance_high,49968.92,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,resistance_high_date,2026-10-06,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,sox_latest_session_ret,0.046935175361698445,stale,Yahoo Finance ^SOX,2026-11-27,最新已收完的美股時段，對應明日展望燈號
+2026-11-28,sox_prev_session_ret,0.046935175361698445,ok,Yahoo Finance ^SOX,2026-11-27,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-28,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-11-28,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-28,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-28,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-11-28,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-28,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-28,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-11-28,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-11-28,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-28,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-11-28,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-11-28,us10y,4.935999870300293,ok,Yahoo Finance ^TNX,2026-11-27,
+2026-11-28,us10y_latest,4.935999870300293,stale,Yahoo Finance ^TNX,2026-11-27,最新已收完的美股時段
+2026-11-28,wave_cumulative_100m,-5004.72,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,wave_days,10,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,wave_direction,sell,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,wave_start,2026-11-16,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-28,window_days,60,ok,marketflow,2026-11-28,由最近 60 個交易日的序列推導
+2026-11-30,advance_ratio_pct,77.03,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-30,
+2026-11-30,advancing,788.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-30,
+2026-11-30,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,avg_buy_wave_days,2.4,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,avg_sell_wave_cumulative_100m,-4711.464,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,avg_sell_wave_days,7.0,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,completed_buy_waves,5,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,completed_sell_waves,5,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,dealer_futures_net_oi,-3947.0,ok,期交所 三大法人-區分各期貨契約,2026-11-30,
+2026-11-30,dealer_net_100m,69.93,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,declining,235.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-30,
+2026-11-30,foreign_futures_long_oi,8387.0,ok,期交所 三大法人-區分各期貨契約,2026-11-30,
+2026-11-30,foreign_futures_net_oi,-109983.0,ok,期交所 三大法人-區分各期貨契約,2026-11-30,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-11-30,foreign_futures_oi_change_5d,-6801.0,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,foreign_futures_short_oi,118370.0,ok,期交所 三大法人-區分各期貨契約,2026-11-30,
+2026-11-30,foreign_net_100m,342.55,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,gap_to_resistance_pct,0.21521076957311047,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,institutional_net_100m,536.85,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,latest_close,41119.55,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,limit_down,1.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-30,
+2026-11-30,limit_up,84.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-30,
+2026-11-30,margin_balance_100m,4310.64581,ok,TWSE MI_MARGN,2026-11-30,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-11-30,margin_change_100m,8.92603,ok,TWSE MI_MARGN,2026-11-30,
+2026-11-30,margin_change_2d_100m,8.926029999999628,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,margin_prev_100m,4301.71978,ok,TWSE MI_MARGN,2026-11-30,
+2026-11-30,market_foreign_net_100m,342.55,ok,TWSE BFI82U,2026-11-30,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-11-30,market_turnover_100m,10444.32522234,ok,TWSE FMTQIK,2026-11-30,
+2026-11-30,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,max_buy_wave_days,5,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,resistance_close,49822.55,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,resistance_date,2026-10-06,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,resistance_high,49968.92,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,resistance_high_date,2026-10-06,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,sox_latest_session_ret,0.027430930231989503,ok,Yahoo Finance ^SOX,2026-11-30,最新已收完的美股時段，對應明日展望燈號
+2026-11-30,sox_prev_session_ret,0.046935175361698445,stale,Yahoo Finance ^SOX,2026-11-27,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-11-30,stock_flow_count,1338,ok,TWSE T86,2026-11-30,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-11-30,taiex,41119.55,ok,TWSE FMTQIK,2026-11-30,
+2026-11-30,taiex_change,1811.47,ok,TWSE FMTQIK,2026-11-30,
+2026-11-30,taiex_change_pct,0.04608390946594186,ok,TWSE FMTQIK,2026-11-30,
+2026-11-30,taiex_high,41208.27,ok,TWSE MI_5MINS_HIST,2026-11-30,
+2026-11-30,taiex_low,39904.07,ok,TWSE MI_5MINS_HIST,2026-11-30,
+2026-11-30,taiex_open,39904.07,ok,TWSE MI_5MINS_HIST,2026-11-30,
+2026-11-30,trust_futures_net_oi,106160.0,ok,期交所 三大法人-區分各期貨契約,2026-11-30,
+2026-11-30,trust_net_100m,124.37,ok,TWSE BFI82U,2026-11-30,
+2026-11-30,txo_pc_oi_pct,60.44,ok,TAIFEX 選擇權買賣權比,2026-11-30,
+2026-11-30,txo_pc_volume_pct,97.56,ok,TAIFEX 選擇權買賣權比,2026-11-30,
+2026-11-30,unchanged,59.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-11-30,
+2026-11-30,us10y,4.935999870300293,stale,Yahoo Finance ^TNX,2026-11-27,美股資料為 2026-11-27，較預期的 2026-11-29 舊 2 天（休市或缺值）
+2026-11-30,us10y_latest,4.922999858856201,ok,Yahoo Finance ^TNX,2026-11-30,最新已收完的美股時段
+2026-11-30,wave_cumulative_100m,342.55,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,wave_days,1,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,wave_direction,buy,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,wave_start,2026-11-30,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-11-30,window_days,60,ok,marketflow,2026-11-30,由最近 60 個交易日的序列推導
+2026-12-01,advance_ratio_pct,67.67,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-01,
+2026-12-01,advancing,676.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-01,
+2026-12-01,avg_buy_wave_cumulative_100m,748.2760000000001,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,avg_buy_wave_days,2.4,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,avg_sell_wave_cumulative_100m,-4711.464,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,avg_sell_wave_days,7.0,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,completed_buy_waves,5,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,completed_sell_waves,5,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,dealer_futures_net_oi,-3889.0,ok,期交所 三大法人-區分各期貨契約,2026-12-01,
+2026-12-01,dealer_net_100m,2.0,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,declining,323.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-01,
+2026-12-01,foreign_futures_long_oi,8143.0,ok,期交所 三大法人-區分各期貨契約,2026-12-01,
+2026-12-01,foreign_futures_net_oi,-110584.0,ok,期交所 三大法人-區分各期貨契約,2026-12-01,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-01,foreign_futures_oi_change_5d,-4875.0,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,foreign_futures_short_oi,118727.0,ok,期交所 三大法人-區分各期貨契約,2026-12-01,
+2026-12-01,foreign_net_100m,17.61,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,gap_to_resistance_pct,0.20290977091018683,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,institutional_net_100m,265.44,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,latest_close,41540.04,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,limit_down,0.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-01,
+2026-12-01,limit_up,50.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-01,
+2026-12-01,margin_balance_100m,4340.52438,ok,TWSE MI_MARGN,2026-12-01,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-01,margin_change_100m,29.87857,ok,TWSE MI_MARGN,2026-12-01,
+2026-12-01,margin_change_2d_100m,-39.6600899999994,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,margin_prev_100m,4310.64581,ok,TWSE MI_MARGN,2026-12-01,
+2026-12-01,market_foreign_net_100m,17.61,ok,TWSE BFI82U,2026-12-01,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-01,market_turnover_100m,10428.3312243,ok,TWSE FMTQIK,2026-12-01,
+2026-12-01,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,max_buy_wave_days,5,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,resistance_close,49822.55,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,resistance_date,2026-10-06,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,resistance_high,49968.92,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,resistance_high_date,2026-10-06,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,sox_latest_session_ret,0.027430930231989503,stale,Yahoo Finance ^SOX,2026-11-30,最新已收完的美股時段，對應明日展望燈號
+2026-12-01,sox_prev_session_ret,0.027430930231989503,ok,Yahoo Finance ^SOX,2026-11-30,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-01,stock_flow_count,1340,ok,TWSE T86,2026-12-01,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-01,taiex,41540.04,ok,TWSE FMTQIK,2026-12-01,
+2026-12-01,taiex_change,420.49,ok,TWSE FMTQIK,2026-12-01,
+2026-12-01,taiex_change_pct,0.01022603603395465,ok,TWSE FMTQIK,2026-12-01,
+2026-12-01,taiex_high,42291.2,ok,TWSE MI_5MINS_HIST,2026-12-01,
+2026-12-01,taiex_low,41118.57,ok,TWSE MI_5MINS_HIST,2026-12-01,
+2026-12-01,taiex_open,41118.57,ok,TWSE MI_5MINS_HIST,2026-12-01,
+2026-12-01,trust_futures_net_oi,106311.0,ok,期交所 三大法人-區分各期貨契約,2026-12-01,
+2026-12-01,trust_net_100m,245.84,ok,TWSE BFI82U,2026-12-01,
+2026-12-01,txo_pc_oi_pct,72.42,ok,TAIFEX 選擇權買賣權比,2026-12-01,
+2026-12-01,txo_pc_volume_pct,115.84,ok,TAIFEX 選擇權買賣權比,2026-12-01,
+2026-12-01,unchanged,81.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-01,
+2026-12-01,us10y,4.922999858856201,ok,Yahoo Finance ^TNX,2026-11-30,
+2026-12-01,us10y_latest,4.922999858856201,stale,Yahoo Finance ^TNX,2026-11-30,最新已收完的美股時段
+2026-12-01,wave_cumulative_100m,360.16,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,wave_days,2,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,wave_direction,buy,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,wave_start,2026-11-30,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-01,window_days,60,ok,marketflow,2026-12-01,由最近 60 個交易日的序列推導
+2026-12-02,advance_ratio_pct,20.18,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-02,
+2026-12-02,advancing,207.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-02,
+2026-12-02,avg_buy_wave_cumulative_100m,683.59,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,avg_buy_wave_days,2.3333333333333335,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,avg_sell_wave_cumulative_100m,-4711.464,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,avg_sell_wave_days,7.0,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,completed_buy_waves,6,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,completed_sell_waves,5,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,dealer_futures_net_oi,-4141.0,ok,期交所 三大法人-區分各期貨契約,2026-12-02,
+2026-12-02,dealer_net_100m,-56.95,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,declining,819.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-02,
+2026-12-02,foreign_futures_long_oi,7260.0,ok,期交所 三大法人-區分各期貨契約,2026-12-02,
+2026-12-02,foreign_futures_net_oi,-108075.0,ok,期交所 三大法人-區分各期貨契約,2026-12-02,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-02,foreign_futures_oi_change_5d,-1800.0,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,foreign_futures_short_oi,115335.0,ok,期交所 三大法人-區分各期貨契約,2026-12-02,
+2026-12-02,foreign_net_100m,-2.67,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,gap_to_resistance_pct,0.21130873380472845,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,institutional_net_100m,-10.48,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,latest_close,41252.01,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,limit_down,0.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-02,
+2026-12-02,limit_up,15.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-02,
+2026-12-02,margin_balance_100m,4341.79602,ok,TWSE MI_MARGN,2026-12-02,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-02,margin_change_100m,1.27164,ok,TWSE MI_MARGN,2026-12-02,
+2026-12-02,margin_change_2d_100m,31.150209999999788,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,margin_prev_100m,4340.52438,ok,TWSE MI_MARGN,2026-12-02,
+2026-12-02,market_foreign_net_100m,-2.67,ok,TWSE BFI82U,2026-12-02,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-02,market_turnover_100m,10224.52984539,ok,TWSE FMTQIK,2026-12-02,
+2026-12-02,max_buy_wave_cumulative_100m,2022.92,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,max_buy_wave_days,5,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,resistance_close,49822.55,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,resistance_date,2026-10-06,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,resistance_high,49968.92,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,resistance_high_date,2026-10-06,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,sox_latest_session_ret,-0.025942288570585337,ok,Yahoo Finance ^SOX,2026-12-02,最新已收完的美股時段，對應明日展望燈號
+2026-12-02,sox_prev_session_ret,0.04709123074970001,ok,Yahoo Finance ^SOX,2026-12-01,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-02,stock_flow_count,1340,ok,TWSE T86,2026-12-02,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-02,taiex,41252.01,ok,TWSE FMTQIK,2026-12-02,
+2026-12-02,taiex_change,-288.03,ok,TWSE FMTQIK,2026-12-02,
+2026-12-02,taiex_change_pct,-0.006933792071456839,ok,TWSE FMTQIK,2026-12-02,
+2026-12-02,taiex_high,42655.36,ok,TWSE MI_5MINS_HIST,2026-12-02,
+2026-12-02,taiex_low,40884.15,ok,TWSE MI_5MINS_HIST,2026-12-02,
+2026-12-02,taiex_open,42262.38,ok,TWSE MI_5MINS_HIST,2026-12-02,
+2026-12-02,trust_futures_net_oi,104449.0,ok,期交所 三大法人-區分各期貨契約,2026-12-02,
+2026-12-02,trust_net_100m,49.14,ok,TWSE BFI82U,2026-12-02,
+2026-12-02,txo_pc_oi_pct,57.11,ok,TAIFEX 選擇權買賣權比,2026-12-02,
+2026-12-02,txo_pc_volume_pct,97.32,ok,TAIFEX 選擇權買賣權比,2026-12-02,
+2026-12-02,unchanged,56.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-02,
+2026-12-02,us10y,5.053999900817871,ok,Yahoo Finance ^TNX,2026-12-01,
+2026-12-02,us10y_latest,5.053999900817871,stale,Yahoo Finance ^TNX,2026-12-01,最新已收完的美股時段
+2026-12-02,wave_cumulative_100m,-2.67,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,wave_days,1,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,wave_direction,sell,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,wave_start,2026-12-02,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-02,window_days,60,ok,marketflow,2026-12-02,由最近 60 個交易日的序列推導
+2026-12-03,advance_ratio_pct,89.1,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-03,
+2026-12-03,advancing,907.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-03,
+2026-12-03,avg_buy_wave_cumulative_100m,415.724,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,avg_buy_wave_days,1.8,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,avg_sell_wave_cumulative_100m,-3926.6650000000004,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,avg_sell_wave_days,6.0,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,completed_buy_waves,5,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,completed_sell_waves,6,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,dealer_futures_net_oi,-3980.0,ok,期交所 三大法人-區分各期貨契約,2026-12-03,
+2026-12-03,dealer_net_100m,72.3,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,declining,111.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-03,
+2026-12-03,foreign_futures_long_oi,7650.0,ok,期交所 三大法人-區分各期貨契約,2026-12-03,
+2026-12-03,foreign_futures_net_oi,-106688.0,ok,期交所 三大法人-區分各期貨契約,2026-12-03,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-03,foreign_futures_oi_change_5d,815.0,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,foreign_futures_short_oi,114338.0,ok,期交所 三大法人-區分各期貨契約,2026-12-03,
+2026-12-03,foreign_net_100m,363.21,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,gap_to_resistance_pct,0.18851682880587517,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,institutional_net_100m,526.47,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,latest_close,42043.09,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,limit_down,1.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-03,
+2026-12-03,limit_up,47.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-03,
+2026-12-03,margin_balance_100m,4378.91916,ok,TWSE MI_MARGN,2026-12-03,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-03,margin_change_100m,37.12338,ok,TWSE MI_MARGN,2026-12-03,
+2026-12-03,margin_change_2d_100m,38.39478000000054,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,margin_prev_100m,4341.79578,ok,TWSE MI_MARGN,2026-12-03,
+2026-12-03,market_foreign_net_100m,363.21,ok,TWSE BFI82U,2026-12-03,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-03,market_turnover_100m,7798.94794786,ok,TWSE FMTQIK,2026-12-03,
+2026-12-03,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,max_buy_wave_days,4,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,resistance_close,49822.55,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,resistance_date,2026-10-06,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,resistance_high,49968.92,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,resistance_high_date,2026-10-06,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,sox_latest_session_ret,-0.025942288570585337,stale,Yahoo Finance ^SOX,2026-12-02,最新已收完的美股時段，對應明日展望燈號
+2026-12-03,sox_prev_session_ret,-0.025942288570585337,ok,Yahoo Finance ^SOX,2026-12-02,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-03,stock_flow_count,1337,ok,TWSE T86,2026-12-03,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-03,taiex,42043.09,ok,TWSE FMTQIK,2026-12-03,
+2026-12-03,taiex_change,791.08,ok,TWSE FMTQIK,2026-12-03,
+2026-12-03,taiex_change_pct,0.01917676253835874,ok,TWSE FMTQIK,2026-12-03,
+2026-12-03,taiex_high,42212.98,ok,TWSE MI_5MINS_HIST,2026-12-03,
+2026-12-03,taiex_low,41034.21,ok,TWSE MI_5MINS_HIST,2026-12-03,
+2026-12-03,taiex_open,41212.15,ok,TWSE MI_5MINS_HIST,2026-12-03,
+2026-12-03,trust_futures_net_oi,105536.0,ok,期交所 三大法人-區分各期貨契約,2026-12-03,
+2026-12-03,trust_net_100m,90.96,ok,TWSE BFI82U,2026-12-03,
+2026-12-03,txo_pc_oi_pct,71.83,ok,TAIFEX 選擇權買賣權比,2026-12-03,
+2026-12-03,txo_pc_volume_pct,120.91,ok,TAIFEX 選擇權買賣權比,2026-12-03,
+2026-12-03,unchanged,64.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-03,
+2026-12-03,us10y,5.053999900817871,stale,Yahoo Finance ^TNX,2026-12-01,美股資料為 2026-12-01，較預期的 2026-12-02 舊 1 天（休市或缺值）
+2026-12-03,us10y_latest,5.053999900817871,stale,Yahoo Finance ^TNX,2026-12-01,最新已收完的美股時段
+2026-12-03,wave_cumulative_100m,363.21,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,wave_days,1,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,wave_direction,buy,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,wave_start,2026-12-03,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-03,window_days,60,ok,marketflow,2026-12-03,由最近 60 個交易日的序列推導
+2026-12-04,advance_ratio_pct,27.78,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-04,
+2026-12-04,advancing,275.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-04,
+2026-12-04,avg_buy_wave_cumulative_100m,406.97166666666664,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,avg_buy_wave_days,1.6666666666666667,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,avg_sell_wave_cumulative_100m,-3926.6650000000004,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,avg_sell_wave_days,6.0,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,completed_buy_waves,6,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,completed_sell_waves,6,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,dealer_futures_net_oi,-1966.0,ok,期交所 三大法人-區分各期貨契約,2026-12-04,
+2026-12-04,dealer_net_100m,-49.21,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,declining,715.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-04,
+2026-12-04,foreign_futures_long_oi,7311.0,ok,期交所 三大法人-區分各期貨契約,2026-12-04,
+2026-12-04,foreign_futures_net_oi,-103586.0,ok,期交所 三大法人-區分各期貨契約,2026-12-04,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-04,foreign_futures_oi_change_5d,815.0,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,foreign_futures_short_oi,110897.0,ok,期交所 三大法人-區分各期貨契約,2026-12-04,
+2026-12-04,foreign_net_100m,-412.18,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,gap_to_resistance_pct,0.2198412927033019,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,institutional_net_100m,-387.34,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,latest_close,40963.46,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,limit_down,0.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-04,
+2026-12-04,limit_up,17.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-04,
+2026-12-04,margin_balance_100m,4369.8112,ok,TWSE MI_MARGN,2026-12-04,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-04,margin_change_100m,-9.10869,ok,TWSE MI_MARGN,2026-12-04,
+2026-12-04,margin_change_2d_100m,28.015180000000328,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,margin_prev_100m,4378.91989,ok,TWSE MI_MARGN,2026-12-04,
+2026-12-04,market_foreign_net_100m,-412.18,ok,TWSE BFI82U,2026-12-04,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-04,market_turnover_100m,8833.7174883,ok,TWSE FMTQIK,2026-12-04,
+2026-12-04,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,max_buy_wave_days,4,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,resistance_close,49822.55,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,resistance_date,2026-10-06,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,resistance_high,49968.92,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,resistance_high_date,2026-10-06,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,sox_latest_session_ret,0.03900467881259617,stale,Yahoo Finance ^SOX,2026-12-03,最新已收完的美股時段，對應明日展望燈號
+2026-12-04,sox_prev_session_ret,0.03900467881259617,ok,Yahoo Finance ^SOX,2026-12-03,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-04,stock_flow_count,1324,ok,TWSE T86,2026-12-04,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-04,taiex,40963.46,ok,TWSE FMTQIK,2026-12-04,
+2026-12-04,taiex_change,-1079.63,ok,TWSE FMTQIK,2026-12-04,
+2026-12-04,taiex_change_pct,-0.025679130625270413,ok,TWSE FMTQIK,2026-12-04,
+2026-12-04,taiex_high,42466.63,ok,TWSE MI_5MINS_HIST,2026-12-04,
+2026-12-04,taiex_low,40937.9,ok,TWSE MI_5MINS_HIST,2026-12-04,
+2026-12-04,taiex_open,42348.64,ok,TWSE MI_5MINS_HIST,2026-12-04,
+2026-12-04,trust_futures_net_oi,101523.0,ok,期交所 三大法人-區分各期貨契約,2026-12-04,
+2026-12-04,trust_net_100m,74.05,ok,TWSE BFI82U,2026-12-04,
+2026-12-04,txo_pc_oi_pct,57.9,ok,TAIFEX 選擇權買賣權比,2026-12-04,
+2026-12-04,txo_pc_volume_pct,99.04,ok,TAIFEX 選擇權買賣權比,2026-12-04,
+2026-12-04,unchanged,86.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-04,
+2026-12-04,us10y,5.076000213623047,ok,Yahoo Finance ^TNX,2026-12-03,
+2026-12-04,us10y_latest,5.076000213623047,stale,Yahoo Finance ^TNX,2026-12-03,最新已收完的美股時段
+2026-12-04,wave_cumulative_100m,-412.18,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,wave_days,1,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,wave_direction,sell,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,wave_start,2026-12-04,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-04,window_days,60,ok,marketflow,2026-12-04,由最近 60 個交易日的序列推導
+2026-12-05,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-05,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-05,avg_buy_wave_cumulative_100m,406.97166666666664,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,avg_buy_wave_days,1.6666666666666667,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,avg_sell_wave_cumulative_100m,-3926.6650000000004,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,avg_sell_wave_days,6.0,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,completed_buy_waves,6,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,completed_sell_waves,6,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-05,foreign_futures_oi_change_5d,,missing,marketflow,,歷史序列不足
+2026-12-05,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,gap_to_resistance_pct,0.2198412927033019,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,latest_close,40963.46,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-05,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-05,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-12-05,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-12-05,margin_change_2d_100m,28.015180000000328,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-12-05,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-05,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-05,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,max_buy_wave_days,4,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,resistance_close,49822.55,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,resistance_date,2026-10-06,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,resistance_high,49968.92,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,resistance_high_date,2026-10-06,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,sox_latest_session_ret,-0.0639663084967359,stale,Yahoo Finance ^SOX,2026-12-04,最新已收完的美股時段，對應明日展望燈號
+2026-12-05,sox_prev_session_ret,-0.0639663084967359,ok,Yahoo Finance ^SOX,2026-12-04,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-05,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-12-05,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-05,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-05,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-05,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-12-05,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-12-05,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-12-05,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-05,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-12-05,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-12-05,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-05,us10y,5.021999835968018,ok,Yahoo Finance ^TNX,2026-12-04,
+2026-12-05,us10y_latest,5.021999835968018,stale,Yahoo Finance ^TNX,2026-12-04,最新已收完的美股時段
+2026-12-05,wave_cumulative_100m,-412.18,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,wave_days,1,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,wave_direction,sell,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,wave_start,2026-12-04,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-05,window_days,60,ok,marketflow,2026-12-05,由最近 60 個交易日的序列推導
+2026-12-07,advance_ratio_pct,8.09,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-07,
+2026-12-07,advancing,85.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-07,
+2026-12-07,avg_buy_wave_cumulative_100m,406.97166666666664,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,avg_buy_wave_days,1.6666666666666667,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,avg_sell_wave_cumulative_100m,-3926.6650000000004,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,avg_sell_wave_days,6.0,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,completed_buy_waves,6,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,completed_sell_waves,6,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,dealer_futures_net_oi,-1920.0,ok,期交所 三大法人-區分各期貨契約,2026-12-07,
+2026-12-07,dealer_net_100m,-32.46,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,declining,966.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-07,
+2026-12-07,foreign_futures_long_oi,9745.0,ok,期交所 三大法人-區分各期貨契約,2026-12-07,
+2026-12-07,foreign_futures_net_oi,-96978.0,ok,期交所 三大法人-區分各期貨契約,2026-12-07,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-07,foreign_futures_oi_change_5d,13606.0,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,foreign_futures_short_oi,106723.0,ok,期交所 三大法人-區分各期貨契約,2026-12-07,
+2026-12-07,foreign_net_100m,-107.07,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,gap_to_resistance_pct,0.2850012909437467,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,institutional_net_100m,-206.77,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,latest_close,38886.28,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,limit_down,54.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-07,
+2026-12-07,limit_up,3.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-07,
+2026-12-07,margin_balance_100m,4276.40528,ok,TWSE MI_MARGN,2026-12-07,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-07,margin_change_100m,-93.4141,ok,TWSE MI_MARGN,2026-12-07,
+2026-12-07,margin_change_2d_100m,-93.40592000000015,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,margin_prev_100m,4369.81938,ok,TWSE MI_MARGN,2026-12-07,
+2026-12-07,market_foreign_net_100m,-107.07,ok,TWSE BFI82U,2026-12-07,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-07,market_turnover_100m,6914.08209105,ok,TWSE FMTQIK,2026-12-07,
+2026-12-07,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,max_buy_wave_days,4,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,resistance_close,49822.55,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,resistance_date,2026-10-06,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,resistance_high,49968.92,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,resistance_high_date,2026-10-06,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,sox_latest_session_ret,-0.039586823236864244,ok,Yahoo Finance ^SOX,2026-12-07,最新已收完的美股時段，對應明日展望燈號
+2026-12-07,sox_prev_session_ret,-0.0639663084967359,stale,Yahoo Finance ^SOX,2026-12-04,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-07,stock_flow_count,1322,ok,TWSE T86,2026-12-07,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-07,taiex,38886.28,ok,TWSE FMTQIK,2026-12-07,
+2026-12-07,taiex_change,-2077.18,ok,TWSE FMTQIK,2026-12-07,
+2026-12-07,taiex_change_pct,-0.05070811889425356,ok,TWSE FMTQIK,2026-12-07,
+2026-12-07,taiex_high,40456.67,ok,TWSE MI_5MINS_HIST,2026-12-07,
+2026-12-07,taiex_low,38886.28,ok,TWSE MI_5MINS_HIST,2026-12-07,
+2026-12-07,taiex_open,40456.67,ok,TWSE MI_5MINS_HIST,2026-12-07,
+2026-12-07,trust_futures_net_oi,97036.0,ok,期交所 三大法人-區分各期貨契約,2026-12-07,
+2026-12-07,trust_net_100m,-67.25,ok,TWSE BFI82U,2026-12-07,
+2026-12-07,txo_pc_oi_pct,54.86,ok,TAIFEX 選擇權買賣權比,2026-12-07,
+2026-12-07,txo_pc_volume_pct,79.43,ok,TAIFEX 選擇權買賣權比,2026-12-07,
+2026-12-07,unchanged,26.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-07,
+2026-12-07,us10y,5.021999835968018,stale,Yahoo Finance ^TNX,2026-12-04,美股資料為 2026-12-04，較預期的 2026-12-06 舊 2 天（休市或缺值）
+2026-12-07,us10y_latest,5.004000186920166,ok,Yahoo Finance ^TNX,2026-12-07,最新已收完的美股時段
+2026-12-07,wave_cumulative_100m,-519.25,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,wave_days,2,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,wave_direction,sell,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,wave_start,2026-12-04,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-07,window_days,60,ok,marketflow,2026-12-07,由最近 60 個交易日的序列推導
+2026-12-08,advance_ratio_pct,78.79,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-08,
+2026-12-08,advancing,795.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-08,
+2026-12-08,avg_buy_wave_cumulative_100m,406.97166666666664,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,avg_buy_wave_days,1.6666666666666667,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,avg_sell_wave_cumulative_100m,-3926.6650000000004,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,avg_sell_wave_days,6.0,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,completed_buy_waves,6,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,completed_sell_waves,6,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,dealer_futures_net_oi,-1790.0,ok,期交所 三大法人-區分各期貨契約,2026-12-08,
+2026-12-08,dealer_net_100m,18.16,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,declining,214.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-08,
+2026-12-08,foreign_futures_long_oi,10551.0,ok,期交所 三大法人-區分各期貨契約,2026-12-08,
+2026-12-08,foreign_futures_net_oi,-97085.0,ok,期交所 三大法人-區分各期貨契約,2026-12-08,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-08,foreign_futures_oi_change_5d,10990.0,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,foreign_futures_short_oi,107636.0,ok,期交所 三大法人-區分各期貨契約,2026-12-08,
+2026-12-08,foreign_net_100m,-249.46,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,gap_to_resistance_pct,0.28201666580718127,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,institutional_net_100m,-282.13,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,latest_close,38976.81,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,limit_down,0.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-08,
+2026-12-08,limit_up,19.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-08,
+2026-12-08,margin_balance_100m,4290.94813,ok,TWSE MI_MARGN,2026-12-08,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-08,margin_change_100m,14.5426,ok,TWSE MI_MARGN,2026-12-08,
+2026-12-08,margin_change_2d_100m,28.015180000000328,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,margin_prev_100m,4276.40553,ok,TWSE MI_MARGN,2026-12-08,
+2026-12-08,market_foreign_net_100m,-249.46,ok,TWSE BFI82U,2026-12-08,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-08,market_turnover_100m,6299.35291773,ok,TWSE FMTQIK,2026-12-08,
+2026-12-08,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,max_buy_wave_days,4,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,resistance_close,49822.55,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,resistance_date,2026-10-06,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,resistance_high,49968.92,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,resistance_high_date,2026-10-06,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,sox_latest_session_ret,-0.006453543975479481,ok,Yahoo Finance ^SOX,2026-12-08,最新已收完的美股時段，對應明日展望燈號
+2026-12-08,sox_prev_session_ret,-0.039586823236864244,ok,Yahoo Finance ^SOX,2026-12-07,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-08,stock_flow_count,1328,ok,TWSE T86,2026-12-08,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-08,taiex,38976.81,ok,TWSE FMTQIK,2026-12-08,
+2026-12-08,taiex_change,90.53,ok,TWSE FMTQIK,2026-12-08,
+2026-12-08,taiex_change_pct,0.002328070465984404,ok,TWSE FMTQIK,2026-12-08,
+2026-12-08,taiex_high,39253.95,ok,TWSE MI_5MINS_HIST,2026-12-08,
+2026-12-08,taiex_low,38243.98,ok,TWSE MI_5MINS_HIST,2026-12-08,
+2026-12-08,taiex_open,38663.35,ok,TWSE MI_5MINS_HIST,2026-12-08,
+2026-12-08,trust_futures_net_oi,96981.0,ok,期交所 三大法人-區分各期貨契約,2026-12-08,
+2026-12-08,trust_net_100m,-50.83,ok,TWSE BFI82U,2026-12-08,
+2026-12-08,txo_pc_oi_pct,50.57,ok,TAIFEX 選擇權買賣權比,2026-12-08,
+2026-12-08,txo_pc_volume_pct,95.05,ok,TAIFEX 選擇權買賣權比,2026-12-08,
+2026-12-08,unchanged,64.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-08,
+2026-12-08,us10y,5.004000186920166,ok,Yahoo Finance ^TNX,2026-12-07,
+2026-12-08,us10y_latest,5.004000186920166,ok,Yahoo Finance ^TNX,2026-12-08,最新已收完的美股時段
+2026-12-08,wave_cumulative_100m,-768.71,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,wave_days,3,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,wave_direction,sell,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,wave_start,2026-12-04,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-08,window_days,60,ok,marketflow,2026-12-08,由最近 60 個交易日的序列推導
+2026-12-09,advance_ratio_pct,29.45,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-09,
+2026-12-09,advancing,293.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-09,
+2026-12-09,avg_buy_wave_cumulative_100m,406.97166666666664,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,avg_buy_wave_days,1.6666666666666667,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,avg_sell_wave_cumulative_100m,-4519.665999999999,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,avg_sell_wave_days,6.8,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,completed_buy_waves,6,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,completed_sell_waves,5,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,dealer_futures_net_oi,-1693.0,ok,期交所 三大法人-區分各期貨契約,2026-12-09,
+2026-12-09,dealer_net_100m,-17.56,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,declining,702.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-09,
+2026-12-09,foreign_futures_long_oi,10842.0,ok,期交所 三大法人-區分各期貨契約,2026-12-09,
+2026-12-09,foreign_futures_net_oi,-97463.0,ok,期交所 三大法人-區分各期貨契約,2026-12-09,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-09,foreign_futures_oi_change_5d,9225.0,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,foreign_futures_short_oi,108305.0,ok,期交所 三大法人-區分各期貨契約,2026-12-09,
+2026-12-09,foreign_net_100m,-357.31,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,gap_to_resistance_pct,0.29341611858581024,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,institutional_net_100m,-353.37,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,latest_close,38633.29,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,limit_down,2.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-09,
+2026-12-09,limit_up,8.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-09,
+2026-12-09,margin_balance_100m,4292.00307,ok,TWSE MI_MARGN,2026-12-09,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-09,margin_change_100m,1.05494,ok,TWSE MI_MARGN,2026-12-09,
+2026-12-09,margin_change_2d_100m,15.597789999999804,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,margin_prev_100m,4290.94813,ok,TWSE MI_MARGN,2026-12-09,
+2026-12-09,market_foreign_net_100m,-357.31,ok,TWSE BFI82U,2026-12-09,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-09,market_turnover_100m,5667.31023392,ok,TWSE FMTQIK,2026-12-09,
+2026-12-09,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,max_buy_wave_days,4,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,resistance_close,49822.55,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,resistance_date,2026-10-06,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,resistance_high,49968.92,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,resistance_high_date,2026-10-06,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,sox_latest_session_ret,0.032944398436768996,ok,Yahoo Finance ^SOX,2026-12-09,最新已收完的美股時段，對應明日展望燈號
+2026-12-09,sox_prev_session_ret,-0.006453543975479481,ok,Yahoo Finance ^SOX,2026-12-08,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-09,stock_flow_count,1331,ok,TWSE T86,2026-12-09,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-09,taiex,38633.29,ok,TWSE FMTQIK,2026-12-09,
+2026-12-09,taiex_change,-343.52,ok,TWSE FMTQIK,2026-12-09,
+2026-12-09,taiex_change_pct,-0.008813445738632792,ok,TWSE FMTQIK,2026-12-09,
+2026-12-09,taiex_high,38967.33,ok,TWSE MI_5MINS_HIST,2026-12-09,
+2026-12-09,taiex_low,38323.2,ok,TWSE MI_5MINS_HIST,2026-12-09,
+2026-12-09,taiex_open,38756.66,ok,TWSE MI_5MINS_HIST,2026-12-09,
+2026-12-09,trust_futures_net_oi,96888.0,ok,期交所 三大法人-區分各期貨契約,2026-12-09,
+2026-12-09,trust_net_100m,21.49,ok,TWSE BFI82U,2026-12-09,
+2026-12-09,txo_pc_oi_pct,52.61,ok,TAIFEX 選擇權買賣權比,2026-12-09,
+2026-12-09,txo_pc_volume_pct,90.92,ok,TAIFEX 選擇權買賣權比,2026-12-09,
+2026-12-09,unchanged,79.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-09,
+2026-12-09,us10y,5.004000186920166,ok,Yahoo Finance ^TNX,2026-12-08,
+2026-12-09,us10y_latest,4.936999797821045,ok,Yahoo Finance ^TNX,2026-12-09,最新已收完的美股時段
+2026-12-09,wave_cumulative_100m,-1126.02,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,wave_days,4,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,wave_direction,sell,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,wave_start,2026-12-04,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-09,window_days,60,ok,marketflow,2026-12-09,由最近 60 個交易日的序列推導
+2026-12-10,advance_ratio_pct,85.47,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-10,
+2026-12-10,advancing,853.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-10,
+2026-12-10,avg_buy_wave_cumulative_100m,406.97166666666664,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,avg_buy_wave_days,1.6666666666666667,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,avg_sell_wave_cumulative_100m,-4519.665999999999,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,avg_sell_wave_days,6.8,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,completed_buy_waves,6,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,completed_sell_waves,5,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,dealer_futures_net_oi,-2287.0,ok,期交所 三大法人-區分各期貨契約,2026-12-10,
+2026-12-10,dealer_net_100m,-4.59,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,declining,145.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-10,
+2026-12-10,foreign_futures_long_oi,9739.0,ok,期交所 三大法人-區分各期貨契約,2026-12-10,
+2026-12-10,foreign_futures_net_oi,-100001.0,ok,期交所 三大法人-區分各期貨契約,2026-12-10,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-10,foreign_futures_oi_change_5d,3585.0,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,foreign_futures_short_oi,109740.0,ok,期交所 三大法人-區分各期貨契約,2026-12-10,
+2026-12-10,foreign_net_100m,-82.98,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,gap_to_resistance_pct,0.2852048810548937,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,institutional_net_100m,-69.14,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,latest_close,38880.12,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,limit_down,0.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-10,
+2026-12-10,limit_up,22.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-10,
+2026-12-10,margin_balance_100m,4334.0343,ok,TWSE MI_MARGN,2026-12-10,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-10,margin_change_100m,42.03123,ok,TWSE MI_MARGN,2026-12-10,
+2026-12-10,margin_change_2d_100m,43.08617000000049,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,margin_prev_100m,4292.00307,ok,TWSE MI_MARGN,2026-12-10,
+2026-12-10,market_foreign_net_100m,-82.98,ok,TWSE BFI82U,2026-12-10,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-10,market_turnover_100m,6063.74928547,ok,TWSE FMTQIK,2026-12-10,
+2026-12-10,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,max_buy_wave_days,4,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,resistance_close,49822.55,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,resistance_date,2026-10-06,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,resistance_high,49968.92,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,resistance_high_date,2026-10-06,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,sox_latest_session_ret,0.032944398436768996,stale,Yahoo Finance ^SOX,2026-12-09,最新已收完的美股時段，對應明日展望燈號
+2026-12-10,sox_prev_session_ret,0.032944398436768996,ok,Yahoo Finance ^SOX,2026-12-09,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-10,stock_flow_count,1321,ok,TWSE T86,2026-12-10,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-10,taiex,38880.12,ok,TWSE FMTQIK,2026-12-10,
+2026-12-10,taiex_change,246.83,ok,TWSE FMTQIK,2026-12-10,
+2026-12-10,taiex_change_pct,0.006389049444145192,ok,TWSE FMTQIK,2026-12-10,
+2026-12-10,taiex_high,39600.83,ok,TWSE MI_5MINS_HIST,2026-12-10,
+2026-12-10,taiex_low,38738.29,ok,TWSE MI_5MINS_HIST,2026-12-10,
+2026-12-10,taiex_open,39108.59,ok,TWSE MI_5MINS_HIST,2026-12-10,
+2026-12-10,trust_futures_net_oi,99181.0,ok,期交所 三大法人-區分各期貨契約,2026-12-10,
+2026-12-10,trust_net_100m,18.43,ok,TWSE BFI82U,2026-12-10,
+2026-12-10,txo_pc_oi_pct,54.83,ok,TAIFEX 選擇權買賣權比,2026-12-10,
+2026-12-10,txo_pc_volume_pct,87.72,ok,TAIFEX 選擇權買賣權比,2026-12-10,
+2026-12-10,unchanged,74.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-10,
+2026-12-10,us10y,4.936999797821045,ok,Yahoo Finance ^TNX,2026-12-09,
+2026-12-10,us10y_latest,4.936999797821045,stale,Yahoo Finance ^TNX,2026-12-09,最新已收完的美股時段
+2026-12-10,wave_cumulative_100m,-1209.0,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,wave_days,5,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,wave_direction,sell,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,wave_start,2026-12-04,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-10,window_days,60,ok,marketflow,2026-12-10,由最近 60 個交易日的序列推導
+2026-12-11,advance_ratio_pct,4.27,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-11,
+2026-12-11,advancing,45.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-11,
+2026-12-11,avg_buy_wave_cumulative_100m,406.97166666666664,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,avg_buy_wave_days,1.6666666666666667,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,avg_sell_wave_cumulative_100m,-4519.665999999999,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,avg_sell_wave_days,6.8,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,completed_buy_waves,6,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,completed_sell_waves,5,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,dealer_futures_net_oi,396.0,ok,期交所 三大法人-區分各期貨契約,2026-12-11,
+2026-12-11,dealer_net_100m,-108.5,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,declining,1009.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-11,
+2026-12-11,foreign_futures_long_oi,11818.0,ok,期交所 三大法人-區分各期貨契約,2026-12-11,
+2026-12-11,foreign_futures_net_oi,-96653.0,ok,期交所 三大法人-區分各期貨契約,2026-12-11,負值為淨空單；淨空擴大代表外資對後市偏空避險
+2026-12-11,foreign_futures_oi_change_5d,3585.0,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,foreign_futures_short_oi,108471.0,ok,期交所 三大法人-區分各期貨契約,2026-12-11,
+2026-12-11,foreign_net_100m,-501.88,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,gap_to_resistance_pct,0.35732033044687145,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,institutional_net_100m,-707.54,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,latest_close,36814.39,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,limit_down,75.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-11,
+2026-12-11,limit_up,4.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-11,
+2026-12-11,margin_balance_100m,4238.24097,ok,TWSE MI_MARGN,2026-12-11,融資餘額；散戶槓桿水位，續增而指數收黑為接刀訊號
+2026-12-11,margin_change_100m,-95.79333,ok,TWSE MI_MARGN,2026-12-11,
+2026-12-11,margin_change_2d_100m,-53.76209999999992,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,margin_prev_100m,4334.0343,ok,TWSE MI_MARGN,2026-12-11,
+2026-12-11,market_foreign_net_100m,-501.88,ok,TWSE BFI82U,2026-12-11,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-11,market_turnover_100m,6196.78527784,ok,TWSE FMTQIK,2026-12-11,
+2026-12-11,max_buy_wave_cumulative_100m,1260.92,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,max_buy_wave_days,4,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,resistance_close,49822.55,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,resistance_date,2026-10-06,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,resistance_high,49968.92,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,resistance_high_date,2026-10-06,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,sox_latest_session_ret,-0.046942229921536516,stale,Yahoo Finance ^SOX,2026-12-10,最新已收完的美股時段，對應明日展望燈號
+2026-12-11,sox_prev_session_ret,-0.046942229921536516,ok,Yahoo Finance ^SOX,2026-12-10,前一完整美股時段（T-1）的費半漲跌，對應當日燈號
+2026-12-11,stock_flow_count,1355,ok,TWSE T86,2026-12-11,當日有法人交易紀錄的檔數，明細存於 data/stocks/
+2026-12-11,taiex,36814.39,ok,TWSE FMTQIK,2026-12-11,
+2026-12-11,taiex_change,-2065.73,ok,TWSE FMTQIK,2026-12-11,
+2026-12-11,taiex_change_pct,-0.05313075165405868,ok,TWSE FMTQIK,2026-12-11,
+2026-12-11,taiex_high,37758.85,ok,TWSE MI_5MINS_HIST,2026-12-11,
+2026-12-11,taiex_low,36743.82,ok,TWSE MI_5MINS_HIST,2026-12-11,
+2026-12-11,taiex_open,37758.85,ok,TWSE MI_5MINS_HIST,2026-12-11,
+2026-12-11,trust_futures_net_oi,94735.0,ok,期交所 三大法人-區分各期貨契約,2026-12-11,
+2026-12-11,trust_net_100m,-97.16,ok,TWSE BFI82U,2026-12-11,
+2026-12-11,txo_pc_oi_pct,55.75,ok,TAIFEX 選擇權買賣權比,2026-12-11,
+2026-12-11,txo_pc_volume_pct,83.91,ok,TAIFEX 選擇權買賣權比,2026-12-11,
+2026-12-11,unchanged,24.0,ok,TWSE MI_INDEX 漲跌證券數合計,2026-12-11,
+2026-12-11,us10y,4.928999900817871,ok,Yahoo Finance ^TNX,2026-12-10,
+2026-12-11,us10y_latest,4.928999900817871,stale,Yahoo Finance ^TNX,2026-12-10,最新已收完的美股時段
+2026-12-11,wave_cumulative_100m,-1710.88,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,wave_days,6,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,wave_direction,sell,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,wave_start,2026-12-04,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-11,window_days,60,ok,marketflow,2026-12-11,由最近 60 個交易日的序列推導
+2026-12-12,advance_ratio_pct,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-12,advancing,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-12,avg_buy_wave_cumulative_100m,236.18200000000002,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,avg_buy_wave_days,1.2,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,avg_sell_wave_cumulative_100m,-4519.665999999999,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,avg_sell_wave_days,6.8,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,completed_buy_waves,5,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,completed_sell_waves,5,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,dealer_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,declining,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-12,foreign_futures_oi_change_5d,,missing,marketflow,,歷史序列不足
+2026-12-12,foreign_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,gap_to_resistance_pct,0.35732033044687145,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,institutional_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,latest_close,36814.39,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,limit_down,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-12,limit_up,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-12,margin_balance_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-12-12,margin_change_100m,,missing,TWSE MI_MARGN,,
+2026-12-12,margin_change_2d_100m,-53.76209999999992,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,margin_prev_100m,,missing,TWSE MI_MARGN,,當日尚未發布或休市
+2026-12-12,market_foreign_net_100m,,missing,TWSE BFI82U,,上市外資及陸資（不含外資自營商）現貨買賣超
+2026-12-12,market_turnover_100m,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-12,max_buy_wave_cumulative_100m,363.21,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,max_buy_wave_days,2,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,resistance_close,49822.55,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,resistance_date,2026-10-06,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,resistance_high,49968.92,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,resistance_high_date,2026-10-06,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,stock_flow_count,,missing,TWSE T86,,回傳空資料（休市或被限流）
+2026-12-12,taiex,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-12,taiex_change,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-12,taiex_change_pct,,missing,TWSE FMTQIK,,當日無大盤成交資訊（休市或尚未發布）
+2026-12-12,taiex_high,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-12-12,taiex_low,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-12-12,taiex_open,,missing,TWSE MI_5MINS_HIST,,當日無大盤開高低收（休市或尚未發布）
+2026-12-12,trust_net_100m,,missing,TWSE BFI82U,,當日尚未發布或查無資料
+2026-12-12,txo_pc_oi_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-12-12,txo_pc_volume_pct,,missing,TAIFEX 選擇權買賣權比,,當日尚未發布或查無該日
+2026-12-12,unchanged,,missing,TWSE MI_INDEX 漲跌證券數合計,,當日無此列或尚未發布
+2026-12-12,wave_cumulative_100m,-1710.88,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,wave_days,6,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,wave_direction,sell,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,wave_start,2026-12-04,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導
+2026-12-12,window_days,60,ok,marketflow,2026-12-12,由最近 60 個交易日的序列推導

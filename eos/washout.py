@@ -61,7 +61,19 @@ CUMULATIVE_DAYS = 3      # W1 的法人累計天數
 
 
 def rows_from_snapshots(snapshots: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
-    """把每日快照轉成序列，依日期排序。只取 status 為 ok/stale 的值。"""
+    """把每日快照轉成序列，依日期排序。只取 status 為 ok/stale 的值。
+
+    **沒有大盤收盤的快照一律剔除。** 非交易日也會有快照 —— W3 窗的 cron
+    是 UTC 週日到週四，台北時間週六清晨照樣跑一次，於是每個週六都留下
+    一列全空的資料。那一列會毒化三日累計：`cumulative` 只要視窗內有一天
+    缺值就回 None，所以**每個週一、週二的 W1（20 分）都掉了**，
+    2026-12-07 更因為覆蓋率掉到 59 而整天不出分。實測 20 個交易日受害。
+
+    以「有沒有大盤收盤」判斷交易日，與 store.write_series_index 的
+    presence_field 同一條慣例。真正的來源故障（交易日卻抓不到指數）
+    同樣會被剔除，但那種日子會由 W4 回補窗補回來再重算，
+    比讓它連帶毀掉後兩天的分數好。
+    """
     rows: list[dict[str, Any]] = []
     for snap in snapshots:
         fields = snap.get("fields") or {}
@@ -70,6 +82,8 @@ def rows_from_snapshots(snapshots: Iterable[dict[str, Any]]) -> list[dict[str, A
             f = fields.get(field_name)
             row[out_key] = (f.get("value")
                             if f and f.get("status") in ("ok", "stale") else None)
+        if row["close"] is None:
+            continue
         rows.append(row)
     rows.sort(key=lambda r: r["date"])
     return rows
@@ -162,6 +176,14 @@ def rubric_inputs(rows: list[dict[str, Any]], as_of: date) -> dict[str, Any]:
     win = _upto(rows, as_of)
     if not win:
         return {}
+
+    # **as_of 本身不是交易日就什麼都不推導。** rows_from_snapshots 已經把
+    # 非交易日剔除，所以 win[-1] 會是「上一個交易日」—— 若照樣推導下去，
+    # 週六就會拿週五的收盤位置、三日累計算出一個分數並發布出去。
+    # 剔除空列是為了不讓它毒化鄰近日子，不是要讓它借用鄰居的資料。
+    if win[-1]["date"] != as_of.isoformat():
+        return {}
+
     cur = win[-1]
     prev = win[-2] if len(win) > 1 else {}
     out: dict[str, Any] = {}

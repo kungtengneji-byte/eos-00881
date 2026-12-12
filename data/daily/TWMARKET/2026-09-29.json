@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-09-29",
  "first_collected_at": "2026-09-29T05:44:57",
- "updated_at": "2026-10-22T21:14:11",
+ "updated_at": "2026-12-12T15:45:41",
  "windows": [
   "w1",
   "w2",
@@ -305,45 +305,40 @@
   },
   "washout": {
    "rubric_version": "washout-0.2",
-   "eos": null,
-   "raw_eos": 25.423728813559322,
-   "earned": 15.0,
-   "available": 59.0,
-   "coverage_status": "insufficient",
-   "published": false,
-   "rating": null,
-   "missing": [
-    "W1a",
-    "W1b",
-    "W2a",
-    "W5a"
-   ],
+   "eos": 21,
+   "raw_eos": 21.0,
+   "earned": 21.0,
+   "available": 100.0,
+   "coverage_status": "confirmed",
+   "published": true,
+   "rating": "偏派發／風險釋放",
+   "missing": [],
    "dimensions": {
     "W1": {
      "key": "W1",
      "name": "三日法人累計",
-     "earned": null,
-     "available": 0.0,
+     "earned": 3.0,
+     "available": 20.0,
      "max": 20.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W1a",
        "name": "三大法人三日累計",
-       "earned": null,
-       "available": 0.0,
+       "earned": 3.0,
+       "available": 14.0,
        "max": 14.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "-842.6 -> 3"
       },
       {
        "id": "W1b",
        "name": "三日累計買超的法人家數",
-       "earned": null,
-       "available": 0.0,
+       "earned": 0.0,
+       "available": 6.0,
        "max": 6.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "0 -> 0"
       }
      ]
     },
@@ -351,18 +346,18 @@
      "key": "W2",
      "name": "回檔量與市場廣度",
      "earned": 4.0,
-     "available": 6.0,
+     "available": 20.0,
      "max": 20.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W2a",
        "name": "量價配合",
-       "earned": null,
-       "available": 0.0,
+       "earned": 0.0,
+       "available": 14.0,
        "max": 14.0,
-       "scored": false,
-       "detail": "缺值（量比或漲跌方向）"
+       "scored": true,
+       "detail": "down 日 量比 6.33 -> 0"
       },
       {
        "id": "W2b",
@@ -425,19 +420,19 @@
     "W5": {
      "key": "W5",
      "name": "期貨與選擇權",
-     "earned": 1.0,
-     "available": 3.0,
+     "earned": 4.0,
+     "available": 10.0,
      "max": 10.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W5a",
        "name": "外資台指期淨未平倉日變化",
-       "earned": null,
-       "available": 0.0,
+       "earned": 3.0,
+       "available": 7.0,
        "max": 7.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "-1998 -> 3"
       },
       {
        "id": "W5b",
@@ -499,23 +494,27 @@
     }
    },
    "summary": {
-    "headline": "當日可計分項目僅 59/100，依規則不計算 EOS；已取得的項目仍列於下方",
+    "headline": "EOS 21/100，屬「偏派發／風險釋放」（前一交易日無已發布分數，或當日未達發布門檻）",
     "drivers": [],
     "drags": [],
     "evidence": [],
     "quality": [
-     "4 個子項缺值不計分（W1a, W1b, W2a, W5a），EOS 以可得滿分 59 標準化",
      "US10Y 為較舊時點資料"
     ],
-    "watch": [],
-    "text": "當日可計分項目僅 59/100，依規則不計算 EOS；已取得的項目仍列於下方　4 個子項缺值不計分（W1a, W1b, W2a, W5a），EOS 以可得滿分 59 標準化　US10Y 為較舊時點資料"
+    "watch": [
+     "距「中性待確認」（40 分）尚差 19 分"
+    ],
+    "text": "EOS 21/100，屬「偏派發／風險釋放」（前一交易日無已發布分數，或當日未達發布門檻）　資料品質：US10Y 為較舊時點資料　待觀察：距「中性待確認」（40 分）尚差 19 分"
    },
    "inputs": {
     "margin_change_100m": 35.49942,
     "advance_ratio_pct": 38.96,
     "txo_pc_oi_pct": 75.3,
+    "institutional_net_3d_100m": -842.5699999999999,
+    "institutions_buying_3d": 0,
     "close_position": 0.12471400728752333,
     "taiex_direction": "down",
+    "turnover_change_pct": 6.330740326229389,
     "breadth_positive": false,
     "taiex_gt_ma5": false,
     "taiex_ma5": 47866.572,
@@ -523,6 +522,7 @@
     "taiex_ma10": 47002.452000000005,
     "taiex_gt_ma20": true,
     "taiex_ma20": 46820.7985,
+    "foreign_futures_oi_change_1d": -1998.0,
     "institutions_buying": 1,
     "recovered_days_3": 0
    }

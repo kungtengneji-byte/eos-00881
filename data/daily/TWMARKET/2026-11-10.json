@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-11-10",
  "first_collected_at": "2026-11-10T01:34:33",
- "updated_at": "2026-11-10T23:38:27",
+ "updated_at": "2026-12-12T15:45:45",
  "windows": [
   "w1",
   "w2",
@@ -282,43 +282,40 @@
   },
   "washout": {
    "rubric_version": "washout-0.2",
-   "eos": 68,
-   "raw_eos": 67.5,
-   "earned": 54.0,
-   "available": 80.0,
-   "coverage_status": "provisional",
+   "eos": 57,
+   "raw_eos": 56.99999999999999,
+   "earned": 57.0,
+   "available": 100.0,
+   "coverage_status": "confirmed",
    "published": true,
-   "rating": "偏洗盤",
-   "missing": [
-    "W1a",
-    "W1b"
-   ],
+   "rating": "中性待確認",
+   "missing": [],
    "dimensions": {
     "W1": {
      "key": "W1",
      "name": "三日法人累計",
-     "earned": null,
-     "available": 0.0,
+     "earned": 3.0,
+     "available": 20.0,
      "max": 20.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W1a",
        "name": "三大法人三日累計",
-       "earned": null,
-       "available": 0.0,
+       "earned": 1.0,
+       "available": 14.0,
        "max": 14.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "-2157 -> 1"
       },
       {
        "id": "W1b",
        "name": "三日累計買超的法人家數",
-       "earned": null,
-       "available": 0.0,
+       "earned": 2.0,
+       "available": 6.0,
        "max": 6.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "1 -> 2"
       }
      ]
     },
@@ -474,21 +471,22 @@
     }
    },
    "summary": {
-    "headline": "EOS 68/100，屬「偏洗盤」（前一交易日無已發布分數，或當日未達發布門檻）",
+    "headline": "EOS 57/100，屬「中性待確認」（前一交易日無已發布分數，或當日未達發布門檻）",
     "drivers": [],
     "drags": [],
     "evidence": [],
-    "quality": [
-     "2 個子項缺值不計分（W1a, W1b），EOS 以可得滿分 80 標準化",
-     "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "quality": [],
+    "watch": [
+     "距「偏洗盤」（65 分）尚差 8 分"
     ],
-    "watch": [],
-    "text": "EOS 68/100，屬「偏洗盤」（前一交易日無已發布分數，或當日未達發布門檻）　資料品質：2 個子項缺值不計分（W1a, W1b），EOS 以可得滿分 80 標準化；覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "text": "EOS 57/100，屬「中性待確認」（前一交易日無已發布分數，或當日未達發布門檻）　待觀察：距「偏洗盤」（65 分）尚差 8 分"
    },
    "inputs": {
     "margin_change_100m": -32.37009,
     "advance_ratio_pct": 51.72,
     "txo_pc_oi_pct": 66.54,
+    "institutional_net_3d_100m": -2156.98,
+    "institutions_buying_3d": 1,
     "close_position": 0.6483924736087038,
     "taiex_direction": "up",
     "turnover_change_pct": 17.899890286610894,

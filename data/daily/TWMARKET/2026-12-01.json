@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-01",
  "first_collected_at": "2026-12-01T04:25:11",
- "updated_at": "2026-12-02T01:14:20",
+ "updated_at": "2026-12-12T15:45:48",
  "windows": [
   "w1",
   "w2",
@@ -11,9 +11,9 @@
  ],
  "eos": {
   "rubric_version": "market-1.0-draft",
-  "eos": 72,
-  "raw_eos": 71.60515989984286,
-  "earned": 71.6052,
+  "eos": 66,
+  "raw_eos": 66.06514348792346,
+  "earned": 66.0651,
   "available": 100.0,
   "coverage_status": "confirmed",
   "published": true,
@@ -23,7 +23,7 @@
    "LIGHT": {
     "key": "LIGHT",
     "name": "外資續買燈號",
-    "earned": 71.60515989984286,
+    "earned": 66.06514348792346,
     "available": 100.0,
     "max": 100.0,
     "complete": true,
@@ -31,20 +31,20 @@
      {
       "id": "F1",
       "name": "本波連買天數餘裕",
-      "earned": 12.0,
+      "earned": 9.0,
       "available": 15.0,
       "max": 15.0,
       "scored": true,
-      "detail": "1 -> 0.8000 x 15"
+      "detail": "2 -> 0.6000 x 15"
      },
      {
       "id": "F2",
       "name": "本波累計規模餘裕",
-      "earned": 14.86942143040753,
+      "earned": 12.329405018488126,
       "available": 15.0,
       "max": 15.0,
       "scored": true,
-      "detail": "17.61 -> 0.9913 x 15"
+      "detail": "360.16 -> 0.8220 x 15"
      },
      {
       "id": "F3",
@@ -95,28 +95,30 @@
    }
   },
   "summary": {
-   "headline": "燈號 72/100，屬「續買動能明確」，較 11-30 上升 3 分",
+   "headline": "燈號 66/100，屬「續買動能明確」，較 11-30 上升 1 分",
    "drivers": [
-    "F1 本波連買天數餘裕 +12.0",
+    "F5 融資熱度（反向） +2.4",
+    "F3 外資期貨 5 日回補 +1.9",
     "F7 美 10 年期公債殖利率 +0.1"
    ],
    "drags": [
     "F2 本波累計規模餘裕 -0.1",
-    "F6 前一美股費半 -0.6"
+    "F6 前一美股費半 -0.6",
+    "F1 本波連買天數餘裕 -3.0"
    ],
    "evidence": [
-    "F1 本波連買天數餘裕：本波連買天數 1 天",
-    "F6 前一美股費半：費半（前一時段） +2.74%"
+    "F1 本波連買天數餘裕：本波連買天數 2 天",
+    "F5 融資熱度（反向）：融資2日變化 -39.7 億元"
    ],
    "quality": [],
    "watch": [],
-   "text": "燈號 72/100，屬「續買動能明確」，較 11-30 上升 3 分　改善：F1 本波連買天數餘裕 +12.0、F7 美 10 年期公債殖利率 +0.1　拖累：F2 本波累計規模餘裕 -0.1、F6 前一美股費半 -0.6　F1 本波連買天數餘裕：本波連買天數 1 天　F6 前一美股費半：費半（前一時段） +2.74%"
+   "text": "燈號 66/100，屬「續買動能明確」，較 11-30 上升 1 分　改善：F5 融資熱度（反向） +2.4、F3 外資期貨 5 日回補 +1.9、F7 美 10 年期公債殖利率 +0.1　拖累：F2 本波累計規模餘裕 -0.1、F6 前一美股費半 -0.6、F1 本波連買天數餘裕 -3.0　F1 本波連買天數餘裕：本波連買天數 2 天　F5 融資熱度（反向）：融資2日變化 -39.7 億元"
   },
   "outlook": {
    "rubric_version": "market-1.0-draft",
-   "eos": 72,
-   "raw_eos": 71.60515989984286,
-   "earned": 71.6052,
+   "eos": 66,
+   "raw_eos": 66.06514348792346,
+   "earned": 66.0651,
    "available": 100.0,
    "coverage_status": "confirmed",
    "published": true,
@@ -126,7 +128,7 @@
     "LIGHT": {
      "key": "LIGHT",
      "name": "外資續買燈號",
-     "earned": 71.60515989984286,
+     "earned": 66.06514348792346,
      "available": 100.0,
      "max": 100.0,
      "complete": true,
@@ -134,20 +136,20 @@
       {
        "id": "F1",
        "name": "本波連買天數餘裕",
-       "earned": 12.0,
+       "earned": 9.0,
        "available": 15.0,
        "max": 15.0,
        "scored": true,
-       "detail": "1 -> 0.8000 x 15"
+       "detail": "2 -> 0.6000 x 15"
       },
       {
        "id": "F2",
        "name": "本波累計規模餘裕",
-       "earned": 14.86942143040753,
+       "earned": 12.329405018488126,
        "available": 15.0,
        "max": 15.0,
        "scored": true,
-       "detail": "17.61 -> 0.9913 x 15"
+       "detail": "360.16 -> 0.8220 x 15"
       },
       {
        "id": "F3",
@@ -242,21 +244,39 @@
      "gap_pct": 0.16999237362313568
     },
     {
-     "key": "foreign_cost",
-     "label": "前波外資成本",
-     "value": 41540.04,
-     "kind": "資金",
-     "date": null,
-     "basis": "2026-12-01~2026-12-01 買超金額加權的指數平均",
-     "gap_pct": 0.0
-    },
-    {
      "key": "support_1",
      "label": "支撐1　壓力轉支撐",
+     "value": 41208.27,
+     "kind": "K線",
+     "date": "2026-11-30",
+     "basis": "最近被收盤站上的前一日盤中高",
+     "gap_pct": -0.007986752058977364
+    },
+    {
+     "key": "foreign_cost",
+     "label": "前波外資成本",
+     "value": 41140.11,
+     "kind": "資金",
+     "date": null,
+     "basis": "2026-11-30~2026-12-01 買超金額加權的指數平均",
+     "gap_pct": -0.009627582653656708
+    },
+    {
+     "key": "turn_close",
+     "label": "外資轉買首日收盤",
+     "value": 41119.55,
+     "kind": "資金",
+     "date": "2026-11-30",
+     "basis": "最近一段買波的起始日收盤",
+     "gap_pct": -0.010122522751542795
+    },
+    {
+     "key": "support_2",
+     "label": "支撐2　壓力轉支撐",
      "value": 37108.2,
      "kind": "K線",
      "date": "2026-11-23",
-     "basis": "最近被收盤站上的前一日盤中高",
+     "basis": "曾被收盤站上的前高，跌破代表這一段漲勢的結構被破壞",
      "gap_pct": -0.10668839028561372
     },
     {
@@ -272,64 +292,59 @@
   },
   "washout": {
    "rubric_version": "washout-0.2",
-   "eos": null,
-   "raw_eos": 69.49152542372882,
-   "earned": 41.0,
-   "available": 59.0,
-   "coverage_status": "insufficient",
-   "published": false,
-   "rating": null,
-   "missing": [
-    "W1a",
-    "W1b",
-    "W2a",
-    "W5a"
-   ],
+   "eos": 66,
+   "raw_eos": 66.0,
+   "earned": 66.0,
+   "available": 100.0,
+   "coverage_status": "confirmed",
+   "published": true,
+   "rating": "偏洗盤",
+   "missing": [],
    "dimensions": {
     "W1": {
      "key": "W1",
      "name": "三日法人累計",
-     "earned": null,
-     "available": 0.0,
+     "earned": 15.0,
+     "available": 20.0,
      "max": 20.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W1a",
        "name": "三大法人三日累計",
-       "earned": null,
-       "available": 0.0,
+       "earned": 9.0,
+       "available": 14.0,
        "max": 14.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "589.3 -> 9"
       },
       {
        "id": "W1b",
        "name": "三日累計買超的法人家數",
-       "earned": null,
-       "available": 0.0,
+       "earned": 6.0,
+       "available": 6.0,
        "max": 6.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "3 -> 6"
       }
      ]
     },
     "W2": {
      "key": "W2",
      "name": "回檔量與市場廣度",
-     "earned": 6.0,
-     "available": 6.0,
+     "earned": 13.0,
+     "available": 20.0,
      "max": 20.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W2a",
        "name": "量價配合",
-       "earned": null,
-       "available": 0.0,
+       "earned": 7.0,
+       "available": 14.0,
        "max": 14.0,
-       "scored": false,
-       "detail": "缺值（量比或漲跌方向）"
+       "scored": true,
+       "detail": "up 日 量比 -0.153 -> 7"
       },
       {
        "id": "W2b",
@@ -392,19 +407,19 @@
     "W5": {
      "key": "W5",
      "name": "期貨與選擇權",
-     "earned": 1.0,
-     "available": 3.0,
+     "earned": 4.0,
+     "available": 10.0,
      "max": 10.0,
-     "complete": false,
+     "complete": true,
      "items": [
       {
        "id": "W5a",
        "name": "外資台指期淨未平倉日變化",
-       "earned": null,
-       "available": 0.0,
+       "earned": 3.0,
+       "available": 7.0,
        "max": 7.0,
-       "scored": false,
-       "detail": "缺值"
+       "scored": true,
+       "detail": "-601 -> 3"
       },
       {
        "id": "W5b",
@@ -466,29 +481,31 @@
     }
    },
    "summary": {
-    "headline": "當日可計分項目僅 59/100，依規則不計算 EOS；已取得的項目仍列於下方",
+    "headline": "EOS 66/100，屬「偏洗盤」（前一交易日無已發布分數，或當日未達發布門檻）",
     "drivers": [],
     "drags": [],
     "evidence": [],
-    "quality": [
-     "4 個子項缺值不計分（W1a, W1b, W2a, W5a），EOS 以可得滿分 59 標準化"
-    ],
+    "quality": [],
     "watch": [],
-    "text": "當日可計分項目僅 59/100，依規則不計算 EOS；已取得的項目仍列於下方　4 個子項缺值不計分（W1a, W1b, W2a, W5a），EOS 以可得滿分 59 標準化"
+    "text": "EOS 66/100，屬「偏洗盤」（前一交易日無已發布分數，或當日未達發布門檻）"
    },
    "inputs": {
     "margin_change_100m": 29.87857,
     "advance_ratio_pct": 67.67,
     "txo_pc_oi_pct": 72.42,
+    "institutional_net_3d_100m": 589.26,
+    "institutions_buying_3d": 3,
     "close_position": 0.35942283584762635,
     "taiex_direction": "up",
+    "turnover_change_pct": -0.1531357718140466,
     "breadth_positive": true,
     "taiex_gt_ma5": true,
-    "taiex_ma5": 39663.542,
+    "taiex_ma5": 39862.982,
     "taiex_gt_ma10": true,
-    "taiex_ma10": 38987.68,
+    "taiex_ma10": 39090.424,
     "taiex_gt_ma20": true,
-    "taiex_ma20": 40692.3725,
+    "taiex_ma20": 40582.973,
+    "foreign_futures_oi_change_1d": -601.0,
     "institutions_buying": 3,
     "recovered_days_3": 3
    }
@@ -752,7 +769,7 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "wave_days": {
-   "value": 1,
+   "value": 2,
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-01",
@@ -760,7 +777,7 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "wave_cumulative_100m": {
-   "value": 17.61,
+   "value": 360.16,
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-01",
@@ -768,7 +785,7 @@
    "note": "由最近 60 個交易日的序列推導"
   },
   "wave_start": {
-   "value": "2026-12-01",
+   "value": "2026-11-30",
    "source": "marketflow",
    "url": "",
    "as_of": "2026-12-01",

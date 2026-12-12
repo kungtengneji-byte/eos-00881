@@ -12,6 +12,7 @@ from pathlib import Path
 
 import pytest
 
+import collect
 from eos import series as series_mod
 from eos import store
 from eos.models import Field, Status
@@ -244,3 +245,51 @@ def test_days_before_excludes_the_day_itself(tmp_path, monkeypatch):
 def test_days_before_returns_empty_for_the_earliest_day(tmp_path, monkeypatch):
     _fake_snapshots(tmp_path, monkeypatch, DAYS)
     assert store.days_before("X", date(2026, 9, 1), 10) == []
+
+
+# ---------------------------------------------------------------- 月檔快取
+
+def _month_file(tmp_path, last_day: int) -> Path:
+    p = tmp_path / "STOCK_DAY_202612.json"
+    p.write_text(json.dumps({"stat": "OK", "data": [
+        [f"115/12/{d:02d}", "1", "2", "3", "4", "5", "6", "7", "8"]
+        for d in range(1, last_day + 1)]}), encoding="utf-8")
+    return p
+
+
+def test_month_cache_is_refetched_when_it_does_not_reach_the_day(tmp_path, monkeypatch):
+    """回補窗（force=False）必須能更新月檔。
+
+    只用 path.exists() 判斷的話，月檔永遠停在 W1 當天 15:15 抓的那一份，
+    而 TWSE 當天的日線那時常常還沒進去 —— 2026-12-11（週五）的 00881
+    收盤就是這樣在網頁上缺了整個週末。
+    """
+    p = _month_file(tmp_path, 10)
+    monkeypatch.setattr(collect, "month_cache_path", lambda *_: p)
+    calls = []
+    monkeypatch.setattr(collect, "fetch_json",
+                        lambda url: calls.append(url) or {"stat": "OK", "data": []})
+    monkeypatch.setattr(collect, "_throttle_twse", lambda: None)
+
+    collect.ensure_month("00881", date(2026, 12, 10), force=False)
+    assert calls == []                      # 已涵蓋，不重抓
+    collect.ensure_month("00881", date(2026, 12, 11), force=False)
+    assert len(calls) == 1                  # 還沒涵蓋到 12-11，重抓
+
+
+def test_month_cache_is_not_refetched_at_weekends(tmp_path, monkeypatch):
+    """月檔永遠不會有週六日。不排除的話，每個週末的每一次收集都會為
+    00881 加十檔成分股白白重抓十一次 —— 而 TWSE 被打太快時是回傳空資料。
+    """
+    p = _month_file(tmp_path, 11)
+    monkeypatch.setattr(collect, "month_cache_path", lambda *_: p)
+    calls = []
+    monkeypatch.setattr(collect, "fetch_json",
+                        lambda url: calls.append(url) or {"stat": "OK", "data": []})
+    monkeypatch.setattr(collect, "_throttle_twse", lambda: None)
+
+    collect.ensure_month("00881", date(2026, 12, 12), force=False)   # 週六
+    collect.ensure_month("00881", date(2026, 12, 13), force=False)   # 週日
+    assert calls == []
+    collect.ensure_month("00881", date(2026, 12, 14), force=False)   # 週一
+    assert len(calls) == 1
