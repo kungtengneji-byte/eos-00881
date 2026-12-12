@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "days": 30,
  "off_session_fields": [
   "us10y",
@@ -7,7 +7,6 @@
  ],
  "rule": "台股 T 日對應美股 T−1 時段（避免前視偏誤）",
  "shared_us_sessions": [
-  "2026-11-06",
   "2026-11-13",
   "2026-11-20",
   "2026-11-25",
@@ -72,34 +71,6 @@
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-11-07",
-   "us_date": "2026-11-06",
-   "us": {
-    "sox_ret": 0.04207129912011043,
-    "ndx_ret": 0.010875167077935455,
-    "tsm_ret": 0.06326818451354366,
-    "nvda_ret": 0.027753266061345316,
-    "vix": 25.639999389648438,
-    "us10y": 4.859000205993652
-   },
-   "tw": {
-    "taiex_change_pct": null,
-    "market_foreign_net_100m": null
-   },
-   "us_as_of": {
-    "sox_ret": "2026-11-06",
-    "ndx_ret": "2026-11-06",
-    "tsm_ret": "2026-11-06",
-    "nvda_ret": "2026-11-06",
-    "vix": "2026-11-06",
-    "us10y": "2026-11-06"
-   },
-   "off_session": [],
-   "sox_dir": "up",
-   "taiex_dir": null,
-   "agree": null
-  },
   {
    "tw_date": "2026-11-09",
    "us_date": "2026-11-06",
@@ -915,6 +886,36 @@
    "sox_dir": "down",
    "taiex_dir": "down",
    "agree": true
+  },
+  {
+   "tw_date": "2026-12-12",
+   "us_date": "2026-12-11",
+   "us": {
+    "sox_ret": 0.04239815350361398,
+    "ndx_ret": 0.010869006599213193,
+    "tsm_ret": 0.020693243856768184,
+    "nvda_ret": 0.01560881651060031,
+    "vix": 23.25,
+    "us10y": 4.928999900817871
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-12-11",
+    "ndx_ret": "2026-12-11",
+    "tsm_ret": "2026-12-11",
+    "nvda_ret": "2026-12-11",
+    "vix": "2026-12-11",
+    "us10y": "2026-12-10"
+   },
+   "off_session": [
+    "us10y"
+   ],
+   "sox_dir": "up",
+   "taiex_dir": null,
+   "agree": null
   }
  ]
 }
