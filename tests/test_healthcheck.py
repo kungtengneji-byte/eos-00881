@@ -1,0 +1,122 @@
+"""健康檢查的測試。
+
+重點只有一件事：**哪些情況該警告、哪些不該**。
+
+這支腳本的價值全在「不要吵」—— 覆蓋率不足不出分、非交易日有空快照，
+都是設計好的行為，報成異常的話人就會開始忽略它的輸出。
+"""
+
+from __future__ import annotations
+
+from datetime import date, timedelta
+
+import pytest
+
+from scripts import healthcheck as hc
+
+
+def _snap(day: date, *, taiex=1.0, eos=50, published=True, available=100.0,
+          dims=None, washout=True, nav=1.0):
+    def fld(v):
+        return ({"value": v, "status": "ok"} if v is not None
+                else {"value": None, "status": "missing"})
+    block = {"eos": eos, "published": published, "available": available,
+             "rating": "中性", "dimensions": dims or {"W1": {"earned": 1.0}}}
+    payload = {"trade_date": day.isoformat(),
+               "fields": {"taiex": fld(taiex), "nav": fld(nav)},
+               "eos": dict(block)}
+    if washout:
+        payload["eos"]["washout"] = dict(block)
+    return payload
+
+
+@pytest.fixture
+def fake_store(monkeypatch):
+    """用一份記憶體裡的假快照集合取代 store。"""
+    data: dict[tuple[str, date], dict] = {}
+
+    monkeypatch.setattr(hc.store, "all_days",
+                        lambda inst: sorted(d for (i, d) in data if i == inst))
+    monkeypatch.setattr(hc.store, "load", lambda inst, day: data.get((inst, day)))
+    return data
+
+
+D0 = date(2026, 12, 7)
+
+
+def _fill(data, n=5, **kw):
+    for i in range(n):
+        d = D0 + timedelta(days=i)
+        data[(hc.MARKET, d)] = _snap(d, **kw)
+        data[(hc.ETF, d)] = _snap(d, **kw)
+    return D0 + timedelta(days=n - 1)
+
+
+def test_a_clean_run_warns_about_nothing(fake_store):
+    _fill(fake_store)
+    _report, warn = hc.check(15)
+    assert warn == []
+
+
+def test_a_non_trading_day_is_not_an_anomaly(fake_store):
+    """非交易日也會有空快照 —— 那是排程的正常產物，不是異常。"""
+    last = _fill(fake_store)
+    sat = last + timedelta(days=1)
+    fake_store[(hc.MARKET, sat)] = _snap(sat, taiex=None, published=False,
+                                         available=0.0, eos=None)
+    _report, warn = hc.check(15)
+    assert warn == []
+
+
+def test_a_trading_day_without_a_score_is_an_anomaly(fake_store):
+    """交易日卻沒出分才是該喊的 —— 收集器不會為此報錯。"""
+    _fill(fake_store, n=4)
+    bad = D0 + timedelta(days=4)
+    fake_store[(hc.MARKET, bad)] = _snap(bad, published=False, available=59.0)
+    fake_store[(hc.ETF, bad)] = _snap(bad)
+    _report, warn = hc.check(15)
+    assert any("沒有燈號分數" in w for w in warn)
+
+
+def test_a_partial_washout_coverage_is_an_anomaly(fake_store):
+    """可得滿分不到 100 代表有構面安靜消失了，要指名是哪一個。"""
+    _fill(fake_store, n=4)
+    bad = D0 + timedelta(days=4)
+    s = _snap(bad)
+    s["eos"]["washout"].update(available=80.0,
+                               dimensions={"W1": {"earned": None},
+                                           "W2": {"earned": 5.0}})
+    fake_store[(hc.MARKET, bad)] = s
+    fake_store[(hc.ETF, bad)] = _snap(bad)
+    _report, warn = hc.check(15)
+    assert any("W1" in w and "80" in w for w in warn)
+
+
+def test_a_missing_nav_is_called_out(fake_store):
+    """NAV 是最常延遲的一欄，單獨點名才知道 00881 為什麼不出分。"""
+    _fill(fake_store, n=4)
+    d = D0 + timedelta(days=4)
+    fake_store[(hc.MARKET, d)] = _snap(d)
+    fake_store[(hc.ETF, d)] = _snap(d, nav=None)
+    _report, warn = hc.check(15)
+    assert any("NAV 缺值" in w for w in warn)
+
+
+def test_a_stale_latest_day_is_an_anomaly(fake_store):
+    """最新交易日落後太多天 = 收集器停了，這是最嚴重的一種安靜失敗。"""
+    old = date.today() - timedelta(days=30)
+    fake_store[(hc.MARKET, old)] = _snap(old)
+    fake_store[(hc.ETF, old)] = _snap(old)
+    _report, warn = hc.check(15)
+    assert any("收集器可能停了" in w for w in warn)
+
+
+def test_is_trading_day_follows_the_taiex_field():
+    assert hc.is_trading_day(_snap(D0)) is True
+    assert hc.is_trading_day(_snap(D0, taiex=None)) is False
+    assert hc.is_trading_day({}) is False
+
+
+def test_no_snapshots_at_all_is_reported_not_crashed(fake_store):
+    _report, warn = hc.check(15)
+    assert warn and "沒有任何快照" in warn[0]
