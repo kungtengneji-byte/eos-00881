@@ -80,6 +80,11 @@ jobs:
         run: |
           ARGS="--window ${{ steps.pick.outputs.window }}"
           if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi
+          # 排程常延遲十幾個小時，甚至跨日；目標日改由 cron 原定的觸發時間決定，
+          # 不再用「實際執行那一刻是幾號」—— 否則週五的 W1 會在週六跑去收週六
+          # cron 字串含空白，不能塞進 $ARGS（未加引號展開會被拆開），單獨帶
+          SCHED=""
+          if [ -z "${{ inputs.date }}" ]; then SCHED="${{ github.event.schedule }}"; fi
 
           case "${{ inputs.instrument || 'all' }}" in
             all) TARGETS="00881 TWMARKET" ;;
@@ -92,7 +97,7 @@ jobs:
           FAILED=""
           for T in $TARGETS; do
             echo "::group::$T"
-            python collect.py --instrument "$T" $ARGS || FAILED="$FAILED $T"
+            python collect.py --instrument "$T" $ARGS ${SCHED:+--schedule "$SCHED"} || FAILED="$FAILED $T"
             echo "::endgroup::"
           done
           echo "failed=$FAILED" >> "$GITHUB_OUTPUT"
@@ -116,6 +121,19 @@ jobs:
             sleep 5
           done
           exit 1
+
+      # 只在 W4 跑：W1／W2 當下，當天 NAV 本來就還沒公布，跑了會天天誤報。
+      # W4 是隔日回補，前一交易日該有的都應該到齊 —— 這時還缺就是真的缺。
+      # 放在提交資料之後：檢查失敗只讓這一跑變紅，不影響資料進 repo。
+      - name: 健康檢查
+        if: steps.pick.outputs.window == 'w4'
+        run: |
+          set +e
+          OUT=$(python -m scripts.healthcheck); RC=$?
+          echo "$OUT"
+          { echo "## 健康檢查"; echo '```'; echo "$OUT"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ $RC -ne 0 ]; then echo "::error::健康檢查發現異常，詳見本步驟輸出"; fi
+          exit $RC
 
       - name: 摘要
         if: always()
