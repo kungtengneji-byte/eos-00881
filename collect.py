@@ -22,6 +22,7 @@
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import json
 import sys
 import time
@@ -35,7 +36,7 @@ from eos import (engine, export, marketflow, schedule, sectorflow,
                  series as series_mod, stockflow, store, summary, usmap, washout)
 from eos.models import Field, Status
 from eos.rubric import Rubric
-from sources import cathay, taifex, twse, yahoo
+from sources import cathay, taifex, twse, twse_mis, yahoo
 from sources.base import SourceError, fetch_json
 
 ROOT = Path(__file__).resolve().parent
@@ -287,10 +288,54 @@ def part_market_stocks(cfg: dict, day: date, **_: Any) -> dict[str, Field]:
 
 
 def part_nav(cfg: dict, day: date, **_: Any) -> dict[str, Field]:
-    """國泰投信正式 NAV 與折溢價（A 構面）。回傳 30 個交易日，順帶回補近期缺漏。"""
-    history, url = cathay.fetch_nav_history(cfg["instrument"])
-    _cache(RAW / "cathay" / cfg["instrument"] / f"nav30_{day.isoformat()}.json", history_json(history))
-    return cathay.nav_fields(history, day, url=url)
+    """正式 NAV 與折溢價（A 構面）。
+
+    國泰投信優先：一次回 30 個交易日，順帶回補近期缺漏，折溢價是發行商自己算的。
+    它失敗或還沒有當天時才改用證交所 MIS（見 sources/twse_mis.py）——
+    MIS 只有「前一營業日」一筆，日期推不出來就留白，不猜。
+    """
+    inst = cfg["instrument"]
+    try:
+        history, url = cathay.fetch_nav_history(inst)
+        _cache(RAW / "cathay" / inst / f"nav30_{day.isoformat()}.json", history_json(history))
+        got = cathay.nav_fields(history, day, url=url)
+        if got["nav"].usable:
+            return got
+        cathay_note = "國泰投信尚無當日 NAV"
+    except SourceError as exc:
+        cathay_note = f"國泰投信失敗：{exc}"
+    print(f"  [nav] {cathay_note}，改用證交所 MIS")
+
+    # MIS 偶爾連續回 502 一兩分鐘（2026-12-14 實測），重試拉長一點
+    payload = fetch_json(twse_mis.URL, retries=4, backoff=15.0)
+    rec = twse_mis.find_record(payload, inst)
+    if rec is not None:
+        _cache(RAW / "twse_mis" / inst / f"etf_{rec.get('i')}.json", rec)
+    got = twse_mis.nav_fields(payload, inst, day,
+                              is_trading=_is_trading_day, close=_close_on(inst, day))
+    return {k: f if f.usable else dataclasses.replace(f, note=f"{cathay_note}；{f.note}")
+            for k, f in got.items()}
+
+
+def _is_trading_day(d: date) -> bool | None:
+    """以大盤快照判斷：有加權指數收盤是交易日，有快照卻沒有是休市。
+
+    週末沒有快照視為休市；平日沒有快照就是不知道 —— 寧可讓 MIS 的 NAV
+    留白，也不要把它寫到錯的日子。
+    """
+    snap = store.load("TWMARKET", d)
+    if snap is None:
+        return False if d.weekday() >= 5 else None
+    status = ((snap.get("fields") or {}).get("taiex") or {}).get("status")
+    return status in ("ok", "stale")
+
+
+def _close_on(stock_no: str, d: date) -> float | None:
+    """TWSE 日線快取裡 d 當天的收盤。"""
+    for bar in load_all_bars(stock_no):
+        if bar.date == d:
+            return bar.close
+    return None
 
 
 def history_json(history: dict[date, dict[str, float | None]]) -> dict[str, Any]:
