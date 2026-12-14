@@ -31,7 +31,7 @@ from typing import Any, Callable
 
 import yaml
 
-from eos import (engine, export, marketflow, sectorflow,
+from eos import (engine, export, marketflow, schedule, sectorflow,
                  series as series_mod, stockflow, store, summary, usmap, washout)
 from eos.models import Field, Status
 from eos.rubric import Rubric
@@ -793,13 +793,25 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--instrument", default="00881")
     ap.add_argument("--window", required=True, choices=["w1", "w2", "w3", "w4", "all"])
     ap.add_argument("--date", help="目標交易日 YYYY-MM-DD，預設為今天")
+    ap.add_argument("--schedule",
+                    help="觸發這一跑的 cron 字串（排程執行時由 workflow 傳入）；"
+                         "目標日改為這個 cron 原本該觸發的那天，不受排程延遲影響")
     ap.add_argument("--force-refetch", action="store_true",
                     help="即使已有月檔快取也重抓")
     args = ap.parse_args(argv)
 
     cfg = load_config(args.instrument)
     rubric = rubric_for(cfg)
-    day = date.fromisoformat(args.date) if args.date else date.today()
+    if args.date:
+        day = date.fromisoformat(args.date)
+    elif args.schedule:
+        now = datetime.now(schedule.TAIPEI)
+        day = schedule.scheduled_day(args.schedule, now)
+        late = schedule.delay_hours(args.schedule, now)
+        if day != now.date():
+            print(f"排程延遲 {late:.1f} 小時，目標日取原定的 {day}（不是今天 {now.date()}）")
+    else:
+        day = date.today()
     force = args.force_refetch or args.window in ("w1", "all")
 
     print(f"標的 {cfg['instrument']}  目標日 {day}  窗 {args.window}  "
