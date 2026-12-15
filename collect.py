@@ -347,6 +347,67 @@ def _cache(path: Path, payload: Any) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+# 國泰投信權重抓不到時，最多沿用幾個日曆日前存下的快取。
+WEIGHTS_MAX_AGE_DAYS = 7
+
+
+def cached_weights(instrument: str, day: date) -> tuple[date | None, date | None, list]:
+    """最近一份 day 當天或之前存下的權重快取 (快取日, 權重基準日, 成分股)。
+
+    只往前找、不往後找：回補舊日子時不該拿到「未來」的權重。
+    """
+    from eos.models import Holding
+
+    d = RAW / "cathay" / instrument
+    best: tuple[date, Path] | None = None
+    for p in d.glob("weights_*.json") if d.exists() else ():
+        try:
+            fd = date.fromisoformat(p.stem.removeprefix("weights_"))
+        except ValueError:
+            continue
+        if fd > day or (day - fd).days > WEIGHTS_MAX_AGE_DAYS:
+            continue
+        if best is None or fd > best[0]:
+            best = (fd, p)
+    if best is None:
+        return None, None, []
+    try:
+        raw = json.loads(best[1].read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None, None, []
+    as_of = date.fromisoformat(raw["as_of"]) if raw.get("as_of") else None
+    holdings = [Holding(code=str(h["code"]), name=str(h.get("name", "")), weight=float(h["weight"]))
+                for h in raw.get("holdings") or [] if h.get("code") and h.get("weight") is not None]
+    holdings.sort(key=lambda h: h.weight, reverse=True)
+    return best[0], as_of, holdings
+
+
+def market_prices(day: date, *, force: bool) -> dict[str, list[float | None]]:
+    """全市場當日收盤與漲跌幅（MI_INDEX），一次請求涵蓋全部成分股。
+
+    TWMARKET 的 market_stocks 已經每天存一份到 data/stocks/px/，有就直接用；
+    沒有（00881 比大盤先跑、或那一跑失敗）才自己抓一次並存起來。
+    比逐檔抓月日線少九次請求，也不會因為月檔快取沒更新而整天缺收盤
+    （2026-11-30、12-10、12-11 的 C 構面就是這樣缺掉的）。
+    抓不到回空 dict，由呼叫端退回逐檔月日線。
+    """
+    cached = None if force else stockflow.load_price_day(day)
+    if cached:
+        return cached
+    if day.weekday() >= 5:
+        return {}
+    try:
+        _throttle_twse()
+        prices, _ = twse.fetch_stock_prices(day)
+    except SourceError as exc:
+        print(f"  [constituents] 全市場收盤取得失敗，改逐檔：{exc}")
+        return {}
+    if not prices:
+        return {}               # 休市或被限流：空的不存，免得蓋掉之後的正確檔
+    stockflow.save_prices(day, prices)
+    return {c: [v[0], v[1]] for c, v in prices.items()}
+
+
 def part_constituents(cfg: dict, day: date, *, force: bool) -> dict[str, Field]:
     """Top10 加權報酬貢獻（WCR）與上漲家數（C 構面）。
 
@@ -355,16 +416,31 @@ def part_constituents(cfg: dict, day: date, *, force: bool) -> dict[str, Field]:
     """
     inst = cfg["instrument"]
     top_n = int(cfg.get("top_n", 10))
-    as_of, holdings, url = cathay.fetch_weights(inst)
-    if not holdings:
-        note = "國泰投信未回傳成分股權重"
-        return {n: Field.missing(n, source="國泰投信 cwapi", url=url, note=note)
-                for n in ("wcr", "breadth_count")}
+    url = cathay.weights_url(cathay.fund_code_for(inst))
+    fallback_note = ""
+    try:
+        as_of, holdings, url = cathay.fetch_weights(inst)
+        fail_reason = "國泰投信未回傳成分股權重"
+    except SourceError as exc:
+        as_of, holdings = None, []
+        fail_reason = f"國泰投信權重取得失敗：{exc}"
 
-    top = cathay.top_n(holdings, top_n)
-    _cache(RAW / "cathay" / inst / f"weights_{day.isoformat()}.json",
-           {"as_of": as_of.isoformat() if as_of else None,
-            "holdings": [{"code": h.code, "name": h.name, "weight": h.weight} for h in top]})
+    if holdings:
+        top = cathay.top_n(holdings, top_n)
+        _cache(RAW / "cathay" / inst / f"weights_{day.isoformat()}.json",
+               {"as_of": as_of.isoformat() if as_of else None,
+                "holdings": [{"code": h.code, "name": h.name, "weight": h.weight} for h in top]})
+    else:
+        # 國泰投信自 2026-12-11 起對 GitHub runner 時常回 403。前十大權重
+        # 一週內變動很小（台積電 12/10 44.80% → 12/15 44.49%），所以沿用
+        # 最近一次存下的權重，並一律標 STALE，讓 UI 看得出不是當日權重。
+        # 快取太舊（超過 WEIGHTS_MAX_AGE_DAYS）就寧可缺值，不拿舊權重硬算。
+        cached_day, as_of, top = cached_weights(inst, day)
+        if not top:
+            return {n: Field.missing(n, source="國泰投信 cwapi", url=url, note=fail_reason)
+                    for n in ("wcr", "breadth_count")}
+        top = top[:top_n]
+        fallback_note = f"{fail_reason}；沿用 {cached_day.isoformat()} 存下的權重"
 
     breakdown, details = holdings_breakdown(top, day, force=force)
     scored = len(breakdown)
@@ -372,8 +448,8 @@ def part_constituents(cfg: dict, day: date, *, force: bool) -> dict[str, Field]:
     up = sum(1 for b in breakdown if b["ret"] > 0)
 
     src = "國泰投信權重 + TWSE 個股收盤"
-    if scored < top_n:
-        note = f"僅 {scored}/{top_n} 檔取得報酬：" + "；".join(details[-3:])
+    if scored < len(top):
+        note = f"僅 {scored}/{len(top)} 檔取得報酬：" + "；".join(details[-3:])
         return {
             "wcr": Field.missing("wcr", source=src, url=url, note=note),
             "breadth_count": Field.missing("breadth_count", source=src, url=url, note=note),
@@ -381,11 +457,13 @@ def part_constituents(cfg: dict, day: date, *, force: bool) -> dict[str, Field]:
     # 國泰投信只提供「當日」權重快照，沒有歷史權重。回填歷史日時只能沿用
     # 目前的權重去套當天的個股報酬 —— 那是估計值，不是那天的實際加權貢獻。
     # 標成 STALE 而不是 OK：值仍可計分，但 UI 必須看得出它不是當日權重。
-    stale = as_of is not None and as_of != day
+    stale = bool(fallback_note) or (as_of is not None and as_of != day)
     status = Status.STALE if stale else Status.OK
     note = f"權重基準日 {as_of.isoformat() if as_of else '未知'}"
     if stale:
         note += f"，非 {day.isoformat()} 當日權重；歷史日的加權貢獻為估計值"
+    if fallback_note:
+        note = f"{fallback_note}；{note}"
 
     as_of_str = (as_of or day).isoformat()
     return {
@@ -404,7 +482,18 @@ def holdings_breakdown(top, day: date, *, force: bool) -> tuple[list[dict[str, A
     """逐檔算出當日漲跌幅與權重貢獻。回傳 (明細, 問題紀錄)。"""
     rows: list[dict[str, Any]] = []
     problems: list[str] = []
+    market = market_prices(day, force=force)
     for h in top:
+        px = market.get(h.code)
+        if px and px[0] is not None and px[1] is not None and px[1] > -1:
+            # MI_INDEX 的漲跌是對「參考價」算的，除權息當天也正確。
+            cur, r = float(px[0]), float(px[1])
+            rows.append({
+                "code": h.code, "name": h.name, "weight": h.weight,
+                "close": cur, "prev_close": round(cur / (1 + r), 2), "ret": r,
+                "contrib": h.weight * r,
+            })
+            continue
         try:
             ensure_month(h.code, day, force=force)
             bars = load_all_bars(h.code)
