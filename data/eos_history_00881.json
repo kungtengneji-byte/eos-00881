@@ -1861,5 +1861,28 @@
   "premium": -0.0007913479293061298,
   "rsi14": 39.03670769127826,
   "volume_ratio": 1.4005488064551022
+ },
+ {
+  "date": "2026-12-15",
+  "eos": null,
+  "rating": null,
+  "coverage": 65.0,
+  "status": "insufficient",
+  "A": null,
+  "A_avail": 0.0,
+  "B": 6.0,
+  "B_avail": 25.0,
+  "C": null,
+  "C_avail": 0.0,
+  "D": 0.75,
+  "D_avail": 15.0,
+  "E": 6.0,
+  "E_avail": 15.0,
+  "F": 4.0,
+  "F_avail": 10.0,
+  "close": 36.82,
+  "premium": null,
+  "rsi14": 36.83352348128292,
+  "volume_ratio": 0.8838954428818705
  }
 ]

@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-12",
  "first_collected_at": "2026-12-12T08:33:50",
- "updated_at": "2026-12-12T23:31:55",
+ "updated_at": "2026-12-16T04:11:39",
  "windows": [
   "w1",
   "w2",
@@ -11,8 +11,8 @@
  "eos": {
   "rubric_version": "market-1.0-draft",
   "eos": 70,
-  "raw_eos": 69.87263248977659,
-  "earned": 55.8981,
+  "raw_eos": 70.44763253746031,
+  "earned": 56.3581,
   "available": 80.0,
   "coverage_status": "provisional",
   "published": true,
@@ -24,7 +24,7 @@
    "LIGHT": {
     "key": "LIGHT",
     "name": "外資續買燈號",
-    "earned": 55.89810599182128,
+    "earned": 56.358106029968255,
     "available": 80.0,
     "max": 100.0,
     "complete": false,
@@ -86,11 +86,11 @@
      {
       "id": "F7",
       "name": "美 10 年期公債殖利率",
-      "earned": 3.210000991821289,
+      "earned": 3.6700010299682617,
       "available": 10.0,
       "max": 10.0,
       "scored": true,
-      "detail": "4.929 -> 0.3210 x 10"
+      "detail": "4.883 -> 0.3670 x 10"
      }
     ]
    }
@@ -98,25 +98,26 @@
   "summary": {
    "headline": "燈號 70/100，屬「續買動能明確」，較 12-11 上升 16 分",
    "drivers": [
-    "F6 前一美股費半 +15.0"
+    "F6 前一美股費半 +15.0",
+    "F7 美 10 年期公債殖利率 +0.5"
    ],
    "drags": [],
    "evidence": [
-    "F6 前一美股費半：費半（前一時段） +4.24%"
+    "F6 前一美股費半：費半（前一時段） +4.24%",
+    "F7 美 10 年期公債殖利率：US10Y 4.88"
    ],
    "quality": [
     "1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化",
-    "US10Y 為較舊時點資料",
     "覆蓋率未達 90，分數為暫定值，回補後會更新"
    ],
    "watch": [],
-   "text": "燈號 70/100，屬「續買動能明確」，較 12-11 上升 16 分　改善：F6 前一美股費半 +15.0　F6 前一美股費半：費半（前一時段） +4.24%　資料品質：1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化；US10Y 為較舊時點資料；覆蓋率未達 90，分數為暫定值，回補後會更新"
+   "text": "燈號 70/100，屬「續買動能明確」，較 12-11 上升 16 分　改善：F6 前一美股費半 +15.0、F7 美 10 年期公債殖利率 +0.5　F6 前一美股費半：費半（前一時段） +4.24%　F7 美 10 年期公債殖利率：US10Y 4.88　資料品質：1 個子項缺值不計分（F3），EOS 以可得滿分 80 標準化；覆蓋率未達 90，分數為暫定值，回補後會更新"
   },
   "outlook": {
    "rubric_version": "market-1.0-draft",
    "eos": 70,
-   "raw_eos": 69.87263248977659,
-   "earned": 55.8981,
+   "raw_eos": 70.44763253746031,
+   "earned": 56.3581,
    "available": 80.0,
    "coverage_status": "provisional",
    "published": true,
@@ -128,7 +129,7 @@
     "LIGHT": {
      "key": "LIGHT",
      "name": "外資續買燈號",
-     "earned": 55.89810599182128,
+     "earned": 56.358106029968255,
      "available": 80.0,
      "max": 100.0,
      "complete": false,
@@ -190,11 +191,11 @@
       {
        "id": "F7",
        "name": "美 10 年期公債殖利率",
-       "earned": 3.210000991821289,
+       "earned": 3.6700010299682617,
        "available": 10.0,
        "max": 10.0,
        "scored": true,
-       "detail": "4.929 -> 0.3210 x 10"
+       "detail": "4.883 -> 0.3670 x 10"
       }
      ]
     }
@@ -472,11 +473,10 @@
     "drags": [],
     "evidence": [],
     "quality": [
-     "12 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 0 標準化",
-     "US10Y 為較舊時點資料"
+     "12 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 0 標準化"
     ],
     "watch": [],
-    "text": "當日可計分項目僅 0/100，依規則不計算 EOS；已取得的項目仍列於下方　12 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 0 標準化　US10Y 為較舊時點資料"
+    "text": "當日可計分項目僅 0/100，依規則不計算 EOS；已取得的項目仍列於下方　12 個子項缺值不計分（W1a, W1b, W2a, W2b），EOS 以可得滿分 0 標準化"
    },
    "inputs": {}
   }
@@ -851,12 +851,12 @@
    "note": "前一完整美股時段（T-1）的費半漲跌，對應當日燈號"
   },
   "us10y": {
-   "value": 4.928999900817871,
+   "value": 4.882999897003174,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-10",
-   "status": "stale",
-   "note": "美股資料為 2026-12-10，較預期的 2026-12-11 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-11",
+   "status": "ok",
+   "note": ""
   },
   "sox_latest_session_ret": {
    "value": 0.04239815350361398,
@@ -867,10 +867,10 @@
    "note": "最新已收完的美股時段，對應明日展望燈號"
   },
   "us10y_latest": {
-   "value": 4.928999900817871,
+   "value": 4.882999897003174,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "status": "stale",
    "note": "最新已收完的美股時段"
   }
