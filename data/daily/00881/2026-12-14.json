@@ -2,22 +2,22 @@
  "instrument": "00881",
  "trade_date": "2026-12-14",
  "first_collected_at": "2026-12-14T17:39:17",
- "updated_at": "2026-12-15T11:42:25",
+ "updated_at": "2026-12-15T16:53:18",
  "windows": [
   "w1",
+  "w2",
   "w3"
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": null,
-  "raw_eos": 57.53846153846154,
-  "earned": 37.4,
-  "available": 65.0,
-  "coverage_status": "insufficient",
-  "published": false,
-  "rating": null,
+  "eos": 59,
+  "raw_eos": 59.25,
+  "earned": 47.4,
+  "available": 80.0,
+  "coverage_status": "provisional",
+  "published": true,
+  "rating": "中性等待",
   "missing": [
-   "A1",
    "C1",
    "C2"
   ],
@@ -25,19 +25,19 @@
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 10.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 10.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.0007913 -> 10"
      }
     ]
    },
@@ -228,18 +228,29 @@
    }
   },
   "summary": {
-   "headline": "當日可計分項目僅 65/100，依規則不計算 EOS；已取得的項目仍列於下方",
-   "drivers": [],
-   "drags": [],
-   "evidence": [],
+   "headline": "EOS 59/100，屬「中性等待」，較 12-11 上升 27 分",
+   "drivers": [
+    "D 海外科技 +14.4",
+    "F 量價/法人 +8.0",
+    "B 含息趨勢/回檔 +2.0"
+   ],
+   "drags": [
+    "A 價格/折溢價 -3.0"
+   ],
+   "evidence": [
+    "D 海外科技：SOX +4.24%、Nasdaq +1.09%、TSM ADR +2.07%、NVDA +1.56%",
+    "F 量價/法人：量比 1.40x、三大法人 +229.8 億元"
+   ],
    "quality": [
-    "3 個子項缺值不計分（A1, C1, C2），EOS 以可得滿分 65 標準化",
-    "Nasdaq、NVDA、SOX、TSM ADR、台幣日變動、US10Y、VIX 為較舊時點資料"
+    "2 個子項缺值不計分（C1, C2），EOS 以可得滿分 80 標準化",
+    "Nasdaq、NVDA、SOX、TSM ADR、台幣日變動、US10Y、VIX 為較舊時點資料",
+    "覆蓋率未達 90，分數為暫定值，回補後會更新"
    ],
    "watch": [
+    "距「偏有利」（65 分）尚差 6 分",
     "距完整填息 55.15 元尚需 45.59%"
    ],
-   "text": "當日可計分項目僅 65/100，依規則不計算 EOS；已取得的項目仍列於下方　3 個子項缺值不計分（A1, C1, C2），EOS 以可得滿分 65 標準化　Nasdaq、NVDA、SOX、TSM ADR、台幣日變動、US10Y、VIX 為較舊時點資料"
+   "text": "EOS 59/100，屬「中性等待」，較 12-11 上升 27 分　改善：D 海外科技 +14.4、F 量價/法人 +8.0、B 含息趨勢/回檔 +2.0　拖累：A 價格/折溢價 -3.0　D 海外科技：SOX +4.24%、Nasdaq +1.09%、TSM ADR +2.07%、NVDA +1.56%　F 量價/法人：量比 1.40x、三大法人 +229.8 億元　資料品質：2 個子項缺值不計分（C1, C2），EOS 以可得滿分 80 標準化；Nasdaq、NVDA、SOX、TSM ADR、台幣日變動、US10Y、VIX 為較舊時點資料；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏有利」（65 分）尚差 6 分；距完整填息 55.15 元尚需 45.59%"
   }
  },
  "fields": {
@@ -554,6 +565,22 @@
    "as_of": "2026-12-14",
    "status": "ok",
    "note": ""
+  },
+  "nav": {
+   "value": 37.91,
+   "source": "證交所 MIS ETF 淨值揭露",
+   "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
+   "as_of": "2026-12-14",
+   "status": "ok",
+   "note": "資料日 2026-12-15 的前一營業日淨值（投信報送證交所）"
+  },
+  "premium": {
+   "value": -0.0007913479293061298,
+   "source": "證交所 MIS ETF 淨值揭露",
+   "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
+   "as_of": "2026-12-14",
+   "status": "ok",
+   "note": "以 TWSE 當日收盤自算（close / nav − 1）"
   }
  }
 }
