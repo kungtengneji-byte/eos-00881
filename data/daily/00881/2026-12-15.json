@@ -2,41 +2,40 @@
  "instrument": "00881",
  "trade_date": "2026-12-15",
  "first_collected_at": "2026-12-15T23:38:49",
- "updated_at": "2026-12-16T10:58:00",
+ "updated_at": "2026-12-16T13:10:49",
  "windows": [
   "w1",
+  "w2",
   "w3",
   "w4"
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": 20,
-  "raw_eos": 19.705882352941178,
-  "earned": 16.75,
-  "available": 85.0,
-  "coverage_status": "provisional",
+  "eos": 27,
+  "raw_eos": 26.75,
+  "earned": 26.75,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
   "rating": "高風險區",
-  "missing": [
-   "A1"
-  ],
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 10.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 10.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.0008154 -> 10"
      }
     ]
    },
@@ -227,7 +226,7 @@
    }
   },
   "summary": {
-   "headline": "EOS 20/100，屬「高風險區」，較 12-14 下降 39 分",
+   "headline": "EOS 27/100，屬「高風險區」，較 12-14 下降 32 分",
    "drivers": [],
    "drags": [
     "B 含息趨勢/回檔 -2.0",
@@ -240,17 +239,14 @@
     "Top10 最大拖累 台積電 -2.44%（-1.093%）"
    ],
    "quality": [
-    "1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化",
     "Top10上漲家數、Top10加權貢獻 為較舊時點資料",
-    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值"
    ],
    "watch": [
-    "距「偏不利」（35 分）尚差 15 分",
-    "距完整填息 55.15 元尚需 49.78%",
-    "當日正式 NAV 尚未發布，折溢價待回補"
+    "距「偏不利」（35 分）尚差 8 分",
+    "距完整填息 55.15 元尚需 49.78%"
    ],
-   "text": "EOS 20/100，屬「高風險區」，較 12-14 下降 39 分　拖累：B 含息趨勢/回檔 -2.0、F 量價/法人 -5.0、D 海外科技 -13.7　D 海外科技：SOX -3.07%、Nasdaq -1.18%、TSM ADR -2.35%、NVDA -3.07%　F 量價/法人：量比 0.88x、三大法人 -283.1 億元　Top10 最大拖累 台積電 -2.44%（-1.093%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏不利」（35 分）尚差 15 分；距完整填息 55.15 元尚需 49.78%；當日正式 NAV 尚未發布，折溢價待回補"
+   "text": "EOS 27/100，屬「高風險區」，較 12-14 下降 32 分　拖累：B 含息趨勢/回檔 -2.0、F 量價/法人 -5.0、D 海外科技 -13.7　D 海外科技：SOX -3.07%、Nasdaq -1.18%、TSM ADR -2.35%、NVDA -3.07%　F 量價/法人：量比 0.88x、三大法人 -283.1 億元　Top10 最大拖累 台積電 -2.44%（-1.093%）　資料品質：Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值　待觀察：距「偏不利」（35 分）尚差 8 分；距完整填息 55.15 元尚需 49.78%"
   }
  },
  "fields": {
@@ -567,20 +563,20 @@
    "note": ""
   },
   "nav": {
-   "value": null,
+   "value": 36.79,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-15，其前一營業日不可能是 2026-12-15"
+   "as_of": "2026-12-15",
+   "status": "ok",
+   "note": "資料日 2026-12-16 的前一營業日淨值（投信報送證交所）"
   },
   "premium": {
-   "value": null,
+   "value": 0.0008154389779830851,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-15，其前一營業日不可能是 2026-12-15"
+   "as_of": "2026-12-15",
+   "status": "ok",
+   "note": "以 TWSE 當日收盤自算（close / nav − 1）"
   },
   "wcr": {
    "value": -0.02139835296801465,
