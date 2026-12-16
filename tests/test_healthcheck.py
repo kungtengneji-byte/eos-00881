@@ -30,6 +30,14 @@ def _snap(day: date, *, taiex=1.0, eos=50, published=True, available=100.0,
     return payload
 
 
+class _FrozenDate(date):
+    """健康檢查眼中的今天：固定為假資料最後一天（12/11）的隔天。"""
+
+    @classmethod
+    def today(cls):
+        return cls(2026, 12, 12)
+
+
 @pytest.fixture
 def fake_store(monkeypatch):
     """用一份記憶體裡的假快照集合取代 store。"""
@@ -38,6 +46,9 @@ def fake_store(monkeypatch):
     monkeypatch.setattr(hc.store, "all_days",
                         lambda inst: sorted(d for (i, d) in data if i == inst))
     monkeypatch.setattr(hc.store, "load", lambda inst, day: data.get((inst, day)))
+    # 「距今幾天」要以固定的今天計算，否則假資料（12/7 起）過幾天就被判成
+    # 「收集器可能停了」，測試會隨真實日期失效。
+    monkeypatch.setattr(hc, "date", _FrozenDate)
     return data
 
 
@@ -104,7 +115,7 @@ def test_a_missing_nav_is_called_out(fake_store):
 
 def test_a_stale_latest_day_is_an_anomaly(fake_store):
     """最新交易日落後太多天 = 收集器停了，這是最嚴重的一種安靜失敗。"""
-    old = date.today() - timedelta(days=30)
+    old = hc.date.today() - timedelta(days=30)
     fake_store[(hc.MARKET, old)] = _snap(old)
     fake_store[(hc.ETF, old)] = _snap(old)
     _report, warn = hc.check(15)
