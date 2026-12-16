@@ -348,7 +348,10 @@ def _cache(path: Path, payload: Any) -> None:
 
 
 # 國泰投信權重抓不到時，最多沿用幾個日曆日前存下的快取。
-WEIGHTS_MAX_AGE_DAYS = 7
+# 原為 7 天；國泰自 2026-12-11 起每次都擋 runner，最新快取停在 12/11，
+# 7 天到 12/18 就用完。前十大權重變動慢，2026-12-16 起放寬為 30 天試行一週，
+# 沿用的值一律標 STALE。
+WEIGHTS_MAX_AGE_DAYS = 30
 
 
 def cached_weights(instrument: str, day: date) -> tuple[date | None, date | None, list]:
@@ -432,9 +435,9 @@ def part_constituents(cfg: dict, day: date, *, force: bool) -> dict[str, Field]:
                 "holdings": [{"code": h.code, "name": h.name, "weight": h.weight} for h in top]})
     else:
         # 國泰投信自 2026-12-11 起對 GitHub runner 時常回 403。前十大權重
-        # 一週內變動很小（台積電 12/10 44.80% → 12/15 44.49%），所以沿用
+        # 短期內變動很小（台積電 12/10 44.80% → 12/15 44.49%），所以沿用
         # 最近一次存下的權重，並一律標 STALE，讓 UI 看得出不是當日權重。
-        # 快取太舊（超過 WEIGHTS_MAX_AGE_DAYS）就寧可缺值，不拿舊權重硬算。
+        # 快取太舊（超過 WEIGHTS_MAX_AGE_DAYS 天）就寧可缺值，不拿舊權重硬算。
         cached_day, as_of, top = cached_weights(inst, day)
         if not top:
             return {n: Field.missing(n, source="國泰投信 cwapi", url=url, note=fail_reason)

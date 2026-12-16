@@ -65,9 +65,20 @@ def test_cathay_blocked_falls_back_to_cached_weights_as_stale(env, monkeypatch):
     assert not (tmp / "raw" / "cathay" / "00881" / "weights_2026-12-14.json").exists()
 
 
+def test_cached_weights_within_30_days_are_still_used(env, monkeypatch):
+    collect, tmp = env
+    save_weights(tmp, date(2026, 11, 20), date(2026, 11, 20), [0.5, 0.1, 0.05])  # 24 天前
+    stockflow.save_prices(MON, {"2330": (2050.0, 0.02), "2454": (3450.0, -0.01),
+                                "2317": (250.0, 0.0)})
+    monkeypatch.setattr(collect.cathay, "fetch_weights", blocked)
+
+    got = collect.part_constituents({"instrument": "00881"}, MON, force=False)
+    assert got["wcr"].status == Status.STALE and "沿用 2026-11-20" in got["wcr"].note
+
+
 def test_cached_weights_too_old_or_from_the_future_are_not_used(env, monkeypatch):
     collect, tmp = env
-    save_weights(tmp, date(2026, 12, 1), date(2026, 12, 1), [0.5, 0.1, 0.05])   # 13 天前
+    save_weights(tmp, date(2026, 11, 10), date(2026, 11, 10), [0.5, 0.1, 0.05])  # 34 天前
     save_weights(tmp, date(2026, 12, 15), date(2026, 12, 15), [0.5, 0.1, 0.05])  # 未來
     monkeypatch.setattr(collect.cathay, "fetch_weights", blocked)
 
