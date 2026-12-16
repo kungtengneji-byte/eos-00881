@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "days": 30,
  "off_session_fields": [
   "us10y",
@@ -12,7 +12,8 @@
   "2026-11-25",
   "2026-11-27",
   "2026-12-04",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-14"
  ],
  "fields": {
   "us": [
@@ -62,44 +63,16 @@
  },
  "stats": {
   "days": 30,
-  "usable": 25,
+  "usable": 24,
   "agree": 14,
-  "agree_ratio": 0.56,
+  "agree_ratio": 0.5833333333333334,
   "taiex_avg_after_sox_up": 0.005807030917678729,
-  "taiex_avg_after_sox_down": -0.0139702897279427,
+  "taiex_avg_after_sox_down": -0.017552307342758942,
   "sox_up_days": 10,
-  "sox_down_days": 15,
+  "sox_down_days": 14,
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-11-11",
-   "us_date": "2026-11-10",
-   "us": {
-    "sox_ret": -0.0035479229458174055,
-    "ndx_ret": -0.0074157700682031535,
-    "tsm_ret": 0.02022545408856402,
-    "nvda_ret": -0.0547377784716222,
-    "vix": 19.459999084472656,
-    "us10y": 4.982999801635742
-   },
-   "tw": {
-    "taiex_change_pct": 0.0361779568794847,
-    "market_foreign_net_100m": -7.66
-   },
-   "us_as_of": {
-    "sox_ret": "2026-11-10",
-    "ndx_ret": "2026-11-10",
-    "tsm_ret": "2026-11-10",
-    "nvda_ret": "2026-11-10",
-    "vix": "2026-11-10",
-    "us10y": "2026-11-10"
-   },
-   "off_session": [],
-   "sox_dir": "down",
-   "taiex_dir": "up",
-   "agree": false
-  },
   {
    "tw_date": "2026-11-12",
    "us_date": "2026-11-11",
@@ -915,6 +888,34 @@
    "sox_dir": "down",
    "taiex_dir": "down",
    "agree": true
+  },
+  {
+   "tw_date": "2026-12-16",
+   "us_date": "2026-12-14",
+   "us": {
+    "sox_ret": -0.030733495613700534,
+    "ndx_ret": -0.011837010339291854,
+    "tsm_ret": -0.023476414735517204,
+    "nvda_ret": -0.0306594218626276,
+    "vix": 24.610000610351562,
+    "us10y": 4.859000205993652
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-12-14",
+    "ndx_ret": "2026-12-14",
+    "tsm_ret": "2026-12-14",
+    "nvda_ret": "2026-12-14",
+    "vix": "2026-12-14",
+    "us10y": "2026-12-14"
+   },
+   "off_session": [],
+   "sox_dir": "down",
+   "taiex_dir": null,
+   "agree": null
   }
  ]
 }
