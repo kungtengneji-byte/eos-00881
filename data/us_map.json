@@ -63,13 +63,13 @@
  },
  "stats": {
   "days": 30,
-  "usable": 24,
+  "usable": 25,
   "agree": 14,
-  "agree_ratio": 0.5833333333333334,
+  "agree_ratio": 0.56,
   "taiex_avg_after_sox_up": 0.005807030917678729,
-  "taiex_avg_after_sox_down": -0.017552307342758942,
+  "taiex_avg_after_sox_down": -0.014970488922375683,
   "sox_up_days": 10,
-  "sox_down_days": 14,
+  "sox_down_days": 15,
   "flat_band": 0.001
  },
  "rows": [
@@ -901,8 +901,8 @@
     "us10y": 4.859000205993652
    },
    "tw": {
-    "taiex_change_pct": null,
-    "market_foreign_net_100m": null
+    "taiex_change_pct": 0.021174968962989926,
+    "market_foreign_net_100m": 0.56
    },
    "us_as_of": {
     "sox_ret": "2026-12-14",
@@ -914,8 +914,8 @@
    },
    "off_session": [],
    "sox_dir": "down",
-   "taiex_dir": null,
-   "agree": null
+   "taiex_dir": "up",
+   "agree": false
   }
  ]
 }

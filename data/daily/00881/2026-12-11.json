@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-11",
  "first_collected_at": "2026-12-11T08:15:31",
- "updated_at": "2026-12-16T04:10:30",
+ "updated_at": "2026-12-16T20:13:56",
  "windows": [
   "w1",
   "w2",
@@ -11,17 +11,14 @@
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": 32,
-  "raw_eos": 32.5,
+  "eos": 26,
+  "raw_eos": 26.0,
   "earned": 26.0,
-  "available": 80.0,
-  "coverage_status": "provisional",
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
   "rating": "高風險區",
-  "missing": [
-   "C1",
-   "C2"
-  ],
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
@@ -91,28 +88,28 @@
    "C": {
     "key": "C",
     "name": "成分股廣度與加權貢獻",
-    "earned": null,
-    "available": 0.0,
+    "earned": 0.0,
+    "available": 20.0,
     "max": 20.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "C1",
       "name": "Top10 加權報酬貢獻 WCR",
-      "earned": null,
-      "available": 0.0,
+      "earned": 0.0,
+      "available": 12.0,
       "max": 12.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.0461 -> 0"
      },
      {
       "id": "C2",
       "name": "Top10 上漲家數",
-      "earned": null,
-      "available": 0.0,
+      "earned": 0.0,
+      "available": 8.0,
       "max": 8.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0 -> 0"
      }
     ]
    },
@@ -229,7 +226,7 @@
    }
   },
   "summary": {
-   "headline": "EOS 32/100，屬「高風險區」，較 12-10 下降 23 分",
+   "headline": "EOS 26/100，屬「高風險區」，較 12-10 下降 29 分",
    "drivers": [
     "A 價格/折溢價 +3.0"
    ],
@@ -241,17 +238,18 @@
    ],
    "evidence": [
     "D 海外科技：SOX -4.69%、Nasdaq -3.03%、TSM ADR -5.03%、NVDA -5.46%",
-    "A 價格/折溢價：折溢價 -0.13%"
+    "A 價格/折溢價：折溢價 -0.13%",
+    "Top10 最大拖累 台積電 -4.74%（-2.123%）"
    ],
    "quality": [
-    "2 個子項缺值不計分（C1, C2），EOS 以可得滿分 80 標準化",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "Top10上漲家數、Top10加權貢獻 為較舊時點資料",
+    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值"
    ],
    "watch": [
-    "距「偏不利」（35 分）尚差 3 分",
+    "距「偏不利」（35 分）尚差 9 分",
     "距完整填息 55.15 元尚需 46.95%"
    ],
-   "text": "EOS 32/100，屬「高風險區」，較 12-10 下降 23 分　改善：A 價格/折溢價 +3.0　拖累：E 波動/風險 -2.0、B 含息趨勢/回檔 -3.0、F 量價/法人 -3.0、D 海外科技 -12.7　D 海外科技：SOX -4.69%、Nasdaq -3.03%、TSM ADR -5.03%、NVDA -5.46%　A 價格/折溢價：折溢價 -0.13%　資料品質：2 個子項缺值不計分（C1, C2），EOS 以可得滿分 80 標準化；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏不利」（35 分）尚差 3 分；距完整填息 55.15 元尚需 46.95%"
+   "text": "EOS 26/100，屬「高風險區」，較 12-10 下降 29 分　改善：A 價格/折溢價 +3.0　拖累：E 波動/風險 -2.0、B 含息趨勢/回檔 -3.0、F 量價/法人 -3.0、D 海外科技 -12.7　D 海外科技：SOX -4.69%、Nasdaq -3.03%、TSM ADR -5.03%、NVDA -5.46%　A 價格/折溢價：折溢價 -0.13%　Top10 最大拖累 台積電 -4.74%（-2.123%）　資料品質：Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值　待觀察：距「偏不利」（35 分）尚差 9 分；距完整填息 55.15 元尚需 46.95%"
   }
  },
  "fields": {
@@ -408,20 +406,20 @@
    "note": ""
   },
   "wcr": {
-   "value": null,
+   "value": -0.046099885957283655,
    "source": "國泰投信權重 + TWSE 個股收盤",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "僅 0/10 檔取得報酬：3017 無 2026-12-11 收盤；3037 無 2026-12-11 收盤；2303 無 2026-12-11 收盤"
+   "as_of": "2026-12-10",
+   "status": "stale",
+   "note": "國泰投信權重取得失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；沿用 2026-12-11 存下的權重；權重基準日 2026-12-10，非 2026-12-11 當日權重；歷史日的加權貢獻為估計值"
   },
   "breadth_count": {
-   "value": null,
+   "value": 0,
    "source": "國泰投信權重 + TWSE 個股收盤",
    "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
-   "as_of": null,
-   "status": "missing",
-   "note": "僅 0/10 檔取得報酬：3017 無 2026-12-11 收盤；3037 無 2026-12-11 收盤；2303 無 2026-12-11 收盤"
+   "as_of": "2026-12-10",
+   "status": "stale",
+   "note": "國泰投信權重取得失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；沿用 2026-12-11 存下的權重；權重基準日 2026-12-10，非 2026-12-11 當日權重；歷史日的加權貢獻為估計值"
   },
   "nav": {
    "value": 37.58,
@@ -598,6 +596,105 @@
    "as_of": "2026-12-11",
    "status": "ok",
    "note": ""
+  },
+  "top_holdings": {
+   "value": [
+    {
+     "code": "2330",
+     "name": "台積電",
+     "weight": 0.44799999999999995,
+     "close": 2010.0,
+     "prev_close": 2110.0,
+     "ret": -0.04739336492890995,
+     "contrib": -0.021232227488151654
+    },
+    {
+     "code": "2454",
+     "name": "聯發科",
+     "weight": 0.1073,
+     "close": 3485.0,
+     "prev_close": 3795.0,
+     "ret": -0.08168642951251646,
+     "contrib": -0.008764953886693017
+    },
+    {
+     "code": "2317",
+     "name": "鴻海",
+     "weight": 0.0489,
+     "close": 206.0,
+     "prev_close": 213.0,
+     "ret": -0.03286384976525822,
+     "contrib": -0.0016070422535211268
+    },
+    {
+     "code": "2308",
+     "name": "台達電",
+     "weight": 0.0407,
+     "close": 955.0,
+     "prev_close": 1045.0,
+     "ret": -0.0861244019138756,
+     "contrib": -0.003505263157894737
+    },
+    {
+     "code": "2345",
+     "name": "智邦",
+     "weight": 0.0273,
+     "close": 1535.0,
+     "prev_close": 1685.0,
+     "ret": -0.08902077151335312,
+     "contrib": -0.0024302670623145405
+    },
+    {
+     "code": "2383",
+     "name": "台光電",
+     "weight": 0.027000000000000003,
+     "close": 3590.0,
+     "prev_close": 3970.0,
+     "ret": -0.09571788413098237,
+     "contrib": -0.002584382871536524
+    },
+    {
+     "code": "2382",
+     "name": "廣達",
+     "weight": 0.0253,
+     "close": 261.5,
+     "prev_close": 268.0,
+     "ret": -0.024253731343283583,
+     "contrib": -0.0006136194029850746
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "weight": 0.0246,
+     "close": 2285.0,
+     "prev_close": 2535.0,
+     "ret": -0.09861932938856016,
+     "contrib": -0.00242603550295858
+    },
+    {
+     "code": "3037",
+     "name": "欣興",
+     "weight": 0.0192,
+     "close": 604.0,
+     "prev_close": 671.0,
+     "ret": -0.09985096870342772,
+     "contrib": -0.001917138599105812
+    },
+    {
+     "code": "2303",
+     "name": "聯電",
+     "weight": 0.0191,
+     "close": 83.4,
+     "prev_close": 88.1,
+     "ret": -0.053348467650397274,
+     "contrib": -0.0010189557321225878
+    }
+   ],
+   "source": "國泰投信權重 + TWSE 個股收盤",
+   "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
+   "as_of": "2026-12-10",
+   "status": "stale",
+   "note": "國泰投信權重取得失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；沿用 2026-12-11 存下的權重；權重基準日 2026-12-10，非 2026-12-11 當日權重；歷史日的加權貢獻為估計值"
   }
  }
 }
