@@ -131,3 +131,73 @@ def test_is_trading_day_follows_the_taiex_field():
 def test_no_snapshots_at_all_is_reported_not_crashed(fake_store):
     _report, warn = hc.check(15)
     assert warn and "沒有任何快照" in warn[0]
+
+
+def test_today_still_being_collected_is_not_an_anomaly(fake_store):
+    """W4 延遲到晚上才跑時，當天快照已由 W1 寫出，但 NAV 與洗盤 W4 本來就還沒到。
+
+    2026-12-16 20:12 的 W4（原定 09:05）就是這樣被判成「12/16 NAV 缺值」。
+    截止日當天的資料只報告、不列入異常。
+    """
+    last = _fill(fake_store)            # 12/7–12/11 齊全
+    today = last + timedelta(days=1)    # 12/12：W1 已寫出，NAV 與洗盤 W4 未到
+    s = _snap(today)
+    s["eos"]["washout"].update(available=85.0,
+                               dimensions={"W4": {"earned": None}})
+    fake_store[(hc.MARKET, today)] = s
+    fake_store[(hc.ETF, today)] = _snap(today, nav=None)
+
+    report, warn = hc.check(15, before=today)
+    assert warn == []
+    assert any("尚在收集中" in r for r in report)
+
+
+def test_a_gap_before_the_cutoff_is_still_reported(fake_store):
+    """截止日之前的交易日照樣檢查：前一交易日缺 NAV 仍要喊。"""
+    last = _fill(fake_store, n=4)
+    bad = last + timedelta(days=1)
+    fake_store[(hc.MARKET, bad)] = _snap(bad)
+    fake_store[(hc.ETF, bad)] = _snap(bad, nav=None)
+    _report, warn = hc.check(15, before=bad + timedelta(days=1))
+    assert any(str(bad) in w and "NAV 缺值" in w for w in warn)
+
+
+def test_the_cutoff_defaults_to_today(fake_store):
+    """不給截止日時以「今天」為準（測試中固定為 12/12）。"""
+    last = _fill(fake_store)
+    today = hc.date.today()
+    fake_store[(hc.MARKET, today)] = _snap(today)
+    fake_store[(hc.ETF, today)] = _snap(today, nav=None)
+    assert last < today
+    _report, warn = hc.check(15)
+    assert warn == []
+
+
+def test_schedule_cutoff_uses_the_planned_fire_day(fake_store, monkeypatch, capsys):
+    """排程執行時截止日取 cron 原定觸發日：延遲 11 小時仍以當天為截止日。"""
+    seen = {}
+
+    def fake_check(days, before=None):
+        seen["before"] = before
+        return [], []
+
+    monkeypatch.setattr(hc, "check", fake_check)
+
+    class _Late(hc.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            # 2026-12-16 20:12 台北 = W4（01:05 UTC，週三）延遲約 11 小時
+            return hc.datetime(2026, 12, 16, 12, 12, tzinfo=hc.schedule.timezone.utc
+                               ).astimezone(tz)
+
+    monkeypatch.setattr(hc, "datetime", _Late)
+    assert hc.main(["--schedule", "5 1 * * 2-6"]) == 0
+    assert seen["before"] == date(2026, 12, 16)
+
+
+def test_explicit_before_argument(monkeypatch):
+    seen = {}
+    monkeypatch.setattr(hc, "check",
+                        lambda days, before=None: (seen.update(before=before), ([], []))[1])
+    assert hc.main(["--before", "2026-12-15"]) == 0
+    assert seen["before"] == date(2026, 12, 15)
