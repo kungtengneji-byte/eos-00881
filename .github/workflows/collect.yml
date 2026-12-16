@@ -124,12 +124,15 @@ jobs:
 
       # 只在 W4 跑：W1／W2 當下，當天 NAV 本來就還沒公布，跑了會天天誤報。
       # W4 是隔日回補，前一交易日該有的都應該到齊 —— 這時還缺就是真的缺。
+      # 只檢查 cron 原定觸發日「之前」的交易日：W4 常延遲到晚上才跑，那時當天
+      # 的快照已由 W1 寫出但 NAV／洗盤 W4 還沒到，不能算進來。
       # 放在提交資料之後：檢查失敗只讓這一跑變紅，不影響資料進 repo。
       - name: 健康檢查
         if: steps.pick.outputs.window == 'w4'
         run: |
           set +e
-          OUT=$(python -m scripts.healthcheck); RC=$?
+          SCHED="${{ github.event.schedule }}"
+          OUT=$(python -m scripts.healthcheck ${SCHED:+--schedule "$SCHED"}); RC=$?
           echo "$OUT"
           { echo "## 健康檢查"; echo '```'; echo "$OUT"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           if [ $RC -ne 0 ]; then echo "::error::健康檢查發現異常，詳見本步驟輸出"; fi

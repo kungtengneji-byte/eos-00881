@@ -2,8 +2,15 @@
 
   python -m scripts.healthcheck
   python -m scripts.healthcheck --days 15
+  python -m scripts.healthcheck --schedule "5 1 * * 2-6"   # W4 排程用
 
-回答一個問題：**今天（或最近一個交易日）的分數是正常的嗎？**
+回答一個問題：**已經該到齊的交易日，分數是正常的嗎？**
+
+「該到齊」指檢查截止日（預設今天；排程執行時為該 cron 原定觸發的那天）
+**之前**的交易日。截止日當天及之後的資料本來就還在收：當天 NAV 晚上才公布、
+洗盤 W4 要隔日才補，拿它們來判異常只會天天誤報。W4 的排程常延遲十幾個小時，
+晚上才跑時當天的快照已經由 W1 寫出，若不排除就會被當成「最新交易日」檢查
+（2026-12-16 20:12 的失敗就是這樣來的）。
 
 只讀 data/ 底下已經 commit 的檔案，不連外網 —— 所以在任何一份 clone 上
 都跑得起來，也不會因為來源暫時掛掉而誤報。
@@ -24,10 +31,10 @@
 from __future__ import annotations
 
 import argparse
-from datetime import date
+from datetime import date, datetime
 from typing import Any
 
-from eos import store
+from eos import schedule, store
 
 MARKET = "TWMARKET"
 ETF = "00881"
@@ -69,10 +76,15 @@ def _line(label: str, block: dict[str, Any]) -> str:
     return out
 
 
-def check(days: int) -> tuple[list[str], list[str]]:
-    """回傳 (報告行, 警告行)。"""
+def check(days: int, before: date | None = None) -> tuple[list[str], list[str]]:
+    """回傳 (報告行, 警告行)。
+
+    before 是檢查截止日：只有早於它的交易日才判異常，預設今天。
+    """
     report: list[str] = []
     warn: list[str] = []
+    if before is None:
+        before = date.today()
 
     market_days = sorted(store.all_days(MARKET))
     if not market_days:
@@ -96,8 +108,11 @@ def check(days: int) -> tuple[list[str], list[str]]:
     e = _snap(ETF, latest)
     report.append("  " + _line(f"{ETF} EOS", e.get("eos") or {}))
 
-    # -- 近 N 個交易日的異常 --------------------------------------------
-    window = trading[-days:]
+    if latest >= before:
+        report.append(f"  （{latest} 尚在收集中，資料還沒到齊，不列入異常檢查）")
+
+    # -- 近 N 個交易日的異常（只看截止日之前、該到齊的）------------------
+    window = [d for d in trading if d < before][-days:]
     for d in window:
         snap = _snap(MARKET, d)
         eos = snap.get("eos") or {}
@@ -126,9 +141,19 @@ def check(days: int) -> tuple[list[str], list[str]]:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="收集與跑分的健康檢查")
     ap.add_argument("--days", type=int, default=15, help="往回檢查幾個交易日")
+    ap.add_argument("--before", help="檢查截止日 YYYY-MM-DD（不含），預設今天")
+    ap.add_argument("--schedule",
+                    help="觸發這一跑的 cron 字串；截止日取該 cron 原定觸發的台北日期，"
+                         "不受排程延遲影響")
     args = ap.parse_args(argv)
 
-    report, warn = check(args.days)
+    if args.before:
+        before = date.fromisoformat(args.before)
+    elif args.schedule:
+        before = schedule.scheduled_day(args.schedule, datetime.now(schedule.TAIPEI))
+    else:
+        before = None
+    report, warn = check(args.days, before)
     for line in report:
         print(line)
 
