@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "days": 30,
  "off_session_fields": [
   "us10y",
@@ -62,44 +62,16 @@
  },
  "stats": {
   "days": 30,
-  "usable": 25,
+  "usable": 24,
   "agree": 15,
-  "agree_ratio": 0.6,
+  "agree_ratio": 0.625,
   "taiex_avg_after_sox_up": 0.012239415934925137,
-  "taiex_avg_after_sox_down": -0.014970488922375683,
+  "taiex_avg_after_sox_down": -0.017006597825913725,
   "sox_up_days": 10,
-  "sox_down_days": 15,
+  "sox_down_days": 14,
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-11-13",
-   "us_date": "2026-11-12",
-   "us": {
-    "sox_ret": -0.005437318219513321,
-    "ndx_ret": -0.003930686589733057,
-    "tsm_ret": -0.01901540039453209,
-    "nvda_ret": -0.0434006416367948,
-    "vix": 18.700000762939453,
-    "us10y": 5.103000164031982
-   },
-   "tw": {
-    "taiex_change_pct": 0.013535035727156886,
-    "market_foreign_net_100m": 288.37
-   },
-   "us_as_of": {
-    "sox_ret": "2026-11-12",
-    "ndx_ret": "2026-11-12",
-    "tsm_ret": "2026-11-12",
-    "nvda_ret": "2026-11-12",
-    "vix": "2026-11-12",
-    "us10y": "2026-11-12"
-   },
-   "off_session": [],
-   "sox_dir": "down",
-   "taiex_dir": "up",
-   "agree": false
-  },
   {
    "tw_date": "2026-11-14",
    "us_date": "2026-11-13",
@@ -915,6 +887,36 @@
    "sox_dir": "up",
    "taiex_dir": "up",
    "agree": true
+  },
+  {
+   "tw_date": "2026-12-18",
+   "us_date": "2026-12-17",
+   "us": {
+    "sox_ret": 0.08645790515036889,
+    "ndx_ret": 0.041438718094974014,
+    "tsm_ret": 0.07099584241469281,
+    "nvda_ret": 0.11753735915511254,
+    "vix": 20.3799991607666,
+    "us10y": 4.894999980926514
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-12-17",
+    "ndx_ret": "2026-12-17",
+    "tsm_ret": "2026-12-17",
+    "nvda_ret": "2026-12-17",
+    "vix": "2026-12-17",
+    "us10y": "2026-12-16"
+   },
+   "off_session": [
+    "us10y"
+   ],
+   "sox_dir": "up",
+   "taiex_dir": null,
+   "agree": null
   }
  ]
 }
