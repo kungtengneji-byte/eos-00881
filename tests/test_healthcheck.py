@@ -109,7 +109,8 @@ def test_a_missing_nav_is_called_out(fake_store):
     d = D0 + timedelta(days=4)
     fake_store[(hc.MARKET, d)] = _snap(d)
     fake_store[(hc.ETF, d)] = _snap(d, nav=None)
-    _report, warn = hc.check(15)
+    # d 是週五：它的 NAV 下週一才會揭露，所以截止日取週二（下週二的 W4）
+    _report, warn = hc.check(15, before=date(2026, 12, 15))
     assert any("NAV 缺值" in w for w in warn)
 
 
@@ -158,7 +159,8 @@ def test_a_gap_before_the_cutoff_is_still_reported(fake_store):
     bad = last + timedelta(days=1)
     fake_store[(hc.MARKET, bad)] = _snap(bad)
     fake_store[(hc.ETF, bad)] = _snap(bad, nav=None)
-    _report, warn = hc.check(15, before=bad + timedelta(days=1))
+    # bad 是週五，下一個營業日（週一）之後的截止日才該到齊
+    _report, warn = hc.check(15, before=bad + timedelta(days=4))
     assert any(str(bad) in w and "NAV 缺值" in w for w in warn)
 
 
@@ -201,3 +203,35 @@ def test_explicit_before_argument(monkeypatch):
                         lambda days, before=None: (seen.update(before=before), ([], []))[1])
     assert hc.main(["--before", "2026-12-15"]) == 0
     assert seen["before"] == date(2026, 12, 15)
+
+
+def test_friday_nav_is_not_due_on_saturday(fake_store):
+    """週五 NAV 只能從週一的 MIS 揭露檔取得：週六的 W4 不該判它缺值。
+
+    2026-12-19（週六）的 W4 就是這樣把 12/18 判成 NAV 缺值而失敗。
+    """
+    last = _fill(fake_store, n=4)                 # 12/7–12/10
+    fri = last + timedelta(days=1)                # 12/11（週五）
+    fake_store[(hc.MARKET, fri)] = _snap(fri)
+    fake_store[(hc.ETF, fri)] = _snap(fri, nav=None)
+    report, warn = hc.check(15, before=fri + timedelta(days=1))   # 週六
+    assert warn == []
+    assert any("暫不列入" in r and str(fri) in r for r in report)
+
+
+def test_midweek_nav_is_due_the_next_day(fake_store):
+    """週二到週五的 W4 檢查前一天：MIS 當天就有，缺了就是真的缺。"""
+    _fill(fake_store, n=3)                        # 12/7–12/9
+    wed = date(2026, 12, 9)
+    fake_store[(hc.ETF, wed)] = _snap(wed, nav=None)
+    _report, warn = hc.check(15, before=date(2026, 12, 10))
+    assert any(str(wed) in w and "NAV 缺值" in w for w in warn)
+
+
+def test_nav_due_rule():
+    fri, sat, mon, tue = (date(2026, 12, 18), date(2026, 12, 19),
+                          date(2026, 12, 21), date(2026, 12, 22))
+    assert hc.next_weekday(fri) == mon
+    assert hc.nav_due(fri, sat) is False
+    assert hc.nav_due(fri, mon) is True
+    assert hc.nav_due(mon, tue) is True

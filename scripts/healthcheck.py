@@ -31,7 +31,7 @@
 from __future__ import annotations
 
 import argparse
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from typing import Any
 
 from eos import schedule, store
@@ -74,6 +74,23 @@ def _line(label: str, block: dict[str, Any]) -> str:
     if miss:
         out += f"　缺 {', '.join(miss)}"
     return out
+
+
+def next_weekday(d: date) -> date:
+    n = d + timedelta(days=1)
+    while n.weekday() >= 5:
+        n += timedelta(days=1)
+    return n
+
+
+def nav_due(d: date, before: date) -> bool:
+    """d 的 NAV 在截止日之前是否該到了。
+
+    國泰投信擋 GitHub 後，NAV 靠證交所 MIS 的「前一營業日淨值」，d 的值要到
+    下一個營業日才揭露。週六的 W4 檢查週五時，下一個營業日（週一）還沒到，
+    缺值是必然的，不算異常；週二的 W4 再檢查就是真的缺。
+    """
+    return next_weekday(d) <= before
 
 
 def check(days: int, before: date | None = None) -> tuple[list[str], list[str]]:
@@ -132,8 +149,13 @@ def check(days: int, before: date | None = None) -> tuple[list[str], list[str]]:
                  if _field(_snap(ETF, d), "nav").get("status") in ("ok", "stale"))
     report.append(f"近 {len(etf_days)} 個交易日的 {ETF} NAV：{nav_ok} 天取得")
     for d in etf_days:
-        if _field(_snap(ETF, d), "nav").get("status") not in ("ok", "stale"):
-            warn.append(f"{d} 的 {ETF} NAV 缺值（折溢價構面 15 分不計分）")
+        if _field(_snap(ETF, d), "nav").get("status") in ("ok", "stale"):
+            continue
+        if not nav_due(d, before):
+            report.append(f"  （{d} 的 NAV 要等下一個營業日 {next_weekday(d)} "
+                          f"才揭露，暫不列入異常）")
+            continue
+        warn.append(f"{d} 的 {ETF} NAV 缺值（折溢價構面 15 分不計分）")
 
     return report, warn
 

@@ -925,6 +925,31 @@ def backfill(cfg: dict, rubric: Rubric, days: int, *, force: bool) -> None:
         score_and_save(cfg, day, rubric, collected, "w4")
 
 
+def nav_catchup(cfg: dict, rubric: Rubric, day: date, *, force: bool,
+                window: str) -> list[date]:
+    """收 NAV 的窗順手補前幾個交易日還缺的 NAV，回傳補到的日子。
+
+    國泰投信 cwapi 擋 GitHub 之後，NAV 只能靠證交所 MIS：它只揭露「前一營業日」
+    一筆，所以週五的 NAV 要到下週一的檔案才有。W4 回補只在週二到週六跑，
+    週二那時 MIS 已換成週一的值 —— 週五 NAV 就永遠補不回來（2026-12-18 實例）。
+    W2 每個交易日晚上都會抓一次 MIS，讓它把「前一營業日」也歸位，這個洞就補上了。
+    日期推不出來的照樣留白（見 sources/twse_mis.py），不會寫錯天。
+    """
+    inst = cfg["instrument"]
+    filled: list[date] = []
+    for d in store.days_before(inst, day, int(cfg.get("backfill_days", 7))):
+        if _is_trading_day(d) is not True:
+            continue
+        if not store.missing_fields(store.load(inst, d) or {}, ("nav",)):
+            continue
+        print(f"\n補 {d} 的 NAV")
+        collected = run_parts(cfg, d, ("nav",), force=force)
+        if any(f.usable for f in collected.values()):
+            score_and_save(cfg, d, rubric, collected, window)
+            filled.append(d)
+    return filled
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="00881 EOS 每日收集")
     ap.add_argument("--instrument", default="00881")
@@ -967,6 +992,8 @@ def main(argv: list[str] | None = None) -> int:
         print("  沒有取得任何欄位，不寫入快照")
         return 1
     score_and_save(cfg, day, rubric, collected, args.window)
+    if "nav" in parts:
+        nav_catchup(cfg, rubric, day, force=force, window=args.window)
     write_index(cfg)
     return 0
 
