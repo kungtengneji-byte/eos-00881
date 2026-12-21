@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-18",
  "first_collected_at": "2026-12-18T08:56:57",
- "updated_at": "2026-12-19T14:02:10",
+ "updated_at": "2026-12-22T04:24:26",
  "windows": [
   "w1",
   "w2",
@@ -12,32 +12,30 @@
  "eos": {
   "rubric_version": "1.1-draft",
   "eos": 65,
-  "raw_eos": 64.70588235294117,
-  "earned": 55.0,
-  "available": 85.0,
-  "coverage_status": "provisional",
+  "raw_eos": 65.0,
+  "earned": 65.0,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
   "rating": "偏有利",
-  "missing": [
-   "A1"
-  ],
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 10.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 10.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.000788 -> 10"
      }
     ]
    },
@@ -242,17 +240,14 @@
     "Top10 最大貢獻 台積電 +1.67%（+0.750%）；最大拖累 台光電 -5.74%（-0.155%）"
    ],
    "quality": [
-    "1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化",
     "Top10上漲家數、Top10加權貢獻 為較舊時點資料",
-    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值"
    ],
    "watch": [
     "距「高機會區」（80 分）尚差 15 分",
-    "距完整填息 55.15 元尚需 44.98%",
-    "當日正式 NAV 尚未發布，折溢價待回補"
+    "距完整填息 55.15 元尚需 44.98%"
    ],
-   "text": "EOS 65/100，屬「偏有利」，較 12-17 持平　改善：E 波動/風險 +2.0、D 海外科技 +0.6　拖累：C 成分股廣度 -3.0　C 成分股廣度：Top10加權貢獻 +0.83%、Top10上漲家數 6/10 檔　E 波動/風險：VIX 20.38、US10Y 4.97、台幣日變動 -0.11%　Top10 最大貢獻 台積電 +1.67%（+0.750%）；最大拖累 台光電 -5.74%（-0.155%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「高機會區」（80 分）尚差 15 分；距完整填息 55.15 元尚需 44.98%；當日正式 NAV 尚未發布，折溢價待回補"
+   "text": "EOS 65/100，屬「偏有利」，較 12-17 持平　改善：E 波動/風險 +2.0、D 海外科技 +0.6　拖累：C 成分股廣度 -3.0　C 成分股廣度：Top10加權貢獻 +0.83%、Top10上漲家數 6/10 檔　E 波動/風險：VIX 20.38、US10Y 4.97、台幣日變動 -0.11%　Top10 最大貢獻 台積電 +1.67%（+0.750%）；最大拖累 台光電 -5.74%（-0.155%）　資料品質：Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值　待觀察：距「高機會區」（80 分）尚差 15 分；距完整填息 55.15 元尚需 44.98%"
   }
  },
  "fields": {
@@ -684,20 +679,20 @@
    "note": "國泰投信權重取得失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；沿用 2026-12-11 存下的權重；權重基準日 2026-12-10，非 2026-12-18 當日權重；歷史日的加權貢獻為估計值"
   },
   "nav": {
-   "value": null,
+   "value": 38.07,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-18，其前一營業日不可能是 2026-12-18"
+   "as_of": "2026-12-18",
+   "status": "ok",
+   "note": "資料日 2026-12-21 的前一營業日淨值（投信報送證交所）"
   },
   "premium": {
-   "value": null,
+   "value": -0.0007880220646178104,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-18，其前一營業日不可能是 2026-12-18"
+   "as_of": "2026-12-18",
+   "status": "ok",
+   "note": "以 TWSE 當日收盤自算（close / nav − 1）"
   }
  }
 }

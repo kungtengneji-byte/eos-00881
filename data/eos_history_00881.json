@@ -1935,10 +1935,10 @@
   "date": "2026-12-18",
   "eos": 65,
   "rating": "偏有利",
-  "coverage": 85.0,
-  "status": "provisional",
-  "A": null,
-  "A_avail": 0.0,
+  "coverage": 100.0,
+  "status": "confirmed",
+  "A": 10.0,
+  "A_avail": 15.0,
   "B": 9.0,
   "B_avail": 25.0,
   "C": 17.0,
@@ -1950,7 +1950,7 @@
   "F": 6.0,
   "F_avail": 10.0,
   "close": 38.04,
-  "premium": null,
+  "premium": -0.0007880220646178104,
   "rsi14": 41.77148776157995,
   "volume_ratio": 0.6835536887240639
  },
@@ -1973,6 +1973,7 @@
   "F": 7.0,
   "F_avail": 10.0,
   "close": 39.29,
+  "premium": null,
   "rsi14": 46.048908970194645,
   "volume_ratio": 0.7370397956354796
  }

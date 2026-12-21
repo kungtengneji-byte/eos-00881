@@ -2,9 +2,10 @@
  "instrument": "00881",
  "trade_date": "2026-12-21",
  "first_collected_at": "2026-12-21T08:39:46",
- "updated_at": "2026-12-22T00:54:35",
+ "updated_at": "2026-12-22T04:24:15",
  "windows": [
   "w1",
+  "w2",
   "w3"
  ],
  "eos": {
@@ -248,9 +249,10 @@
    ],
    "watch": [
     "距「偏有利」（65 分）尚差 2 分",
-    "距完整填息 55.15 元尚需 40.37%"
+    "距完整填息 55.15 元尚需 40.37%",
+    "當日正式 NAV 尚未發布，折溢價待回補"
    ],
-   "text": "EOS 63/100，屬「中性等待」，較 12-18 下降 2 分　改善：C 成分股廣度 +2.0、E 波動/風險 +1.0、F 量價/法人 +1.0　拖累：D 海外科技 -5.5　D 海外科技：SOX +0.14%、Nasdaq +1.92%、TSM ADR -0.56%、NVDA +2.50%　C 成分股廣度：Top10加權貢獻 +2.51%、Top10上漲家數 7/10 檔　Top10 最大貢獻 台積電 +3.29%（+1.476%）；最大拖累 台光電 -1.46%（-0.039%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、Nasdaq、NVDA、SOX、TSM ADR、台幣日變動、US10Y、VIX、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏有利」（65 分）尚差 2 分；距完整填息 55.15 元尚需 40.37%"
+   "text": "EOS 63/100，屬「中性等待」，較 12-18 下降 2 分　改善：C 成分股廣度 +2.0、E 波動/風險 +1.0、F 量價/法人 +1.0　拖累：D 海外科技 -5.5　D 海外科技：SOX +0.14%、Nasdaq +1.92%、TSM ADR -0.56%、NVDA +2.50%　C 成分股廣度：Top10加權貢獻 +2.51%、Top10上漲家數 7/10 檔　Top10 最大貢獻 台積電 +3.29%（+1.476%）；最大拖累 台光電 -1.46%（-0.039%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、Nasdaq、NVDA、SOX、TSM ADR、台幣日變動、US10Y、VIX、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏有利」（65 分）尚差 2 分；距完整填息 55.15 元尚需 40.37%；當日正式 NAV 尚未發布，折溢價待回補"
   }
  },
  "fields": {
@@ -680,6 +682,22 @@
    "as_of": "2026-12-10",
    "status": "stale",
    "note": "國泰投信權重取得失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；沿用 2026-12-11 存下的權重；權重基準日 2026-12-10，非 2026-12-21 當日權重；歷史日的加權貢獻為估計值"
+  },
+  "nav": {
+   "value": null,
+   "source": "證交所 MIS ETF 淨值揭露",
+   "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
+   "as_of": null,
+   "status": "missing",
+   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-21，其前一營業日不可能是 2026-12-21"
+  },
+  "premium": {
+   "value": null,
+   "source": "證交所 MIS ETF 淨值揭露",
+   "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
+   "as_of": null,
+   "status": "missing",
+   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-21，其前一營業日不可能是 2026-12-21"
   }
  }
 }
