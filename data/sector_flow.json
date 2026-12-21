@@ -1,222 +1,8 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "days": 20,
  "source": "TWSE T86 + MI_INDEX + 上市公司基本資料",
  "rows": [
-  {
-   "date": "2026-11-23",
-   "leading": "foreign",
-   "leading_label": "外資",
-   "inflow": [
-    {
-     "key": "27",
-     "label": "通信網路",
-     "amount_100m": 7.01,
-     "lots": 7209.7,
-     "stocks": 43,
-     "confirm_ratio": 0.866,
-     "top": [
-      {
-       "code": "2412",
-       "name": "中華電",
-       "lots": 8496.3,
-       "amount_100m": 13.98,
-       "ret": 0.012307692307692308,
-       "confirmed": true
-      },
-      {
-       "code": "6442",
-       "name": "光聖",
-       "lots": 260.8,
-       "amount_100m": 2.32,
-       "ret": 0.03009259259259259,
-       "confirmed": true
-      },
-      {
-       "code": "3045",
-       "name": "台灣大",
-       "lots": 1206.9,
-       "amount_100m": 1.48,
-       "ret": 0.0,
-       "confirmed": false
-      }
-     ]
-    },
-    {
-     "key": "21",
-     "label": "化學工業",
-     "amount_100m": 2.23,
-     "lots": -255.4,
-     "stocks": 28,
-     "confirm_ratio": 0.351,
-     "top": [
-      {
-       "code": "4722",
-       "name": "國精化",
-       "lots": 2078.6,
-       "amount_100m": 1.87,
-       "ret": -0.06542056074766354,
-       "confirmed": false
-      },
-      {
-       "code": "1717",
-       "name": "長興",
-       "lots": 1282.3,
-       "amount_100m": 0.64,
-       "ret": 0.041666666666666664,
-       "confirmed": true
-      },
-      {
-       "code": "4764",
-       "name": "雙鍵",
-       "lots": 527.6,
-       "amount_100m": 0.45,
-       "ret": -0.0035128805620608904,
-       "confirmed": false
-      }
-     ]
-    },
-    {
-     "key": "20",
-     "label": "其他",
-     "amount_100m": 2.2,
-     "lots": 3367.1,
-     "stocks": 52,
-     "confirm_ratio": 0.894,
-     "top": [
-      {
-       "code": "5871",
-       "name": "中租-KY",
-       "lots": 2824.6,
-       "amount_100m": 2.73,
-       "ret": 0.027659574468085108,
-       "confirmed": true
-      },
-      {
-       "code": "9939",
-       "name": "宏全",
-       "lots": 534.7,
-       "amount_100m": 0.61,
-       "ret": 0.01327433628318584,
-       "confirmed": true
-      },
-      {
-       "code": "9945",
-       "name": "潤泰新",
-       "lots": 940.9,
-       "amount_100m": 0.24,
-       "ret": -0.007936507936507938,
-       "confirmed": false
-      }
-     ]
-    }
-   ],
-   "outflow": [
-    {
-     "key": "ETF",
-     "label": "ETF／受益憑證",
-     "amount_100m": -294.38,
-     "lots": -1015177.6,
-     "stocks": 257,
-     "confirm_ratio": 0.111,
-     "top": [
-      {
-       "code": "0050",
-       "name": "元大台灣50",
-       "lots": -158268.1,
-       "amount_100m": -137.69,
-       "ret": 0.030195381882770867,
-       "confirmed": false
-      },
-      {
-       "code": "00631L",
-       "name": "元大台灣50正2",
-       "lots": -349294.2,
-       "amount_100m": -78.59,
-       "ret": 0.059322033898305086,
-       "confirmed": false
-      },
-      {
-       "code": "00685L",
-       "name": "群益臺灣加權正2",
-       "lots": -270990.4,
-       "amount_100m": -19.46,
-       "ret": 0.05588235294117647,
-       "confirmed": false
-      }
-     ]
-    },
-    {
-     "key": "24",
-     "label": "半導體",
-     "amount_100m": -125.43,
-     "lots": 2222.7,
-     "stocks": 96,
-     "confirm_ratio": 0.148,
-     "top": [
-      {
-       "code": "2330",
-       "name": "台積電",
-       "lots": -7079.6,
-       "amount_100m": -143.71,
-       "ret": 0.015,
-       "confirmed": false
-      },
-      {
-       "code": "3189",
-       "name": "景碩",
-       "lots": -5309.4,
-       "amount_100m": -24.82,
-       "ret": -0.005319148936170213,
-       "confirmed": true
-      },
-      {
-       "code": "6415",
-       "name": "矽力*-KY",
-       "lots": -2928.0,
-       "amount_100m": -8.67,
-       "ret": 0.04409171075837742,
-       "confirmed": false
-      }
-     ]
-    },
-    {
-     "key": "26",
-     "label": "光電",
-     "amount_100m": -27.31,
-     "lots": -36862.9,
-     "stocks": 68,
-     "confirm_ratio": 0.548,
-     "top": [
-      {
-       "code": "3008",
-       "name": "大立光",
-       "lots": -445.2,
-       "amount_100m": -16.12,
-       "ret": -0.013623978201634877,
-       "confirmed": true
-      },
-      {
-       "code": "3481",
-       "name": "群創",
-       "lots": -19749.2,
-       "amount_100m": -5.97,
-       "ret": 0.01001669449081803,
-       "confirmed": false
-      },
-      {
-       "code": "2409",
-       "name": "友達",
-       "lots": -11570.0,
-       "amount_100m": -2.79,
-       "ret": 0.03655913978494624,
-       "confirmed": false
-      }
-     ]
-    }
-   ],
-   "read": "資金流入通信網路（中華電／光聖） +7.0 億，價格同向 87%；流出ETF／受益憑證（元大台灣50／元大台灣50正2） -294.4 億，價格同向 11%；主導法人為外資。"
-  },
   {
    "date": "2026-11-24",
    "leading": "dealer",
@@ -4224,6 +4010,220 @@
     }
    ],
    "read": "資金流入半導體（台積電／聯發科） +114.6 億，價格同向 92%；流出金融保險（中信金／富邦金） -41.3 億，價格同向 97%；主導法人為外資。"
+  },
+  {
+   "date": "2026-12-21",
+   "leading": "foreign",
+   "leading_label": "外資",
+   "inflow": [
+    {
+     "key": "24",
+     "label": "半導體",
+     "amount_100m": 403.35,
+     "lots": 78973.5,
+     "stocks": 95,
+     "confirm_ratio": 0.994,
+     "top": [
+      {
+       "code": "2330",
+       "name": "台積電",
+       "lots": 8944.5,
+       "amount_100m": 196.33,
+       "ret": 0.03294117647058824,
+       "confirmed": true
+      },
+      {
+       "code": "2454",
+       "name": "聯發科",
+       "lots": 2306.0,
+       "amount_100m": 88.32,
+       "ret": 0.05509641873278237,
+       "confirmed": true
+      },
+      {
+       "code": "3711",
+       "name": "日月光投控",
+       "lots": 4114.4,
+       "amount_100m": 22.55,
+       "ret": 0.04182509505703422,
+       "confirmed": true
+      }
+     ]
+    },
+    {
+     "key": "ETF",
+     "label": "ETF／受益憑證",
+     "amount_100m": 93.43,
+     "lots": 183562.5,
+     "stocks": 257,
+     "confirm_ratio": 0.997,
+     "top": [
+      {
+       "code": "0050",
+       "name": "元大台灣50",
+       "lots": 54017.1,
+       "amount_100m": 50.32,
+       "ret": 0.034999999999999996,
+       "confirmed": true
+      },
+      {
+       "code": "00631L",
+       "name": "元大台灣50正2",
+       "lots": 113826.6,
+       "amount_100m": 29.04,
+       "ret": 0.0722992854140395,
+       "confirmed": true
+      },
+      {
+       "code": "00685L",
+       "name": "群益臺灣加權正2",
+       "lots": 133019.9,
+       "amount_100m": 10.93,
+       "ret": 0.0731070496083551,
+       "confirmed": true
+      }
+     ]
+    },
+    {
+     "key": "27",
+     "label": "通信網路",
+     "amount_100m": 66.99,
+     "lots": 37340.7,
+     "stocks": 43,
+     "confirm_ratio": 0.722,
+     "top": [
+      {
+       "code": "6285",
+       "name": "啟碁",
+       "lots": 14972.3,
+       "amount_100m": 41.47,
+       "ret": 0.0992063492063492,
+       "confirmed": true
+      },
+      {
+       "code": "2412",
+       "name": "中華電",
+       "lots": 7599.4,
+       "amount_100m": 13.11,
+       "ret": 0.0,
+       "confirmed": false
+      },
+      {
+       "code": "3045",
+       "name": "台灣大",
+       "lots": 5130.9,
+       "amount_100m": 6.54,
+       "ret": -0.007782101167315175,
+       "confirmed": false
+      }
+     ]
+    }
+   ],
+   "outflow": [
+    {
+     "key": "17",
+     "label": "金融保險",
+     "amount_100m": -26.25,
+     "lots": -80227.5,
+     "stocks": 30,
+     "confirm_ratio": 0.59,
+     "top": [
+      {
+       "code": "2891",
+       "name": "中信金",
+       "lots": -26620.5,
+       "amount_100m": -14.72,
+       "ret": 0.04734848484848485,
+       "confirmed": false
+      },
+      {
+       "code": "2890",
+       "name": "永豐金",
+       "lots": -27602.4,
+       "amount_100m": -9.4,
+       "ret": -0.013043478260869566,
+       "confirmed": true
+      },
+      {
+       "code": "2880",
+       "name": "華南金",
+       "lots": -21068.8,
+       "amount_100m": -7.58,
+       "ret": -0.02702702702702703,
+       "confirmed": true
+      }
+     ]
+    },
+    {
+     "key": "08",
+     "label": "玻璃陶瓷",
+     "amount_100m": -5.42,
+     "lots": -10053.0,
+     "stocks": 5,
+     "confirm_ratio": 1.0,
+     "top": [
+      {
+       "code": "1802",
+       "name": "台玻",
+       "lots": -9969.0,
+       "amount_100m": -5.38,
+       "ret": -0.0018484288354898336,
+       "confirmed": true
+      },
+      {
+       "code": "1809",
+       "name": "中釉",
+       "lots": -115.6,
+       "amount_100m": -0.03,
+       "ret": -0.0033783783783783786,
+       "confirmed": true
+      },
+      {
+       "code": "1810",
+       "name": "和成",
+       "lots": -33.4,
+       "amount_100m": -0.01,
+       "ret": 0.0,
+       "confirmed": true
+      }
+     ]
+    },
+    {
+     "key": "30",
+     "label": "資訊服務",
+     "amount_100m": -4.28,
+     "lots": -3460.1,
+     "stocks": 11,
+     "confirm_ratio": 0.0,
+     "top": [
+      {
+       "code": "3029",
+       "name": "零壹",
+       "lots": -1154.0,
+       "amount_100m": -1.98,
+       "ret": 0.06191950464396285,
+       "confirmed": false
+      },
+      {
+       "code": "2471",
+       "name": "資通",
+       "lots": -1833.0,
+       "amount_100m": -1.8,
+       "ret": 0.032563025210084036,
+       "confirmed": false
+      },
+      {
+       "code": "2468",
+       "name": "華經",
+       "lots": -858.1,
+       "amount_100m": -0.62,
+       "ret": 0.008438818565400843,
+       "confirmed": false
+      }
+     ]
+    }
+   ],
+   "read": "資金流入半導體（台積電／聯發科） +403.4 億，價格同向 99%；流出金融保險（中信金／永豐金） -26.3 億，價格同向 59%；主導法人為外資。"
   }
  ]
 }
