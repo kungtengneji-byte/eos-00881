@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-16",
  "first_collected_at": "2026-12-16T17:35:55",
- "updated_at": "2026-12-17T05:52:50",
+ "updated_at": "2026-12-23T16:52:53",
  "windows": [
   "w1",
   "w2",
@@ -926,6 +926,30 @@
    "value": 33.66,
    "source": "TAIFEX 選擇權買賣權比",
    "url": "https://www.taifex.com.tw/cht/3/pcRatioDown",
+   "as_of": "2026-12-16",
+   "status": "ok",
+   "note": ""
+  },
+  "ms_stock_turnover_100m": {
+   "value": 7768.28419751,
+   "source": "TWSE MI_INDEX 大盤統計資訊",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-16",
+   "status": "ok",
+   "note": ""
+  },
+  "ms_etf_turnover_100m": {
+   "value": 1147.86084451,
+   "source": "TWSE MI_INDEX 大盤統計資訊",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json",
+   "as_of": "2026-12-16",
+   "status": "ok",
+   "note": ""
+  },
+  "ms_total_turnover_100m": {
+   "value": 8955.44782252,
+   "source": "TWSE MI_INDEX 大盤統計資訊",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json",
    "as_of": "2026-12-16",
    "status": "ok",
    "note": ""
