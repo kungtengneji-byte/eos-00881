@@ -22,14 +22,20 @@ data/market_report.json 給報表讀。
 
 下午 3 點半以前的成交金額還會再變（外幣 ETF 要等當日匯率、盤後交易也還沒
 併入）：2026-12-22 15:28 讀到 7,260.05 億，晚上是 7,313.93 億。
-所以 final 的定義是「成交統計的總計」與「FMTQIK 成交金額」相差 0.01 億以內，
-兩支端點各自更新，對得上才算定版。
+所以 final 要兩個條件都成立：
+
+  1. 「成交統計的總計」與「FMTQIK 成交金額」相差 0.01 億以內。
+  2. 這一份是資料日 21:00 以後收的。
+
+只有第 1 條不夠：兩支端點在盤後初值階段也會一致，2026-12-23 16:54 就是
+兩邊都還停在 15:01 的 7,315.67 億而互相對得上。21:00 取自實測：
+2026-12-18 那天 21:57 收到的已經是最後的值。證交所沒有公布定版時刻。
 """
 
 from __future__ import annotations
 
 import json
-from datetime import date, datetime
+from datetime import date, datetime, time
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -45,6 +51,7 @@ LATEST = ROOT / "data" / "market_report.json"
 MARKET = "TWMARKET"
 E8 = 1e8
 FINAL_TOLERANCE_100M = 0.01
+FINAL_AFTER = time(21, 0)      # 台北時間；workflow 與本機都設 Asia/Taipei
 
 TOP_STOCKS = 20          # 每個法人、每一側列幾檔
 TOP_ETFS = 15            # 成交背離規格要前 15 名
@@ -115,8 +122,15 @@ def _100m(yuan: int | None) -> float | None:
     return None if yuan is None else round(yuan / E8, 4)
 
 
+def collected_late_enough(day: date, raw: dict[str, Any] | None) -> bool:
+    at = (raw or {}).get("collected_at")
+    return bool(at) and datetime.fromisoformat(at) >= datetime.combine(day, FINAL_AFTER)
+
+
 def is_final(day: date, raw: dict[str, Any] | None) -> bool:
-    """成交統計總計與 FMTQIK 相差 0.01 億以內才算定版。缺任一邊都不算。"""
+    """兩邊總計相符、而且是資料日 21:00 以後收的，才算定版。缺任一邊都不算。"""
+    if not collected_late_enough(day, raw):
+        return False
     total = turnover_amount((raw or {}).get("turnover") or [], "總計")
     fmtqik = _market_value(day, "market_turnover_100m")
     if total is None or fmtqik is None:
@@ -252,7 +266,7 @@ def build_report(end: date) -> dict[str, Any] | None:
         "prev_trade_date": prev_day.isoformat() if prev_day else None,
         "sources": {"mi_index": stock_prices_url(end), "t86": stock_institutional_url(end)},
         "notes": [
-            "final=true 才算定版：成交統計總計與 FMTQIK 成交金額相差 0.01 億以內",
+            "final=true 才算定版：資料日 21:00 後收集，且成交統計總計與 FMTQIK 成交金額相差 0.01 億以內",
             "外資不含外資自營商（同 TWT38U 第一組）；自營商為自行買賣＋避險合計（同 TWT43U 第三組）；皆不含權證",
             "est_100m 為淨買賣股數乘當日收盤的估算，不是證交所公布的金額",
             "null 代表證交所沒有這個值，不是 0",
