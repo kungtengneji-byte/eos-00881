@@ -32,7 +32,7 @@ from typing import Any, Callable
 
 import yaml
 
-from eos import (engine, export, marketflow, schedule, sectorflow,
+from eos import (dayreport, engine, export, marketflow, schedule, sectorflow,
                  series as series_mod, stockflow, store, summary, usmap, washout)
 from eos.models import Field, Status
 from eos.rubric import Rubric
@@ -58,10 +58,16 @@ PARTS_BY_WINDOW = {
 # W2 再抓一次讓合併規則以較新的覆蓋。
 PARTS_BY_WINDOW_MARKET = {
     "w1": ("market_index", "market_institutional", "market_margin",
-           "market_futures", "market_stocks", "market_breadth", "market_pcratio"),
+           "market_futures", "market_stocks", "market_breadth", "market_pcratio",
+           "market_report"),
     # 融資同時排在 W2：MI_MARGN 要當天晚上才發布，W1 的 15:15 一定抓不到。
     # 2026-09-25 起連續四週的 margin 都是缺值就是因為只排在 W1。
-    "w2": ("market_futures", "market_pcratio", "market_margin"),
+    # 成交金額、逐檔法人與早報明細也在 W2 再收一次：W1 準時跑的話，這三項都還沒
+    # 定案。2026-12-22 15:28 讀到的成交金額是 7,260.05 億，晚上是 7,313.93 億；
+    # T86 在同一時間還是空的。只排 W1 就會讓隔天早上 8 點的報表缺法人排行。
+    # 順序有意義：market_report 的定版判斷要拿剛更新的成交金額來比。
+    "w2": ("market_index", "market_futures", "market_pcratio", "market_margin",
+           "market_stocks", "market_report"),
     "w3": ("market_overseas",),
 }
 
@@ -285,6 +291,33 @@ def part_market_stocks(cfg: dict, day: date, **_: Any) -> dict[str, Field]:
         name="stock_flow_count", value=len(nets), source="TWSE T86", url=url,
         as_of=day.isoformat(), status=Status.OK,
         note="當日有法人交易紀錄的檔數，明細存於 data/stocks/")}
+
+
+def part_market_report(cfg: dict, day: date, **_: Any) -> dict[str, Field]:
+    """早報明細：類股指數、成交統計、ETF 個別成交（見 eos/dayreport.py）。
+
+    完整的表存成獨立逐日檔 data/report/，快照只放三個彙總數字 ——
+    快照若超過約 3.9 萬字，早報讀取端會把它截斷，連原本讀得到的欄位都會掉。
+    """
+    src = "TWSE MI_INDEX 大盤統計資訊"
+    names = ("ms_stock_turnover_100m", "ms_etf_turnover_100m", "ms_total_turnover_100m")
+    _throttle_twse()
+    parsed, url = twse.fetch_market_report(day)
+    if parsed is None:
+        # 空的不存：不能讓「還沒公布」蓋掉已經收到的那一份
+        return {n: Field.missing(n, source=src, url=url, note="尚未公布或休市")
+                for n in names}
+    dayreport.save_day(day, parsed, url=url)
+
+    out: dict[str, Field] = {}
+    for name, label in zip(names, ("一般股票", "ETF", "總計")):
+        amount = twse.turnover_amount(parsed["turnover"], label)
+        if amount is None:
+            out[name] = Field.missing(name, source=src, url=url, note=f"查無「{label}」列")
+            continue
+        out[name] = Field(name=name, value=amount / 1e8, source=src, url=url,
+                          as_of=day.isoformat(), status=Status.OK)
+    return out
 
 
 def part_nav(cfg: dict, day: date, **_: Any) -> dict[str, Field]:
@@ -661,6 +694,7 @@ PARTS: dict[str, Callable[..., dict[str, Field]]] = {
     "market_stocks": part_market_stocks,
     "market_breadth": part_market_breadth,
     "market_pcratio": part_market_pcratio,
+    "market_report": part_market_report,
 }
 
 
@@ -829,7 +863,21 @@ def write_index(cfg: dict) -> None:
                                                   stockflow.DEFAULT_DETAIL_DAYS)))
     _sector_report(st)
     _us_map_report(cfg)
+    _day_report()
     _export()
+
+
+def _day_report() -> None:
+    """早報明細的彙整檔。失敗不影響其他報表與當天資料。"""
+    try:
+        path = dayreport.write_report()
+    except Exception as exc:                      # noqa: BLE001
+        print(f"  早報明細彙整失敗：{type(exc).__name__}: {exc}")
+        return
+    if path is not None:
+        rep = json.loads(path.read_text(encoding="utf-8"))
+        print(f"  早報明細 {rep['trade_date']}　{'已定版' if rep['final'] else '尚未定版'}"
+              f"　法人排行 {rep['rankings']['status']}")
 
 
 def _us_map_report(cfg: dict) -> None:
@@ -904,6 +952,13 @@ def backfill(cfg: dict, rubric: Rubric, days: int, *, force: bool) -> None:
         for day in sorted(stockflow.missing_days(targets)):
             print(f"\n回補 {day} 的逐檔法人明細")
             collected = run_parts(cfg, day, ("market_stocks",), force=force)
+            if collected:
+                score_and_save(cfg, day, rubric, collected, "w4")
+        # 早報明細同理。成交金額要一起重抓：定版與否是兩邊互比出來的，
+        # 只更新一邊的話，卡在盤後初值的那天永遠對不上
+        for day in dayreport.pending_days(targets):
+            print(f"\n回補 {day} 的早報明細")
+            collected = run_parts(cfg, day, ("market_index", "market_report"), force=force)
             if collected:
                 score_and_save(cfg, day, rubric, collected, "w4")
 

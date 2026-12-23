@@ -610,3 +610,115 @@ def breadth_fields(parsed: dict[str, float | None], day: date, *, url: str) -> d
 def fetch_breadth(day: date) -> dict[str, Field]:
     url = breadth_url(day)
     return breadth_fields(parse_breadth(fetch_json(url), url=url), day, url=url)
+
+
+# ---------------------------------------------------------------- 早報明細表
+
+# 早上 8 點的「台股大盤資金流向分析」報表要的三張表。type=ALLBUT0999 一次
+# 就回傳全部，不必分 IND／MS／0099P 打三次；三張表也因此必定是同一個時點。
+_PRICE_INDEX_HINT = "價格指數(臺灣證券交易所)"
+_TURNOVER_HINT = "大盤統計資訊"
+
+# 價格指數表：指數、收盤指數、漲跌(+/-)、漲跌點數、漲跌百分比(%)、特殊處理註記
+_IX_NAME, _IX_CLOSE, _IX_UPDOWN, _IX_DIFF, _IX_PCT = 0, 1, 2, 3, 4
+# 大盤統計資訊：成交統計、成交金額(元)、成交股數(股)、成交筆數
+_TO_LABEL, _TO_AMOUNT, _TO_SHARES, _TO_TRADES = 0, 1, 2, 3
+# 每日收盤行情：證券代號、證券名稱、成交股數、成交筆數、成交金額、…
+_PRICE_NAME, _PRICE_SHARES, _PRICE_AMOUNT = 1, 2, 4
+
+
+def _int(raw: Any) -> int | None:
+    v = to_float(raw)
+    return None if v is None else int(v)
+
+
+def is_listed_etf(code: str) -> bool:
+    """上市 ETF 一律以 00 開頭；01 開頭是 REITs、02 開頭是 ETN。
+
+    與 streaks_core.is_etf（0 開頭就算）刻意不同：這裡要對得上
+    證交所 0099P 那張「每日收盤行情(ETF)」表的範圍。
+    """
+    return code.startswith("00")
+
+
+def parse_market_report(payload: dict[str, Any], day: date, *,
+                        url: str = "") -> dict[str, Any] | None:
+    """類股指數、成交統計、ETF 個別成交。尚未公布或休市回 None。
+
+    **回應的 date 必須等於要的那一天。** 早報之所以長期缺這幾項，就是因為
+    讀到證交所網址的舊副本；日期對不上就丟例外，不把別天的數字存成當天。
+
+    收盤前後查當天會拿到 stat=OK、表格標題也對、但 data 是空的回應
+    （2026-12-22 13:42 實測）—— 那是還沒公布，不是零成交，一律回 None。
+    """
+    if not isinstance(payload, dict) or payload.get("stat") != "OK":
+        return None                                   # 休市或查無資料
+    got = str(payload.get("date", "")).strip()
+    if got != f"{day:%Y%m%d}":
+        raise UnexpectedPayload(f"{url} 回應日期 {got or '空白'} 不是 {day}")
+
+    indices: list[dict[str, Any]] = []
+    turnover: list[dict[str, Any]] = []
+    etfs: dict[str, dict[str, Any]] = {}
+    for table in payload.get("tables") or []:
+        title = str((table or {}).get("title", ""))
+        rows = (table or {}).get("data") or []
+        if _PRICE_INDEX_HINT in title:
+            for row in rows:
+                if len(row) <= _IX_PCT:
+                    continue
+                indices.append({
+                    "name": str(row[_IX_NAME]).strip(),
+                    "close": to_float(row[_IX_CLOSE]),
+                    "change": _signed_diff(row[_IX_UPDOWN], row[_IX_DIFF]),
+                    "change_pct": to_float(row[_IX_PCT]),
+                })
+        elif _TURNOVER_HINT in title:
+            for row in rows:
+                if len(row) <= _TO_TRADES:
+                    continue
+                turnover.append({
+                    "item": str(row[_TO_LABEL]).strip(),
+                    "amount": _int(row[_TO_AMOUNT]),
+                    "shares": _int(row[_TO_SHARES]),
+                    "trades": _int(row[_TO_TRADES]),
+                })
+        elif _PRICE_TABLE_HINT in title:
+            for row in rows:
+                if len(row) <= _PRICE_DIFF:
+                    continue
+                code = str(row[_PRICE_CODE]).strip()
+                if not is_listed_etf(code):
+                    continue
+                close = to_float(row[_PRICE_CLOSE])
+                diff = _signed_diff(row[_PRICE_UPDOWN], row[_PRICE_DIFF])
+                prev = None if close is None or diff is None else close - diff
+                etfs[code] = {
+                    "name": str(row[_PRICE_NAME]).strip(),
+                    "amount": _int(row[_PRICE_AMOUNT]),
+                    "shares": _int(row[_PRICE_SHARES]),
+                    "close": close,
+                    "change_pct": round(diff / prev * 100, 2) if prev else None,
+                }
+
+    if not indices or not etfs or not turnover_amount(turnover, "總計"):
+        return None
+    return {"indices": indices, "turnover": turnover, "etfs": etfs}
+
+
+def turnover_amount(rows: list[dict[str, Any]], name: str) -> int | None:
+    """從成交統計取一列的金額（元）。比對名稱、不比對前面的編號。
+
+    「1.一般股票」「4.ETF」的編號會隨證交所增減項目而變動，
+    「總計(1~15)」括號裡的範圍也是。
+    """
+    for r in rows:
+        label = re.sub(r"^\d+\.", "", r["item"])
+        if label == name or label.startswith(name + "("):
+            return r["amount"]
+    return None
+
+
+def fetch_market_report(day: date) -> tuple[dict[str, Any] | None, str]:
+    url = stock_prices_url(day)
+    return parse_market_report(fetch_json(url), day, url=url), url

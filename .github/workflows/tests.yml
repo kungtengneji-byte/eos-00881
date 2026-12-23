@@ -36,3 +36,6 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 重抓 fixture 並比對結構
         run: python -m scripts.refresh_fixtures --check
+      - name: 核對早報明細（MI_INDEX 與法人排行口徑，不寫檔）
+        if: always()
+        run: python -m scripts.check_report_source
