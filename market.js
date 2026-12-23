@@ -370,7 +370,8 @@
     "avg_sell_wave_cumulative_100m",
   ]);
   const M100_PLAIN = new Set(["market_turnover_100m", "margin_balance_100m",
-                              "margin_prev_100m"]);
+                              "margin_prev_100m", "ms_stock_turnover_100m",
+                              "ms_etf_turnover_100m", "ms_total_turnover_100m"]);
   const OI_SIGNED = new Set(["foreign_futures_net_oi", "dealer_futures_net_oi",
                              "trust_futures_net_oi", "foreign_futures_oi_change_5d"]);
   const OI_PLAIN = new Set(["foreign_futures_long_oi", "foreign_futures_short_oi"]);
@@ -396,6 +397,9 @@
     taiex_open: { g: "大盤行情", o: 5, label: "開盤" },
     taiex_high: { g: "大盤行情", o: 6, label: "盤中最高", f: "壓力2／F4 分母" },
     taiex_low: { g: "大盤行情", o: 7, label: "盤中最低", f: "W3b" },
+    ms_stock_turnover_100m: { g: "大盤行情", o: 8, label: "成交值：一般股票" },
+    ms_etf_turnover_100m: { g: "大盤行情", o: 9, label: "成交值：ETF" },
+    ms_total_turnover_100m: { g: "大盤行情", o: 10, label: "成交值：成交統計總計" },
 
     market_foreign_net_100m: { g: "法人資金", o: 1, label: "外資現貨買賣超", f: "F1/F2" },
     foreign_net_100m: { g: "法人資金", o: 2, label: "外資買賣超（同上，供 00881 模型使用）" },

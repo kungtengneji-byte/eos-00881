@@ -238,6 +238,30 @@ Imperva challenge。本專案**不繞過**這類機制，兩者皆已剔除並�
 8 個有人工判讀可對照的錨點日被鎖在 `tests/test_engine.py` 的回歸測試裡，
 改動 rubric 就會失敗。資料齊全的兩天（9/3、9/24）誤差為 −2 與 **0**。
 
+## 早報明細
+
+每天早上 8 點的「台股大盤資金流向分析」報表讀這一份，網址固定、不帶日期：
+
+    data/market_report.json
+
+| 區塊 | 內容 | 來源 |
+|---|---|---|
+| `sectors` | 八大類股強弱與全部類股指數 | TWSE MI_INDEX |
+| `turnover` | 成交統計各項，與近 10 個交易日的一般股票／ETF／總計 | TWSE MI_INDEX、FMTQIK |
+| `etf_top` | ETF 成交金額前 15 名，附前一交易日金額 | TWSE MI_INDEX |
+| `rankings` | 外資、投信、自營商買超與賣超各 20 檔 | TWSE T86 |
+| `checks` | 四項互相對帳的結果 | — |
+
+讀取前先看兩個欄位：`trade_date` 是不是要的那一天，`final` 是不是 `true`。
+`final` 的定義是成交統計總計與 FMTQIK 成交金額相差 0.01 億以內。
+當天缺的區塊標 `missing` 並留空，不拿前一天的頂替。
+
+逐日原始值存在 `data/report/YYYY-MM-DD.json`。要對真實來源核對（不寫檔）：
+
+```bash
+python -m scripts.check_report_source --date 2026-12-22
+```
+
 ## 收集排程
 
 | 窗 | 台灣時間 | 內容 |
@@ -250,7 +274,8 @@ Imperva challenge。本專案**不繞過**這類機制，兩者皆已剔除並�
 | W4 | 隔日 09:05 | 回補過去 7 天所有缺值 | — |
 
 大盤走同一套窗，內容不同：W1 收加權指數、三大法人、融資餘額、期貨未平倉
-與全市場逐檔法人；W2 再抓一次期貨（定版較晚）；W3 收費半與美債。
+與全市場逐檔法人；W2 再抓一次期貨、成交金額、逐檔法人與早報明細
+（下午 3 點半前這幾項還沒定案）；W3 收費半與美債。
 兩個標的在同一個 job 裡依序跑，一個失敗不中止另一個。
 
 由 `.github/workflows/collect.yml` 自動執行，結果直接 commit 回 repo，
