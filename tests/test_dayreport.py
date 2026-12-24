@@ -115,16 +115,29 @@ def test_holiday_returns_none():
 
 # ---------------------------------------------------------------- 定版
 
+def _at(parsed, when):
+    return {**parsed, "collected_at": when}
+
+
 def test_final_needs_both_totals_to_agree(env, parsed):
-    assert dayreport.is_final(MON, parsed)
+    raw = _at(parsed, "2026-12-21T21:57:09")
+    assert dayreport.is_final(MON, raw)
     _snapshot(MON, 39520.69, FMTQIK_MON - 0.02)          # 差 200 萬元
-    assert not dayreport.is_final(MON, parsed)
+    assert not dayreport.is_final(MON, raw)
+
+
+def test_afternoon_agreement_is_not_final(env, parsed):
+    """下午兩支端點都是盤後初值，也會互相一致（2026-12-23 16:54 實例）。"""
+    assert not dayreport.is_final(MON, _at(parsed, "2026-12-21T16:54:03"))
+    assert not dayreport.is_final(MON, _at(parsed, "2026-12-21T20:59:59"))
+    assert dayreport.is_final(MON, _at(parsed, "2026-12-22T02:11:00"))      # W2 跨日
+    assert not dayreport.is_final(MON, parsed)                             # 不知道何時收的
 
 
 def test_final_is_false_when_either_side_is_missing(env, parsed):
     assert not dayreport.is_final(MON, None)
     _snapshot(MON, 39520.69, None)
-    assert not dayreport.is_final(MON, parsed)
+    assert not dayreport.is_final(MON, _at(parsed, "2026-12-21T21:57:09"))
 
 
 def test_pending_days_are_trading_days_without_a_final_file(env, parsed):
