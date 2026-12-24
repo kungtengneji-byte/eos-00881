@@ -1314,5 +1314,19 @@
   "market_foreign_net_100m": 104.37,
   "foreign_futures_net_oi": -98603.0,
   "margin_balance_100m": 4202.30102
+ },
+ {
+  "date": "2026-12-24",
+  "eos": 56,
+  "rating": "可續買但進入賣壓測試區",
+  "coverage": 100.0,
+  "status": "confirmed",
+  "LIGHT": 55.90659953206859,
+  "LIGHT_avail": 100.0,
+  "taiex": 38040.02,
+  "taiex_change_pct": 0.02062964015311583,
+  "market_foreign_net_100m": 253.0,
+  "foreign_futures_net_oi": -99484.0,
+  "margin_balance_100m": null
  }
 ]

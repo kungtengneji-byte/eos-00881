@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-23",
  "first_collected_at": "2026-12-23T09:40:26",
- "updated_at": "2026-12-24T03:40:15",
+ "updated_at": "2026-12-24T15:15:40",
  "windows": [
   "w1",
   "w2",
@@ -11,33 +11,31 @@
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": 30,
-  "raw_eos": 29.941176470588232,
-  "earned": 25.45,
-  "available": 85.0,
-  "coverage_status": "provisional",
+  "eos": 31,
+  "raw_eos": 30.75,
+  "earned": 30.75,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
   "rating": "高風險區",
-  "missing": [
-   "A1"
-  ],
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 10.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 10.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "0.002486 -> 10"
      }
     ]
    },
@@ -118,7 +116,7 @@
    "D": {
     "key": "D",
     "name": "海外科技領先因子",
-    "earned": 5.45,
+    "earned": 0.75,
     "available": 15.0,
     "max": 15.0,
     "complete": true,
@@ -135,11 +133,11 @@
      {
       "id": "D2",
       "name": "TSM ADR",
-      "earned": 3.2,
+      "earned": 0.0,
       "available": 4.0,
       "max": 4.0,
       "scored": true,
-      "detail": "0.008393 -> 80% x 4"
+      "detail": "-0.03058 -> 0% x 4"
      },
      {
       "id": "D3",
@@ -153,11 +151,11 @@
      {
       "id": "D4",
       "name": "NVDA",
-      "earned": 1.5,
+      "earned": 0.0,
       "available": 3.0,
       "max": 3.0,
       "scored": true,
-      "detail": "0.001558 -> 50% x 3"
+      "detail": "-0.04603 -> 0% x 3"
      }
     ]
    },
@@ -185,7 +183,7 @@
       "available": 5.0,
       "max": 5.0,
       "scored": true,
-      "detail": "5.01 -> 1"
+      "detail": "5.011 -> 1"
      },
      {
       "id": "E3",
@@ -228,36 +226,34 @@
    }
   },
   "summary": {
-   "headline": "EOS 30/100，屬「高風險區」，較 12-22 下降 13 分",
+   "headline": "EOS 31/100，屬「高風險區」，較 12-22 下降 12 分",
    "drivers": [
     "E 波動/風險 +1.0"
    ],
    "drags": [
-    "D 海外科技 -2.9",
-    "B 含息趨勢/回檔 -3.0"
+    "A 價格/折溢價 -3.0",
+    "B 含息趨勢/回檔 -3.0",
+    "D 海外科技 -7.6"
    ],
    "evidence": [
-    "B 含息趨勢/回檔：RSI14 38.44、20日回檔 -17.71%、RV20 +60.10%",
-    "D 海外科技：SOX -4.57%、Nasdaq -1.08%、TSM ADR +0.84%、NVDA +0.16%",
+    "D 海外科技：SOX -4.57%、Nasdaq -1.08%、TSM ADR -3.06%、NVDA -4.60%",
+    "A 價格/折溢價：折溢價 +0.25%",
     "Top10 最大貢獻 廣達 +1.05%（+0.026%）；最大拖累 台積電 -3.73%（-1.671%）"
    ],
    "quality": [
-    "1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化",
-    "Top10上漲家數、NVDA、TSM ADR、US10Y、Top10加權貢獻 為較舊時點資料",
-    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "Top10上漲家數、Top10加權貢獻 為較舊時點資料",
+    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值"
    ],
    "watch": [
-    "距「偏不利」（35 分）尚差 5 分",
-    "距完整填息 55.15 元尚需 51.97%",
-    "當日正式 NAV 尚未發布，折溢價待回補"
+    "距「偏不利」（35 分）尚差 4 分",
+    "距完整填息 55.15 元尚需 51.97%"
    ],
-   "text": "EOS 30/100，屬「高風險區」，較 12-22 下降 13 分　改善：E 波動/風險 +1.0　拖累：D 海外科技 -2.9、B 含息趨勢/回檔 -3.0　B 含息趨勢/回檔：RSI14 38.44、20日回檔 -17.71%、RV20 +60.10%　D 海外科技：SOX -4.57%、Nasdaq -1.08%、TSM ADR +0.84%、NVDA +0.16%　Top10 最大貢獻 廣達 +1.05%（+0.026%）；最大拖累 台積電 -3.73%（-1.671%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、NVDA、TSM ADR、US10Y、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏不利」（35 分）尚差 5 分；距完整填息 55.15 元尚需 51.97%；當日正式 NAV 尚未發布，折溢價待回補"
+   "text": "EOS 31/100，屬「高風險區」，較 12-22 下降 12 分　改善：E 波動/風險 +1.0　拖累：A 價格/折溢價 -3.0、B 含息趨勢/回檔 -3.0、D 海外科技 -7.6　D 海外科技：SOX -4.57%、Nasdaq -1.08%、TSM ADR -3.06%、NVDA -4.60%　A 價格/折溢價：折溢價 +0.25%　Top10 最大貢獻 廣達 +1.05%（+0.026%）；最大拖累 台積電 -3.73%（-1.671%）　資料品質：Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值　待觀察：距「偏不利」（35 分）尚差 4 分；距完整填息 55.15 元尚需 51.97%"
   }
  },
  "fields": {
   "sox_ret": {
-   "value": -0.04572414787481671,
+   "value": -0.04572366565126462,
    "source": "Yahoo Finance ^SOX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
    "as_of": "2026-12-22",
@@ -273,20 +269,20 @@
    "note": ""
   },
   "tsm_ret": {
-   "value": 0.008392978670700213,
+   "value": -0.030583208428388242,
    "source": "Yahoo Finance TSM",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=3mo",
-   "as_of": "2026-12-21",
-   "status": "stale",
-   "note": "美股資料為 2026-12-21，較預期的 2026-12-22 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-22",
+   "status": "ok",
+   "note": ""
   },
   "nvda_ret": {
-   "value": 0.0015578616258422606,
+   "value": -0.04602665196023226,
    "source": "Yahoo Finance NVDA",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=3mo",
-   "as_of": "2026-12-21",
-   "status": "stale",
-   "note": "美股資料為 2026-12-21，較預期的 2026-12-22 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-22",
+   "status": "ok",
+   "note": ""
   },
   "vix": {
    "value": 17.350000381469727,
@@ -297,12 +293,12 @@
    "note": ""
   },
   "us10y": {
-   "value": 5.010000228881836,
+   "value": 5.011000156402588,
    "source": "Yahoo Finance ^TNX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=3mo",
-   "as_of": "2026-12-21",
-   "status": "stale",
-   "note": "美股資料為 2026-12-21，較預期的 2026-12-22 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-22",
+   "status": "ok",
+   "note": ""
   },
   "usdtwd": {
    "value": 33.01570129394531,
@@ -684,20 +680,20 @@
    "note": "國泰投信權重取得失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；沿用 2026-12-11 存下的權重；權重基準日 2026-12-10，非 2026-12-23 當日權重；歷史日的加權貢獻為估計值"
   },
   "nav": {
-   "value": null,
+   "value": 36.2,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-23，其前一營業日不可能是 2026-12-23"
+   "as_of": "2026-12-23",
+   "status": "ok",
+   "note": "資料日 2026-12-24 的前一營業日淨值（投信報送證交所）"
   },
   "premium": {
-   "value": null,
+   "value": 0.0024861878453037445,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-23，其前一營業日不可能是 2026-12-23"
+   "as_of": "2026-12-23",
+   "status": "ok",
+   "note": "以 TWSE 當日收盤自算（close / nav − 1）"
   }
  }
 }

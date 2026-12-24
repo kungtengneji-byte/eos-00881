@@ -2,8 +2,6 @@
  "as_of": "2026-12-24",
  "days": 30,
  "off_session_fields": [
-  "nvda_ret",
-  "tsm_ret",
   "us10y",
   "vix"
  ],
@@ -63,12 +61,12 @@
  },
  "stats": {
   "days": 30,
-  "usable": 25,
-  "agree": 16,
-  "agree_ratio": 0.64,
-  "taiex_avg_after_sox_up": 0.013860017247336143,
+  "usable": 26,
+  "agree": 17,
+  "agree_ratio": 0.6538461538461539,
+  "taiex_avg_after_sox_up": 0.01442415248948445,
   "taiex_avg_after_sox_down": -0.015168690297372747,
-  "sox_up_days": 11,
+  "sox_up_days": 12,
   "sox_down_days": 14,
   "flat_band": 0.001
  },
@@ -865,12 +863,12 @@
    "tw_date": "2026-12-23",
    "us_date": "2026-12-22",
    "us": {
-    "sox_ret": -0.04572414787481671,
+    "sox_ret": -0.04572366565126462,
     "ndx_ret": -0.010844457740809887,
-    "tsm_ret": 0.008392978670700213,
-    "nvda_ret": 0.0015578616258422606,
+    "tsm_ret": -0.030583208428388242,
+    "nvda_ret": -0.04602665196023226,
     "vix": 17.350000381469727,
-    "us10y": 5.010000228881836
+    "us10y": 5.011000156402588
    },
    "tw": {
     "taiex_change_pct": -0.03611198968435758,
@@ -879,16 +877,12 @@
    "us_as_of": {
     "sox_ret": "2026-12-22",
     "ndx_ret": "2026-12-22",
-    "tsm_ret": "2026-12-21",
-    "nvda_ret": "2026-12-21",
+    "tsm_ret": "2026-12-22",
+    "nvda_ret": "2026-12-22",
     "vix": "2026-12-22",
-    "us10y": "2026-12-21"
+    "us10y": "2026-12-22"
    },
-   "off_session": [
-    "tsm_ret",
-    "nvda_ret",
-    "us10y"
-   ],
+   "off_session": [],
    "sox_dir": "down",
    "taiex_dir": "down",
    "agree": true
@@ -897,33 +891,29 @@
    "tw_date": "2026-12-24",
    "us_date": "2026-12-23",
    "us": {
-    "sox_ret": 0.01745123549415073,
-    "ndx_ret": 0.011435490391352943,
-    "tsm_ret": -0.030583208428388242,
-    "nvda_ret": -0.04602665196023226,
+    "sox_ret": 0.017451740823199113,
+    "ndx_ret": 0.01143541146439353,
+    "tsm_ret": 0.007951856275737024,
+    "nvda_ret": 0.04357819018742082,
     "vix": 15.680000305175781,
-    "us10y": 5.011000156402588
+    "us10y": 5.0279998779296875
    },
    "tw": {
-    "taiex_change_pct": null,
-    "market_foreign_net_100m": null
+    "taiex_change_pct": 0.02062964015311583,
+    "market_foreign_net_100m": 253.0
    },
    "us_as_of": {
     "sox_ret": "2026-12-23",
     "ndx_ret": "2026-12-23",
-    "tsm_ret": "2026-12-22",
-    "nvda_ret": "2026-12-22",
+    "tsm_ret": "2026-12-23",
+    "nvda_ret": "2026-12-23",
     "vix": "2026-12-23",
-    "us10y": "2026-12-22"
+    "us10y": "2026-12-23"
    },
-   "off_session": [
-    "tsm_ret",
-    "nvda_ret",
-    "us10y"
-   ],
+   "off_session": [],
    "sox_dir": "up",
-   "taiex_dir": null,
-   "agree": null
+   "taiex_dir": "up",
+   "agree": true
   }
  ]
 }
