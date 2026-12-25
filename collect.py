@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import dataclasses
+import itertools
 import json
 import sys
 import time
@@ -989,12 +990,14 @@ def nav_catchup(cfg: dict, rubric: Rubric, day: date, *, force: bool,
     週二那時 MIS 已換成週一的值 —— 週五 NAV 就永遠補不回來（2026-12-18 實例）。
     W2 每個交易日晚上都會抓一次 MIS，讓它把「前一營業日」也歸位，這個洞就補上了。
     日期推不出來的照樣留白（見 sources/twse_mis.py），不會寫錯天。
+
+    往回數的是「交易日」不是快照份數：休市日也會留下空快照，2027 年春節連續
+    七個平日沒有交易，用份數算的話節前最後一天剛好被擠出範圍，NAV 就補不到了。
     """
     inst = cfg["instrument"]
     filled: list[date] = []
-    for d in store.days_before(inst, day, int(cfg.get("backfill_days", 7))):
-        if _is_trading_day(d) is not True:
-            continue
+    trading = (d for d in store.days_before(inst, day, 9999) if _is_trading_day(d) is True)
+    for d in itertools.islice(trading, int(cfg.get("backfill_days", 7))):
         if not store.missing_fields(store.load(inst, d) or {}, ("nav",)):
             continue
         print(f"\n補 {d} 的 NAV")

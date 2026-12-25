@@ -12,8 +12,8 @@
 晚上才跑時當天的快照已經由 W1 寫出，若不排除就會被當成「最新交易日」檢查
 （2026-12-16 20:12 的失敗就是這樣來的）。
 
-只讀 data/ 底下已經 commit 的檔案，不連外網 —— 所以在任何一份 clone 上
-都跑得起來，也不會因為來源暫時掛掉而誤報。
+只讀 data/ 與 raw/twse_mis/ 底下已經 commit 的檔案，不連外網 —— 所以在任何
+一份 clone 上都跑得起來，也不會因為來源暫時掛掉而誤報。
 
 ## 什麼叫「不正常」
 
@@ -22,10 +22,16 @@
 
   * 交易日卻沒出分
   * 交易日的某個構面缺值（可得滿分不到 100）
-  * 最新交易日落後太多天
+  * 最新交易日之後，有好幾個平日既沒有大盤資料、也看不出是休市
 
 這三種都不會讓收集器報錯 —— 這支腳本的存在就是為了讓它們不要靜悄悄地過去。
 離開碼 0 代表一切正常，1 代表有發現，方便排程直接判讀。
+
+## 國定假日怎麼認
+
+不維護行事曆（每年要更新，颱風假也不在裡面），改從收到的資料推
+（見 business_day）。收集器在假日照常會跑，所以假日留下的是「大盤來源答覆了、
+但沒有當天的資料」，跟「根本沒收到」分得開。
 """
 
 from __future__ import annotations
@@ -39,6 +45,12 @@ from eos import schedule, store
 MARKET = "TWMARKET"
 ETF = "00881"
 FULL = 100.0
+MIS_CACHE = store.ROOT / "raw" / "twse_mis"
+
+# 最新交易日與今天之間，有這麼多個平日看不出是休市，就當收集器可能停了。
+# 春節前有兩天「市場無交易、僅辦理結算交割」，證交所 MIS 可能照常換檔，
+# 會被當成營業日；設 3 才不會在那段期間誤報。
+MAX_UNEXPLAINED_WEEKDAYS = 3
 
 
 def _snap(inst: str, day: date) -> dict[str, Any]:
@@ -76,21 +88,60 @@ def _line(label: str, block: dict[str, Any]) -> str:
     return out
 
 
-def next_weekday(d: date) -> date:
-    n = d + timedelta(days=1)
-    while n.weekday() >= 5:
-        n += timedelta(days=1)
-    return n
+def mis_file_days(inst: str) -> set[date]:
+    """證交所 MIS 揭露檔出過哪幾天（檔名 etf_YYYYMMDD.json，由 collect.part_nav 存下）。
+
+    揭露檔只在營業日換日期，所以某天有檔案，就代表那天是營業日。
+    """
+    out: set[date] = set()
+    d = MIS_CACHE / inst
+    for p in d.glob("etf_*.json") if d.exists() else ():
+        try:
+            out.add(datetime.strptime(p.stem.removeprefix("etf_"), "%Y%m%d").date())
+        except ValueError:
+            continue
+    return out
 
 
-def nav_due(d: date, before: date) -> bool:
-    """d 的 NAV 在截止日之前是否該到了。
+def business_day(d: date, mis_days: set[date]) -> bool | None:
+    """d 是不是營業日：True 是，False 休市，None 還看不出來。
+
+    營業日的證據有三種，任一種成立就算：有大盤收盤、MIS 揭露檔出過當天、
+    00881 有當天的 NAV。後兩種來自不同的主機，證交所主站回空資料時仍然認得出來。
+
+    沒有證據時，大盤來源「答覆了但沒有當天」才當休市；快照不存在、或來源失敗
+    而沒有這個欄位，就是不知道。今天早上還沒收盤時也會長得像休市，所以呼叫端
+    只能拿 True 當作今天的結論。
+    """
+    market = _snap(MARKET, d)
+    if is_trading_day(market) or d in mis_days or _has_nav(_snap(ETF, d)):
+        return True
+    if d.weekday() >= 5 or _field(market, "taiex").get("status") == "missing":
+        return False
+    return None
+
+
+def _has_nav(snap: dict[str, Any]) -> bool:
+    return _field(snap, "nav").get("status") in ("ok", "stale")
+
+
+def _between(a: date, b: date) -> list[date]:
+    """a 與 b 之間的每一天，兩端都不含。"""
+    return [a + timedelta(days=i) for i in range(1, (b - a).days)]
+
+
+def nav_due(d: date, before: date, mis_days: set[date]) -> bool:
+    """d 的 NAV 在截止日（含）之前是否該到了。
 
     國泰投信擋 GitHub 後，NAV 靠證交所 MIS 的「前一營業日淨值」，d 的值要到
-    下一個營業日才揭露。週六的 W4 檢查週五時，下一個營業日（週一）還沒到，
-    缺值是必然的，不算異常；週二的 W4 再檢查就是真的缺。
+    下一個營業日才揭露。所以要先看到 d 之後的營業日，缺值才算異常：
+    週五的 NAV 在週六、連假前一天的 NAV 在整段連假裡，都還不該有。
+
+    截止日當天是不是營業日，W4 跑的時候大盤還沒收盤，只能靠 MIS 換檔看出來。
+    那一跑 MIS 剛好抓不到的話，會晚一個交易日才報，不會漏報。
     """
-    return next_weekday(d) <= before
+    return any(business_day(n, mis_days) is True
+               for n in [*_between(d, before), before] if n > d)
 
 
 def check(days: int, before: date | None = None) -> tuple[list[str], list[str]]:
@@ -114,9 +165,14 @@ def check(days: int, before: date | None = None) -> tuple[list[str], list[str]]:
 
     report.append(f"最新交易日 {latest}（{MARKET} 共 {len(market_days)} 份快照，"
                   f"其中 {len(trading)} 個交易日）")
-    gap = (date.today() - latest).days
-    if gap > 4:
-        warn.append(f"最新交易日是 {latest}，距今 {gap} 天 —— 收集器可能停了")
+    mis_days = mis_file_days(ETF)
+    today = date.today()
+    unexplained = [d for d in _between(latest, today)
+                   if d.weekday() < 5 and business_day(d, mis_days) is not False]
+    if len(unexplained) >= MAX_UNEXPLAINED_WEEKDAYS:
+        warn.append(f"最新交易日是 {latest}，距今 {(today - latest).days} 天，"
+                    f"其中 {len(unexplained)} 個平日沒有大盤資料也看不出是休市 "
+                    f"—— 收集器可能停了")
 
     # -- 最新交易日的三個模型 ------------------------------------------
     m = _snap(MARKET, latest)
@@ -145,15 +201,14 @@ def check(days: int, before: date | None = None) -> tuple[list[str], list[str]]:
 
     # 00881 的 NAV 是最常延遲的一欄，單獨統計
     etf_days = [d for d in window if _snap(ETF, d)]
-    nav_ok = sum(1 for d in etf_days
-                 if _field(_snap(ETF, d), "nav").get("status") in ("ok", "stale"))
+    nav_ok = sum(1 for d in etf_days if _has_nav(_snap(ETF, d)))
     report.append(f"近 {len(etf_days)} 個交易日的 {ETF} NAV：{nav_ok} 天取得")
     for d in etf_days:
-        if _field(_snap(ETF, d), "nav").get("status") in ("ok", "stale"):
+        if _has_nav(_snap(ETF, d)):
             continue
-        if not nav_due(d, before):
-            report.append(f"  （{d} 的 NAV 要等下一個營業日 {next_weekday(d)} "
-                          f"才揭露，暫不列入異常）")
+        if not nav_due(d, before, mis_days):
+            report.append(f"  （{d} 的 NAV 要到下一個營業日才揭露，截至 {before} "
+                          f"還沒看到下一個營業日，暫不列入異常）")
             continue
         warn.append(f"{d} 的 {ETF} NAV 缺值（折溢價構面 15 分不計分）")
 
