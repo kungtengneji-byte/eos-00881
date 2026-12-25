@@ -71,3 +71,20 @@ def test_nothing_saved_when_mis_cannot_place_the_value(env):
     assert collect.nav_catchup({"instrument": "00881"}, None, MON,
                                force=False, window="w2") == []
     assert calls["save"] == []
+
+
+def test_a_long_holiday_does_not_use_up_the_lookback(env):
+    """2027 年春節：2/2–2/10 七個平日都留下空快照，節前最後一天（2/1）的 NAV
+    要到 2/11 的揭露檔才有。往回數的是交易日，休市日不佔額度。"""
+    collect, calls, mp = env
+    last, reopen = date(2027, 2, 1), date(2027, 2, 11)
+    closed = [date(2027, 2, d) for d in (2, 3, 4, 5, 8, 9, 10)]
+    snaps = {d: _snap(None) for d in [last, *closed]}
+    mp.setattr(collect.store, "days_before",
+               lambda inst, day, limit: sorted((d for d in snaps if d < day),
+                                               reverse=True)[:limit])
+    mp.setattr(collect.store, "load", lambda inst, d: snaps.get(d))
+    mp.setattr(collect, "_is_trading_day", lambda d: d == last)
+    mp.setattr(collect, "run_parts", lambda cfg, d, parts, *, force: _nav(37.5))
+    assert collect.nav_catchup({"instrument": "00881", "backfill_days": 7}, None, reopen,
+                               force=False, window="w2") == [last]
