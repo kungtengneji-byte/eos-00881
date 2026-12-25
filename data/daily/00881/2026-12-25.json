@@ -2,15 +2,16 @@
  "instrument": "00881",
  "trade_date": "2026-12-25",
  "first_collected_at": "2026-12-25T09:41:35",
- "updated_at": "2026-12-25T09:41:35",
+ "updated_at": "2026-12-25T15:33:24",
  "windows": [
-  "w3"
+  "w3",
+  "w4"
  ],
  "eos": {
   "rubric_version": "1.1-draft",
   "eos": null,
-  "raw_eos": 62.83333333333334,
-  "earned": 18.85,
+  "raw_eos": 60.16666666666667,
+  "earned": 18.05,
   "available": 30.0,
   "coverage_status": "insufficient",
   "published": false,
@@ -123,7 +124,7 @@
    "D": {
     "key": "D",
     "name": "海外科技領先因子",
-    "earned": 9.850000000000001,
+    "earned": 8.05,
     "available": 15.0,
     "max": 15.0,
     "complete": true,
@@ -140,11 +141,11 @@
      {
       "id": "D2",
       "name": "TSM ADR",
-      "earned": 3.2,
+      "earned": 2.0,
       "available": 4.0,
       "max": 4.0,
       "scored": true,
-      "detail": "0.007952 -> 80% x 4"
+      "detail": "-0.004974 -> 50% x 4"
      },
      {
       "id": "D3",
@@ -158,18 +159,18 @@
      {
       "id": "D4",
       "name": "NVDA",
-      "earned": 3.0,
+      "earned": 2.4000000000000004,
       "available": 3.0,
       "max": 3.0,
       "scored": true,
-      "detail": "0.04358 -> 100% x 3"
+      "detail": "0.007244 -> 80% x 3"
      }
     ]
    },
    "E": {
     "key": "E",
     "name": "波動與總經風險",
-    "earned": 9.0,
+    "earned": 10.0,
     "available": 15.0,
     "max": 15.0,
     "complete": true,
@@ -177,11 +178,11 @@
      {
       "id": "E1",
       "name": "VIX 水準",
-      "earned": 5.0,
+      "earned": 6.0,
       "available": 6.0,
       "max": 6.0,
       "scored": true,
-      "detail": "15.68 -> 5"
+      "detail": "14.82 -> 6"
      },
      {
       "id": "E2",
@@ -238,16 +239,17 @@
    "drags": [],
    "evidence": [],
    "quality": [
-    "9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化",
-    "NVDA、TSM ADR、VIX 為較舊時點資料"
+    "9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化"
    ],
-   "watch": [],
-   "text": "當日可計分項目僅 30/100，依規則不計算 EOS；已取得的項目仍列於下方　9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化　NVDA、TSM ADR、VIX 為較舊時點資料"
+   "watch": [
+    "當日正式 NAV 尚未發布，折溢價待回補"
+   ],
+   "text": "當日可計分項目僅 30/100，依規則不計算 EOS；已取得的項目仍列於下方　9 個子項缺值不計分（A1, B1, B2, B3），EOS 以可得滿分 30 標準化"
   }
  },
  "fields": {
   "sox_ret": {
-   "value": -0.008952719817387544,
+   "value": -0.008953017814252617,
    "source": "Yahoo Finance ^SOX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=3mo",
    "as_of": "2026-12-24",
@@ -263,28 +265,28 @@
    "note": ""
   },
   "tsm_ret": {
-   "value": 0.007951856275737024,
+   "value": -0.004973619327130363,
    "source": "Yahoo Finance TSM",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=3mo",
-   "as_of": "2026-12-23",
-   "status": "stale",
-   "note": "美股資料為 2026-12-23，較預期的 2026-12-24 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-24",
+   "status": "ok",
+   "note": ""
   },
   "nvda_ret": {
-   "value": 0.04357819018742082,
+   "value": 0.007243834174746722,
    "source": "Yahoo Finance NVDA",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=3mo",
-   "as_of": "2026-12-23",
-   "status": "stale",
-   "note": "美股資料為 2026-12-23，較預期的 2026-12-24 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-24",
+   "status": "ok",
+   "note": ""
   },
   "vix": {
-   "value": 15.680000305175781,
+   "value": 14.819999694824219,
    "source": "Yahoo Finance ^VIX",
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=3mo",
-   "as_of": "2026-12-23",
-   "status": "stale",
-   "note": "美股資料為 2026-12-23，較預期的 2026-12-24 舊 1 天（休市或缺值）"
+   "as_of": "2026-12-24",
+   "status": "ok",
+   "note": ""
   },
   "us10y": {
    "value": 5.0279998779296875,
@@ -309,6 +311,190 @@
    "as_of": "2026-12-24",
    "status": "ok",
    "note": ""
+  },
+  "close": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "volume_lots": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "turnover_100m": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "rsi14": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "rv20": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "drawdown20": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "volume_ratio": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "day_direction": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "close_adj_gt_ma20": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "ma20_gt_ma60": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "close_adj_gt_ma120": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "ret60_positive": {
+   "value": null,
+   "source": "TWSE STOCK_DAY",
+   "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=00881&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "TWSE 尚未發布該日資料（休市或收盤資料未更新）"
+  },
+  "foreign_net_100m": {
+   "value": null,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261225&type=day&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "當日尚未發布或查無資料"
+  },
+  "trust_net_100m": {
+   "value": null,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261225&type=day&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "當日尚未發布或查無資料"
+  },
+  "dealer_net_100m": {
+   "value": null,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261225&type=day&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "當日尚未發布或查無資料"
+  },
+  "institutional_net_100m": {
+   "value": null,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261225&type=day&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "當日尚未發布或查無資料"
+  },
+  "institutional_net": {
+   "value": null,
+   "source": "TWSE BFI82U",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261225&type=day&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "當日尚未發布或查無資料"
+  },
+  "stock_foreign_net_lots": {
+   "value": null,
+   "source": "TWSE T86",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261225&selectType=ALLBUT0999&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "00881 當日無法人交易紀錄"
+  },
+  "stock_institutional_net_lots": {
+   "value": null,
+   "source": "TWSE T86",
+   "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261225&selectType=ALLBUT0999&response=json",
+   "as_of": null,
+   "status": "missing",
+   "note": "00881 當日無法人交易紀錄"
+  },
+  "wcr": {
+   "value": null,
+   "source": "國泰投信權重 + TWSE 個股收盤",
+   "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
+   "as_of": null,
+   "status": "missing",
+   "note": "僅 0/10 檔取得報酬：3017 無 2026-12-25 收盤；3037 無 2026-12-25 收盤；2303 無 2026-12-25 收盤"
+  },
+  "breadth_count": {
+   "value": null,
+   "source": "國泰投信權重 + TWSE 個股收盤",
+   "url": "https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR",
+   "as_of": null,
+   "status": "missing",
+   "note": "僅 0/10 檔取得報酬：3017 無 2026-12-25 收盤；3037 無 2026-12-25 收盤；2303 無 2026-12-25 收盤"
+  },
+  "nav": {
+   "value": null,
+   "source": "證交所 MIS ETF 淨值揭露",
+   "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
+   "as_of": null,
+   "status": "missing",
+   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-24，其前一營業日不可能是 2026-12-25"
+  },
+  "premium": {
+   "value": null,
+   "source": "證交所 MIS ETF 淨值揭露",
+   "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
+   "as_of": null,
+   "status": "missing",
+   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-24，其前一營業日不可能是 2026-12-25"
   }
  }
 }
