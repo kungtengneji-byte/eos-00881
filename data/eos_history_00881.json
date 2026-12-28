@@ -2025,12 +2025,12 @@
  },
  {
   "date": "2026-12-24",
-  "eos": 63,
+  "eos": 64,
   "rating": "中性等待",
-  "coverage": 85.0,
-  "status": "provisional",
-  "A": null,
-  "A_avail": 0.0,
+  "coverage": 100.0,
+  "status": "confirmed",
+  "A": 10.0,
+  "A_avail": 15.0,
   "B": 7.0,
   "B_avail": 25.0,
   "C": 20.0,
@@ -2042,7 +2042,7 @@
   "F": 5.0,
   "F_avail": 10.0,
   "close": 37.19,
-  "premium": null,
+  "premium": 0.002696144513345766,
   "rsi14": 41.657152679761055,
   "volume_ratio": 0.4019314628255803
  },
@@ -2065,6 +2065,7 @@
   "F": 6.0,
   "F_avail": 10.0,
   "close": 37.12,
+  "premium": null,
   "rsi14": 41.47559395244357,
   "volume_ratio": 0.6244103820801415
  }
