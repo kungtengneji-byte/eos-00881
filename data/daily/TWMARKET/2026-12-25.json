@@ -2,7 +2,7 @@
  "instrument": "TWMARKET",
  "trade_date": "2026-12-25",
  "first_collected_at": "2026-12-25T09:41:36",
- "updated_at": "2026-12-26T15:08:37",
+ "updated_at": "2026-12-29T16:03:36",
  "windows": [
   "w1",
   "w2",
@@ -920,6 +920,22 @@
    "as_of": null,
    "status": "missing",
    "note": "尚未公布或休市"
+  },
+  "txo_pc_volume_pct": {
+   "value": null,
+   "source": "TAIFEX 選擇權買賣權比",
+   "url": "https://www.taifex.com.tw/cht/3/pcRatioDown",
+   "as_of": null,
+   "status": "missing",
+   "note": "當日尚未發布或查無該日"
+  },
+  "txo_pc_oi_pct": {
+   "value": null,
+   "source": "TAIFEX 選擇權買賣權比",
+   "url": "https://www.taifex.com.tw/cht/3/pcRatioDown",
+   "as_of": null,
+   "status": "missing",
+   "note": "當日尚未發布或查無該日"
   }
  }
 }

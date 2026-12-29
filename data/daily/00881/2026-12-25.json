@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-25",
  "first_collected_at": "2026-12-25T09:41:35",
- "updated_at": "2026-12-26T15:07:43",
+ "updated_at": "2026-12-29T16:02:50",
  "windows": [
   "w1",
   "w2",
@@ -488,7 +488,7 @@
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "as_of": null,
    "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-24，其前一營業日不可能是 2026-12-25"
+   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：2026-12-25 不確定是交易日"
   },
   "premium": {
    "value": null,
@@ -496,7 +496,7 @@
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
    "as_of": null,
    "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-24，其前一營業日不可能是 2026-12-25"
+   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：2026-12-25 不確定是交易日"
   }
  }
 }
