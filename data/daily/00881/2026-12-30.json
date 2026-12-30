@@ -2,8 +2,9 @@
  "instrument": "00881",
  "trade_date": "2026-12-30",
  "first_collected_at": "2026-12-30T10:07:53",
- "updated_at": "2026-12-30T15:47:14",
+ "updated_at": "2026-12-30T23:14:27",
  "windows": [
+  "w1",
   "w3",
   "w4"
  ],
@@ -220,13 +221,13 @@
       "available": 5.0,
       "max": 5.0,
       "scored": true,
-      "detail": "-85.44 -> 3"
+      "detail": "-80.76 -> 3"
      }
     ]
    }
   },
   "summary": {
-   "headline": "EOS 43/100，屬「偏不利」，較 12-29 下降 21 分",
+   "headline": "EOS 43/100，屬「偏不利」，較 12-29 下降 24 分",
    "drivers": [],
    "drags": [
     "E 波動/風險 -1.0",
@@ -250,7 +251,7 @@
     "距完整填息 55.15 元尚需 43.88%",
     "當日正式 NAV 尚未發布，折溢價待回補"
    ],
-   "text": "EOS 43/100，屬「偏不利」，較 12-29 下降 21 分　拖累：E 波動/風險 -1.0、F 量價/法人 -3.0、C 成分股廣度 -6.0、D 海外科技 -7.5　D 海外科技：SOX -1.94%、Nasdaq -0.61%、TSM ADR -1.56%、NVDA -1.23%　C 成分股廣度：Top10加權貢獻 +0.67%、Top10上漲家數 3/10 檔　Top10 最大貢獻 台積電 +1.64%（+0.733%）；最大拖累 鴻海 -1.53%（-0.075%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「中性等待」（50 分）尚差 7 分；距完整填息 55.15 元尚需 43.88%；當日正式 NAV 尚未發布，折溢價待回補"
+   "text": "EOS 43/100，屬「偏不利」，較 12-29 下降 24 分　拖累：E 波動/風險 -1.0、F 量價/法人 -3.0、C 成分股廣度 -6.0、D 海外科技 -7.5　D 海外科技：SOX -1.94%、Nasdaq -0.61%、TSM ADR -1.56%、NVDA -1.23%　C 成分股廣度：Top10加權貢獻 +0.67%、Top10上漲家數 3/10 檔　Top10 最大貢獻 台積電 +1.64%（+0.733%）；最大拖累 鴻海 -1.53%（-0.075%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「中性等待」（50 分）尚差 7 分；距完整填息 55.15 元尚需 43.88%；當日正式 NAV 尚未發布，折溢價待回補"
   }
  },
  "fields": {
@@ -519,7 +520,7 @@
    "note": ""
   },
   "trust_net_100m": {
-   "value": 14.92,
+   "value": 19.6,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
    "as_of": "2026-12-30",
@@ -535,7 +536,7 @@
    "note": ""
   },
   "institutional_net_100m": {
-   "value": -85.44,
+   "value": -80.76,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
    "as_of": "2026-12-30",
@@ -543,7 +544,7 @@
    "note": ""
   },
   "institutional_net": {
-   "value": -85.44,
+   "value": -80.76,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261230&type=day&response=json",
    "as_of": "2026-12-30",
@@ -551,20 +552,20 @@
    "note": ""
   },
   "stock_foreign_net_lots": {
-   "value": null,
+   "value": -1550.948,
    "source": "TWSE T86",
    "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261230&selectType=ALLBUT0999&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "00881 當日無法人交易紀錄"
+   "as_of": "2026-12-30",
+   "status": "ok",
+   "note": ""
   },
   "stock_institutional_net_lots": {
-   "value": null,
+   "value": 131.562,
    "source": "TWSE T86",
    "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261230&selectType=ALLBUT0999&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "00881 當日無法人交易紀錄"
+   "as_of": "2026-12-30",
+   "status": "ok",
+   "note": ""
   },
   "wcr": {
    "value": 0.006654305317567727,
