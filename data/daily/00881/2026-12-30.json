@@ -2,9 +2,10 @@
  "instrument": "00881",
  "trade_date": "2026-12-30",
  "first_collected_at": "2026-12-30T10:07:53",
- "updated_at": "2026-12-30T23:14:27",
+ "updated_at": "2026-12-31T02:40:58",
  "windows": [
   "w1",
+  "w2",
   "w3",
   "w4"
  ],
