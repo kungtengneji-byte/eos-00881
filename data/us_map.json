@@ -1,7 +1,9 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "days": 30,
  "off_session_fields": [
+  "nvda_ret",
+  "tsm_ret",
   "us10y",
   "vix"
  ],
@@ -61,44 +63,16 @@
  },
  "stats": {
   "days": 30,
-  "usable": 26,
+  "usable": 25,
   "agree": 18,
-  "agree_ratio": 0.6923076923076923,
+  "agree_ratio": 0.72,
   "taiex_avg_after_sox_up": 0.020079130054939366,
-  "taiex_avg_after_sox_down": -0.01103803680923784,
+  "taiex_avg_after_sox_down": -0.013549254761342132,
   "sox_up_days": 12,
-  "sox_down_days": 14,
+  "sox_down_days": 13,
   "flat_band": 0.001
  },
  "rows": [
-  {
-   "tw_date": "2026-11-23",
-   "us_date": "2026-11-20",
-   "us": {
-    "sox_ret": -0.10734182249194024,
-    "ndx_ret": -0.05282709601959734,
-    "tsm_ret": -0.09480532031582822,
-    "nvda_ret": -0.14008766643897297,
-    "vix": 35.88999938964844,
-    "us10y": 4.9120001792907715
-   },
-   "tw": {
-    "taiex_change_pct": 0.021607796568117982,
-    "market_foreign_net_100m": -289.48
-   },
-   "us_as_of": {
-    "sox_ret": "2026-11-20",
-    "ndx_ret": "2026-11-20",
-    "tsm_ret": "2026-11-20",
-    "nvda_ret": "2026-11-20",
-    "vix": "2026-11-20",
-    "us10y": "2026-11-20"
-   },
-   "off_session": [],
-   "sox_dir": "down",
-   "taiex_dir": "up",
-   "agree": false
-  },
   {
    "tw_date": "2026-11-24",
    "us_date": "2026-11-23",
@@ -914,6 +888,38 @@
    "sox_dir": "up",
    "taiex_dir": "up",
    "agree": true
+  },
+  {
+   "tw_date": "2026-12-30",
+   "us_date": "2026-12-29",
+   "us": {
+    "sox_ret": -0.019366114587284322,
+    "ndx_ret": -0.006149659169185306,
+    "tsm_ret": -0.00022977385203371004,
+    "nvda_ret": 0.00014104401186409987,
+    "vix": 15.550000190734863,
+    "us10y": 5.035999774932861
+   },
+   "tw": {
+    "taiex_change_pct": null,
+    "market_foreign_net_100m": null
+   },
+   "us_as_of": {
+    "sox_ret": "2026-12-29",
+    "ndx_ret": "2026-12-29",
+    "tsm_ret": "2026-12-28",
+    "nvda_ret": "2026-12-28",
+    "vix": "2026-12-29",
+    "us10y": "2026-12-28"
+   },
+   "off_session": [
+    "tsm_ret",
+    "nvda_ret",
+    "us10y"
+   ],
+   "sox_dir": "down",
+   "taiex_dir": null,
+   "agree": null
   }
  ]
 }
