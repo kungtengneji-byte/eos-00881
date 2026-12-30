@@ -2,7 +2,7 @@
  "instrument": "00881",
  "trade_date": "2026-12-29",
  "first_collected_at": "2026-12-29T11:57:14",
- "updated_at": "2026-12-30T04:55:15",
+ "updated_at": "2026-12-30T15:47:37",
  "windows": [
   "w1",
   "w2",
@@ -11,33 +11,31 @@
  ],
  "eos": {
   "rubric_version": "1.1-draft",
-  "eos": 64,
-  "raw_eos": 63.52941176470588,
-  "earned": 54.0,
-  "available": 85.0,
-  "coverage_status": "provisional",
+  "eos": 67,
+  "raw_eos": 67.0,
+  "earned": 67.0,
+  "available": 100.0,
+  "coverage_status": "confirmed",
   "published": true,
-  "rating": "中性等待",
-  "missing": [
-   "A1"
-  ],
+  "rating": "偏有利",
+  "missing": [],
   "dimensions": {
    "A": {
     "key": "A",
     "name": "ETF 合理交易價格／折溢價",
-    "earned": null,
-    "available": 0.0,
+    "earned": 13.0,
+    "available": 15.0,
     "max": 15.0,
-    "complete": false,
+    "complete": true,
     "items": [
      {
       "id": "A1",
       "name": "折溢價 (P-NAV)/NAV",
-      "earned": null,
-      "available": 0.0,
+      "earned": 13.0,
+      "available": 15.0,
       "max": 15.0,
-      "scored": false,
-      "detail": "缺值"
+      "scored": true,
+      "detail": "-0.002093 -> 13"
      }
     ]
    },
@@ -228,9 +226,10 @@
    }
   },
   "summary": {
-   "headline": "EOS 64/100，屬「中性等待」，較 12-28 上升 15 分",
+   "headline": "EOS 67/100，屬「偏有利」，較 12-28 上升 18 分",
    "drivers": [
     "C 成分股廣度 +12.0",
+    "A 價格/折溢價 +3.0",
     "B 含息趨勢/回檔 +2.0",
     "F 量價/法人 +1.0",
     "D 海外科技 +0.9"
@@ -240,21 +239,18 @@
    ],
    "evidence": [
     "C 成分股廣度：Top10加權貢獻 +2.06%、Top10上漲家數 9/10 檔",
-    "B 含息趨勢/回檔：RSI14 45.22、20日回檔 -13.51%、RV20 +55.07%",
+    "A 價格/折溢價：折溢價 -0.21%",
     "Top10 最大貢獻 聯發科 +5.76%（+0.618%）；最大拖累 廣達 -1.18%（-0.030%）"
    ],
    "quality": [
-    "1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化",
     "Top10上漲家數、Top10加權貢獻 為較舊時點資料",
-    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值",
-    "覆蓋率未達 90，分數為暫定值，回補後會更新"
+    "成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值"
    ],
    "watch": [
-    "距「偏有利」（65 分）尚差 1 分",
-    "距完整填息 55.15 元尚需 44.60%",
-    "當日正式 NAV 尚未發布，折溢價待回補"
+    "距「高機會區」（80 分）尚差 13 分",
+    "距完整填息 55.15 元尚需 44.60%"
    ],
-   "text": "EOS 64/100，屬「中性等待」，較 12-28 上升 15 分　改善：C 成分股廣度 +12.0、B 含息趨勢/回檔 +2.0、F 量價/法人 +1.0、D 海外科技 +0.9　拖累：E 波動/風險 -1.0　C 成分股廣度：Top10加權貢獻 +2.06%、Top10上漲家數 9/10 檔　B 含息趨勢/回檔：RSI14 45.22、20日回檔 -13.51%、RV20 +55.07%　Top10 最大貢獻 聯發科 +5.76%（+0.618%）；最大拖累 廣達 -1.18%（-0.030%）　資料品質：1 個子項缺值不計分（A1），EOS 以可得滿分 85 標準化；Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值；覆蓋率未達 90，分數為暫定值，回補後會更新　待觀察：距「偏有利」（65 分）尚差 1 分；距完整填息 55.15 元尚需 44.60%；當日正式 NAV 尚未發布，折溢價待回補"
+   "text": "EOS 67/100，屬「偏有利」，較 12-28 上升 18 分　改善：C 成分股廣度 +12.0、A 價格/折溢價 +3.0、B 含息趨勢/回檔 +2.0、F 量價/法人 +1.0、D 海外科技 +0.9　拖累：E 波動/風險 -1.0　C 成分股廣度：Top10加權貢獻 +2.06%、Top10上漲家數 9/10 檔　A 價格/折溢價：折溢價 -0.21%　Top10 最大貢獻 聯發科 +5.76%（+0.618%）；最大拖累 廣達 -1.18%（-0.030%）　資料品質：Top10上漲家數、Top10加權貢獻 為較舊時點資料；成分股權重基準日為 2026-12-10，非當日權重，加權貢獻為估計值　待觀察：距「高機會區」（80 分）尚差 13 分；距完整填息 55.15 元尚需 44.60%"
   }
  },
  "fields": {
@@ -686,20 +682,20 @@
    "note": "國泰投信權重取得失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；沿用 2026-12-11 存下的權重；權重基準日 2026-12-10，非 2026-12-29 當日權重；歷史日的加權貢獻為估計值"
   },
   "nav": {
-   "value": null,
+   "value": 38.22,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-29，其前一營業日不可能是 2026-12-29"
+   "as_of": "2026-12-29",
+   "status": "ok",
+   "note": "資料日 2026-12-30 的前一營業日淨值（投信報送證交所）"
   },
   "premium": {
-   "value": null,
+   "value": -0.002093144950287784,
    "source": "證交所 MIS ETF 淨值揭露",
    "url": "https://mis.twse.com.tw/stock/data/all_etf.txt",
-   "as_of": null,
-   "status": "missing",
-   "note": "國泰投信失敗：https://cwapi.cathaysite.com.tw/api/ETF/GetEtf30DaysNavAndPrice?FundCode=CR 取得失敗：HTTP Error 403: Forbidden；不採用：揭露檔資料日 2026-12-29，其前一營業日不可能是 2026-12-29"
+   "as_of": "2026-12-29",
+   "status": "ok",
+   "note": "以 TWSE 當日收盤自算（close / nav − 1）"
   }
  }
 }

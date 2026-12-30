@@ -2,8 +2,6 @@
  "as_of": "2026-12-30",
  "days": 30,
  "off_session_fields": [
-  "nvda_ret",
-  "tsm_ret",
   "us10y",
   "vix"
  ],
@@ -63,13 +61,13 @@
  },
  "stats": {
   "days": 30,
-  "usable": 25,
+  "usable": 26,
   "agree": 18,
-  "agree_ratio": 0.72,
+  "agree_ratio": 0.6923076923076923,
   "taiex_avg_after_sox_up": 0.020079130054939366,
-  "taiex_avg_after_sox_down": -0.013549254761342132,
+  "taiex_avg_after_sox_down": -0.012026096048340965,
   "sox_up_days": 12,
-  "sox_down_days": 13,
+  "sox_down_days": 14,
   "flat_band": 0.001
  },
  "rows": [
@@ -893,33 +891,29 @@
    "tw_date": "2026-12-30",
    "us_date": "2026-12-29",
    "us": {
-    "sox_ret": -0.019366114587284322,
-    "ndx_ret": -0.006149659169185306,
-    "tsm_ret": -0.00022977385203371004,
-    "nvda_ret": 0.00014104401186409987,
+    "sox_ret": -0.01936581640239532,
+    "ndx_ret": -0.0061497370119869554,
+    "tsm_ret": -0.01563084349190258,
+    "nvda_ret": -0.012266516872013966,
     "vix": 15.550000190734863,
-    "us10y": 5.035999774932861
+    "us10y": 5.064000129699707
    },
    "tw": {
-    "taiex_change_pct": null,
-    "market_foreign_net_100m": null
+    "taiex_change_pct": 0.007774967220674238,
+    "market_foreign_net_100m": -164.41
    },
    "us_as_of": {
     "sox_ret": "2026-12-29",
     "ndx_ret": "2026-12-29",
-    "tsm_ret": "2026-12-28",
-    "nvda_ret": "2026-12-28",
+    "tsm_ret": "2026-12-29",
+    "nvda_ret": "2026-12-29",
     "vix": "2026-12-29",
-    "us10y": "2026-12-28"
+    "us10y": "2026-12-29"
    },
-   "off_session": [
-    "tsm_ret",
-    "nvda_ret",
-    "us10y"
-   ],
+   "off_session": [],
    "sox_dir": "down",
-   "taiex_dir": null,
-   "agree": null
+   "taiex_dir": "up",
+   "agree": false
   }
  ]
 }
