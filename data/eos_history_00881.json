@@ -2114,5 +2114,27 @@
   "premium": null,
   "rsi14": 45.916567149797416,
   "volume_ratio": 0.43248811032417694
+ },
+ {
+  "date": "2026-12-31",
+  "eos": 34,
+  "rating": "高風險區",
+  "coverage": 85.0,
+  "status": "provisional",
+  "A": null,
+  "A_avail": 0.0,
+  "B": 9.0,
+  "B_avail": 25.0,
+  "C": 4.0,
+  "C_avail": 20.0,
+  "D": 4.0,
+  "D_avail": 15.0,
+  "E": 9.0,
+  "E_avail": 15.0,
+  "F": 3.0,
+  "F_avail": 10.0,
+  "close": 38.35,
+  "rsi14": 45.99418851640239,
+  "volume_ratio": 0.3131617237090117
  }
 ]
