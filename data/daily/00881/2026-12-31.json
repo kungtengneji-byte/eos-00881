@@ -2,8 +2,9 @@
  "instrument": "00881",
  "trade_date": "2026-12-31",
  "first_collected_at": "2026-12-31T09:53:30",
- "updated_at": "2026-12-31T15:52:50",
+ "updated_at": "2026-12-31T23:20:05",
  "windows": [
+  "w1",
   "w3",
   "w4"
  ],
@@ -220,7 +221,7 @@
       "available": 5.0,
       "max": 5.0,
       "scored": true,
-      "detail": "-214.2 -> 2"
+      "detail": "-199.3 -> 2"
      }
     ]
    }
@@ -519,7 +520,7 @@
    "note": ""
   },
   "trust_net_100m": {
-   "value": -18.74,
+   "value": -3.95,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json",
    "as_of": "2026-12-31",
@@ -535,7 +536,7 @@
    "note": ""
   },
   "institutional_net_100m": {
-   "value": -214.15,
+   "value": -199.35,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json",
    "as_of": "2026-12-31",
@@ -543,7 +544,7 @@
    "note": ""
   },
   "institutional_net": {
-   "value": -214.15,
+   "value": -199.35,
    "source": "TWSE BFI82U",
    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261231&type=day&response=json",
    "as_of": "2026-12-31",
@@ -551,20 +552,20 @@
    "note": ""
   },
   "stock_foreign_net_lots": {
-   "value": null,
+   "value": 504.1,
    "source": "TWSE T86",
    "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261231&selectType=ALLBUT0999&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "00881 當日無法人交易紀錄"
+   "as_of": "2026-12-31",
+   "status": "ok",
+   "note": ""
   },
   "stock_institutional_net_lots": {
-   "value": null,
+   "value": 765.285,
    "source": "TWSE T86",
    "url": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261231&selectType=ALLBUT0999&response=json",
-   "as_of": null,
-   "status": "missing",
-   "note": "00881 當日無法人交易紀錄"
+   "as_of": "2026-12-31",
+   "status": "ok",
+   "note": ""
   },
   "wcr": {
    "value": -0.002874786550983427,
