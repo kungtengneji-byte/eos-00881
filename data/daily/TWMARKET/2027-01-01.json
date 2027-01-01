@@ -2,9 +2,10 @@
  "instrument": "TWMARKET",
  "trade_date": "2027-01-01",
  "first_collected_at": "2027-01-01T10:03:29",
- "updated_at": "2027-01-01T23:52:32",
+ "updated_at": "2027-01-02T03:00:18",
  "windows": [
   "w1",
+  "w2",
   "w3",
   "w4"
  ],
